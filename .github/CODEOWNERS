@@ -1,0 +1,3 @@
+# The admins team reviews every change.
+# A rule on main requires their approval, and CI must pass.
+* @candlewright/admins
