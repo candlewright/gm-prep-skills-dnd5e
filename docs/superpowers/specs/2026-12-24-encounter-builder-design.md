@@ -1,6 +1,6 @@
 # Encounter builder: design
 
-Date: 2026-12-24. Status: approach and open questions decided by the maintainer; awaiting the Antigravity review, which can run from 27 December 2026. The plan is written after that.
+Date: 2026-12-24. Status: approach and open questions decided by the maintainer; awaiting the Antigravity review, which can run from 27 December 2026. The plan was written before that review, at the maintainer's request, and is reviewed with it. No code before then.
 
 Items marked **(call)** were decided by the author, not the maintainer.
 
