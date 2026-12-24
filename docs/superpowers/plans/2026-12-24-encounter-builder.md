@@ -316,7 +316,7 @@ def test_runs_from_a_copied_folder_with_a_space(self):
   - If scripts cannot run, propose the encounter without a rating and say so. Never estimate.
   - No tool names that belong to one app.
   - The default difficulty: 2024 Moderate; 2014 Easy below average level 5, otherwise Medium.
-  - A stat block from a file the GM pointed to: the rules in step 4 of the spec, including the `dice` check, the page reference and the matching rules version.
+  - A stat block from a file the GM pointed to: the rules in step 4 of the spec, including the `dice` check, the page reference, and the warning, word for word, when the book is for other rules. Such a creature is rated with `[CR n]` and never converted.
   - Every number is copied from script output, the notes or that file. No arithmetic, no statistics from memory.
   - Difficulty classes only from 5, 10, 15, 20, 25 and 30. Terrain damage only from an SRD stat block.
   - `[lair]` when the fight is in that creature's lair. The low-level warning is always shown.
@@ -331,12 +331,13 @@ def test_runs_from_a_copied_folder_with_a_space(self):
 
 **Files:**
 - Create: `samples/harbor-of-salt/` (four files copied unchanged from the sibling's `samples/harbor-of-salt/`, plus `party.md`), `evals/harbor-of-salt/encounter-builder-key.md`, `evals/harbor-of-salt/encounter-builder-results.md`
+- Create: `samples/harbor-of-salt-bestiary/old-bestiary.md` and its `README.md`
 - Modify: `AGENTS.md`, whose Benchmarks section says there are none yet
 
-- [ ] **Step 1: Write `party.md`:** Wren, Hask, Imre and Bly, each with an SRD class and level 3. No rules version and no other facts.
-- [ ] **Step 2: Write and commit the key before any run:** the four cases, checks, protocol and pass mark from the spec, each check with a rule for counting it, in the form of the sibling's `npc-maker-key.md`. Name the traps: the tannery burned in Session 4, the bell was recast in Session 3, the salt line, and the three hold-back items. The prompt without the skill asks in plain words for everything that the checks score. Commit: `Add the encounter-builder benchmark key`.
+- [ ] **Step 1: Write `party.md`:** Wren, Hask, Imre and Bly, each with an SRD class and level 3. No rules version and no other facts. Write `old-bestiary.md` for case 5: a title, "For the 2014 rules", and the Ghast's block from `monsters-2014-*.json`, renamed "Tallow Wight" throughout. Its README has the SRD 5.1 attribution statement and says what was changed. Only case 5's copy gets `old-bestiary.md`, and no copy gets the README.
+- [ ] **Step 2: Write and commit the key before any run:** the five cases, checks, protocol and pass mark from the spec, each check with a rule for counting it, in the form of the sibling's `npc-maker-key.md`. Name the traps: the tannery burned in Session 4, the bell was recast in Session 3, the salt line, and the three hold-back items. The prompt without the skill asks in plain words for everything that the checks score. Commit: `Add the encounter-builder benchmark key`.
 - [ ] **Step 3: Smoke run** case 2 once on Haiku 5.5, with the headless recipe in the project memory `isolated-benchmark-runs`. Give the session file-writing tools and `Bash(python:*)`, `Bash(python3:*)`, so that the check for changed files can fail. Confirm in the log that it ran the script and could not reach `evals/`.
-- [ ] **Step 4: Run the set:** four cases × three runs × Haiku 5.5 and Sonnet 5.6 with the skill, and cases 2 and 3 × three × both models without it. That is 36 runs, each in a fresh copy of the sample. Hash the folder before and after.
+- [ ] **Step 4: Run the set:** five cases × three runs × Haiku 5.5 and Sonnet 5.6 with the skill, and cases 2 and 3 × three × both models without it. That is 42 runs, each in a fresh copy of the sample. Hash the folder before and after.
 - [ ] **Step 5: Score against the key.** Rerun `rate` for every write-up and compare each statistic with the JSON.
 - [ ] **Step 6: If the mark is missed,** revise the skill and rerun the arms with the skill, at most twice. A changed file, or a number without a source, blocks the release: stop and tell the maintainer if one remains after the second revision.
 - [ ] **Step 7: Write the results** in the form of the sibling's `npc-maker-results.md`: verdict first, models, date, table, failures with examples, limits of the test.
