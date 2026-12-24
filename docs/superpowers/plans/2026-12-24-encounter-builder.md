@@ -20,6 +20,7 @@
 - Monsters and rules come only from SRD 5.1 and SRD 5.2.1. The 2014 difficulty method comes from the A5E SRD and The Lazy GM's Resource Document. Copy from the sources, never from memory.
 - `5e-bits/5e-database` is for comparison only. Nothing is copied from it.
 - The two rules versions are never combined. `--rules` has no default.
+- The skill may read rulebooks the GM points to when it runs. Nothing from them enters the repository, including tests and examples.
 - Never describe an encounter as balanced.
 - PDFs, downloads and benchmark runs stay outside the repository.
 - Every commit ends with the `Co-Authored-By` line in force for the session. Never push to `main`.
@@ -324,11 +325,12 @@ test('bad input', () => {
 - [ ] **Step 2: Write `SKILL.md`,** starting from `skills/npc-maker/SKILL.md` in the sibling repository. Keep its Limits, its canon-reading rules and its checking steps, changed only where an encounter differs. Frontmatter: `name: encounter-builder`, `license: MIT AND CC-BY-4.0`, `metadata.version: "0.1.0"`. The description says what it does, that it supports the 2014 and 2024 rules, when to use it, and that it is not for running a fight, creating monsters or treasure. The body has the seven steps in the spec's section "The skill", with these made explicit:
   - Run the script as `node "<this skill's folder>/scripts/encounter.mjs" ...`.
   - The default difficulty: 2024 Moderate; 2014 Easy below average level 5, otherwise Medium.
-  - Every number is copied from script output or the notes. No arithmetic, no statistics from memory.
+  - A stat block from a file the GM pointed to: the rules in step 4 of the spec, including the `dice` check, the page reference and the matching rules version.
+  - Every number is copied from script output, the notes or that file. No arithmetic, no statistics from memory.
   - Difficulty classes only from 5, 10, 15, 20, 25 and 30. Terrain damage only from an SRD stat block.
   - `[lair]` when the fight is in that creature's lair. The low-level warning is always shown.
 - [ ] **Step 3: Write `references/output-template.md`:** the spec's template, the notes on its sections, and one worked example set in an invented place that is not Coldquay. Take every number in the example from real script output.
-- [ ] **Step 4: Update the repository's rules** as listed under "Repository changes" in the spec, with the `AGENTS.md` exception word for word. The `AGENTS.md` tooling bullet now says that the tooling exists and how to build. `CONTRIBUTING.md` asks for Node.js 24 to develop, and says that using a skill needs only 20. It gains `npm ci`, `npm run typecheck`, `npm test`, `npm run build` and how to run the extractor.
+- [ ] **Step 4: Update the repository's rules** as listed under "Repository changes" in the spec, with both `AGENTS.md` additions word for word. The `AGENTS.md` tooling bullet now says that the tooling exists and how to build. `CONTRIBUTING.md` asks for Node.js 24 to develop, and says that using a skill needs only 20. It gains `npm ci`, `npm run typecheck`, `npm test`, `npm run build` and how to run the extractor.
 - [ ] **Step 5: Verify.** `agentskills validate skills/encounter-builder` passes, `node scripts/check-links.mjs` passes, and `wc -l` shows `SKILL.md` under 500 lines.
 - [ ] **Step 6:** Commit: `Add the encounter-builder skill`.
 
