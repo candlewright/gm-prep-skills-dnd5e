@@ -129,7 +129,10 @@ If the script can't run, the skill can still use the GM's books, but gives no SR
 
 ## Benchmark
 
-The Harbor of Salt sample from the encounter builder. For the cases with books, the runner downloads the two A5E monster PDFs, checks their hashes, and places them in the run folder. They are never committed, and the key holds only names, pages and checks.
+The Harbor of Salt sample from the encounter builder. For the cases with books, the runner downloads the two A5E monster PDFs, checks their hashes, and places them in the run folder. They are never committed, and the key holds only names, pages and checks. Page numbers in the key are positions in the PDF file. If a hash no longer matches, check the key against the new file before running.
+
+- Monsters A-F, 129 pages: <https://www.a5esrd.com/s/a5e_srd_191_monsters_A-F.pdf>, `7c57b6776c26af427960c6a5460c38a697d71c247db58e54f2f861d618b90bb0`
+- Monsters G-Z, 113 pages: <https://www.a5esrd.com/s/a5e_srd_192_monsters_G-Z.pdf>, `a5f5d6aa173bdbe36be9dcd7ecf22e772b5258c0c141ff276d9a1f2e0669de1a`
 
 | | Prompt | Correct when |
 |---|---|---|
