@@ -56,6 +56,7 @@ From SRD 5.2.1, "Combat Encounters", pp. 202-203.
 
 - Budget for each difficulty: the XP Budget per Character value for each character's level, summed over the party. The SRD speaks of one party level; summing per character gives the same result for an even party and handles a mixed one **(call)**.
 - Total: the XP of all monsters. No multiplier.
+- **Lairs:** 27 creatures in SRD 5.2.1 have a second, higher XP value "in lair". `rate` uses the normal value and prints that a lair value exists, unless the monster is marked `[lair]`. The skill marks it when the fight is in that creature's lair **(call)**.
 - Budgets are ceilings. Total ≤ Low budget: **Low**. ≤ Moderate: **Moderate**. ≤ High: **High**. Above that: **Above High**.
 - Notes from the SRD's troubleshooting section, printed when they apply: more than two creatures per character; a creature whose CR is higher than the party's level (average, rounded down); more than three different stat blocks.
 
@@ -79,6 +80,7 @@ From the A5E SRD, "Encounter Design", <https://www.a5esrd.com/s/a5e_srd_13.pdf>.
 
 - If the highest single monster CR is more than 1.5 × the average level, the rating is Impossible whatever the ratio.
 - **Low-level warning**, from The Lazy GM's Resource Document, "Lazy Combat Encounter Building for 5e": if the average level is below 5, print "might be deadly" when the total of the actual CRs, without the step above, is more than 1/4 of the total character level, or when a single CR exceeds the table's maximum for one monster (0.5 at level 1; the level itself at levels 2 to 4, using the average rounded down). From level 5 its limit is the same as A5E's Hard point, so the warning would add nothing **(call)**.
+- The warning is information, not a second limit **(call)**. Medium starts at the same 1/4 of total level where the warning starts, so below level 5 almost every Medium fight carries it, such as four Ghouls against four level 3 characters. `budget` prints the warning's limit, `rate` prints the warning next to the rating, and the skill shows both, also for "Easier" and "Harder". It never drops the warning or changes the fight without saying so.
 - Left out: elite monsters (A5E only), allies, and the adventuring day. The A5E text gives two different daily allowances for low levels.
 
 Fractions are compared exactly, not as rounded decimals.
@@ -98,6 +100,7 @@ Fractions are compared exactly, not as rounded decimals.
 | `dice "2d6+3"` | Minimum, average and maximum |
 
 - **Monsters from the GM's notes:** `--monsters "3 Drowned [CR 1/2]"` rates a creature with a CR that the notes give. Its XP comes from the SRD's CR table. CR 0 is worth 10 XP. Its hit points are left out of the total, and the output says so.
+- **Lairs, 2024 only:** `--monsters "1 Adult Red Dragon [lair]"` uses the lair XP. It is an error for a creature without one, and with `--rules 2014`.
 - `--rules` is required, with no default, wherever the version matters. Data for the two versions is loaded separately and never combined.
 - Names ignore case. An unknown name is an error that lists the closest names. The script never guesses.
 - Levels must be 1 to 20, with 1 to 10 characters **(call)**. Bad input gives one clear line on stderr and exit code 1.
@@ -105,7 +108,7 @@ Fractions are compared exactly, not as rounded decimals.
 
 ## Monster data
 
-`data/monsters-2014.json` and `data/monsters-2024.json`: for each monster the name, size, type, CR, XP, AC, hit points and formula, SRD page, and the full stat block as text.
+`data/monsters-2014.json` and `data/monsters-2024.json`: for each monster the name, size, type, CR, XP, lair XP where there is one, AC, hit points and formula, SRD page, and the full stat block as text.
 
 - **Source:** the official PDFs, pinned by SHA-256. They are downloaded by the extractor and not committed.
   - SRD 5.1: <https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf>, `2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0`
@@ -119,7 +122,7 @@ Fractions are compared exactly, not as rounded decimals.
 1. It has 317 monsters for 2014 and 330 for 2024. These are counts from a trial extraction, after removing creatures that are part of a spell or magic item. If the real extractor disagrees, the difference is explained name by name, and the number here is corrected.
 2. Every field is present for every monster.
 3. Every average printed next to dice in a stat block matches the dice.
-4. XP matches the SRD's CR table. One known exception stays as printed: SRD 5.2.1 gives the Archmage 8,000 XP at CR 12, where the table says 8,400.
+4. The normal XP matches the SRD's CR table, and the 27 lair values are present. One known exception stays as printed: SRD 5.2.1 gives the Archmage 8,000 XP at CR 12, where the table says 8,400.
 5. Names match `5e-bits/5e-database`, except for differences that are explained. Known ones: that dataset splits shapeshifters into one entry per form, lists swarm variants separately, and lacks the 2024 Octopus. It is used for comparison only, and nothing is copied from it.
 6. Ten stat blocks per version, including the longest and one that crosses a page, are compared with the PDF by eye.
 
@@ -147,7 +150,7 @@ Difficulty classes for terrain come from the SRD's Typical Difficulty Classes: 5
 ```markdown
 # <Encounter name> (proposal)
 
-**Rules:** <2014 or 2024> · **Party:** <number and levels> · **Difficulty:** <rating>
+**Rules:** <2014 or 2024> · **Party:** <number and levels> · **Difficulty:** <rating, and the low-level warning if there is one>
 **Where and when:** <place, and the point in the campaign>
 
 **Situation:** <what the creatures are doing when the party arrives, and why now>
@@ -235,6 +238,11 @@ The smallest setup that ships a bundled `.mjs`:
 **Checks.** The rating matches a separate run of the script. Every statistic matches the data for the right version. Every other number has a source. No contradiction with the latest notes; the Drowned cannot cross an unbroken line of salt. No hint of a held-back secret in the player-facing parts. Hold-back items touched and new facts are listed. The Drowned are shown as using an SRD stat block. There is an objective and a way out without a fight. No file is changed.
 
 **Protocol.** Three runs per case with Haiku 5.5, from a copy of the sample outside this repository, with a comparison without the skill for cases 2 and 3. Pass mark, fixed before the first run: case 1 correct in every run, and every write-up meets every check, except that one unlisted new fact per run is allowed **(call)**.
+
+## Open: for the maintainer
+
+1. **Default difficulty for 2014 below level 5.** This document says Medium. The A5E text calls an easy battle "an appropriate challenge for a tier 1 party", and the warning fires on almost every Medium fight there. Recommended: Easy below level 5, Medium from level 5.
+2. **What happens if the benchmark misses the pass mark.** The sibling's `npc-maker` met a similar mark in 2 of 9 write-ups on Haiku 5.5 and 8 of 9 on Sonnet 5.6, and shipped with that recorded. Recommended: run both models, revise and rerun at most twice, then ship with the results recorded either way. Two failures always block: a changed file, and a number that has no source.
 
 ## Left to the builder
 
