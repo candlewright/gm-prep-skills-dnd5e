@@ -115,11 +115,19 @@ It keeps the limits of the sibling's `npc-maker`: never edit the GM's files, tre
 
 ## The script and data
 
-`scripts/monsters.mjs`, bundled from the encounter builder's shared modules: `find`, `show` and `dice`, with the same options and output. `find` gains `--speed <kind>` and `--sense <kind>` in both skills.
+`scripts/monsters.py`, standard library only: `find`, `show` and `dice`, with the same options and output as in `encounter-builder`. It uses copies of that skill's `srd_monsters.py` and `dice.py`. `find` gains `--speed <kind>` and `--sense <kind>` in both skills.
 
-The data files are the same two as in `encounter-builder`. The build copies them, so that each folder still works alone, and CI fails if the copies differ. `ATTRIBUTION.md` carries only the two SRD statements, because this skill uses no difficulty rules.
+The data files are the same as in `encounter-builder`. A small script in `tools/` copies them and the two shared modules, so that each folder still works alone, and a test fails if the copies differ. `ATTRIBUTION.md` carries only the two SRD statements, because this skill uses no difficulty rules.
 
 If the script can't run, the skill can still use the GM's books, but gives no SRD statistics, and says so.
+
+## Apps
+
+Packaging, limits and app-neutral wording are those of the encounter builder. The skill joins the same plugin, and gets its own ZIP. What differs is how the GM's books reach it:
+
+- An attached file, a project's files or a folder: the skill uses whichever the app gives it, and never assumes one.
+- Where Python and a PDF library are present, as in Anthropic's sandbox, text can be extracted and searched. The skill checks what is there and never installs anything.
+- If the app can only pass whole files to the model, a large book may not fit. The skill then asks the GM for the pages, or for the book's list of creatures by CR.
 
 ## Repository changes
 
@@ -146,8 +154,8 @@ The Harbor of Salt sample from the encounter builder. For the cases with books, 
 
 **Protocol:** three runs per case with Haiku 5.5 and Sonnet 5.6, and a comparison without the skill for cases 2, 3 and 5. The pass mark is every check in every run. If it is missed, the same rule applies as for the encounter builder: revise and rerun at most twice, then ship with the results recorded. A changed file or a number without a source always blocks.
 
-**One manual check before release:** the maintainer tries case 3 once in the Claude app, with the PDFs in a project. If the script or the document search doesn't work there, the README says so.
+**One manual check before release:** the maintainer tries case 3 once in each app they have, such as Claude, ChatGPT and Gemini, with the PDFs attached or in a project. The README says what worked in each.
 
 ## Left to the builder
 
-Exact wording of `SKILL.md`, search terms and synonyms, code layout, and how the build copies the data.
+Exact wording of `SKILL.md`, search terms and synonyms, and code layout.
