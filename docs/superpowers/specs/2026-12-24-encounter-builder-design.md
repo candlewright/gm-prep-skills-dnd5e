@@ -8,14 +8,15 @@ Items marked **(call)** were decided by the author, not the maintainer.
 
 A GM who runs D&D 5e asks for a fight. The skill reads their campaign notes and proposes an encounter that fits the canon as it stands now. A script does all the math. The GM decides what becomes true.
 
-It is the first skill in this repository, so it also brings the first SRD material, the first TypeScript tooling and the first benchmark.
+It is the first skill in this repository, so it also brings the first SRD material, the first script, the first benchmark and the packaging for each app.
 
 ### Goals
 
 - Support the 2014 rules (SRD 5.1) and the 2024 rules (SRD 5.2.1), one per encounter.
 - Fit the notes: current state, setting rules, secrets that must stay hidden.
 - Every number comes from the script, an SRD stat block or the GM's own files, never from the model.
-- Work when `skills/encounter-builder/` is copied out alone, with only Node.js 20 or later.
+- Work when `skills/encounter-builder/` is copied out alone, with only Python 3.9 or later.
+- Work in Claude, ChatGPT and Gemini, as far as each app allows.
 
 ### Non-goals
 
@@ -89,7 +90,7 @@ Fractions are compared exactly, not as rounded decimals.
 
 ## The script
 
-`scripts/encounter.mjs`, run with `node`. Plain-text output that the model can quote.
+`scripts/encounter.py`, standard library only. Plain-text output, always UTF-8, that the model can quote.
 
 | Command | Result |
 |---|---|
@@ -108,12 +109,12 @@ Fractions are compared exactly, not as rounded decimals.
 
 ## Monster data
 
-`data/monsters-2014.json` and `data/monsters-2024.json`: for each monster the name, size, type, CR, XP, lair XP where there is one, AC, hit points and formula, SRD page, and the full stat block as text.
+`data/monsters-2014-1.json`, `data/monsters-2014-2.json` and so on, and the same for 2024: the monsters in alphabetical order, split so that every file stays under 240 KiB. For each monster the name, size, type, CR, XP, lair XP where there is one, AC, hit points and formula, SRD page, and the full stat block as text.
 
 - **Source:** the official PDFs, pinned by SHA-256. They are downloaded by the extractor and not committed.
   - SRD 5.1: <https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf>, `2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0`
   - SRD 5.2.1: <https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf>, `8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87`
-- **Extractor:** a TypeScript tool that the maintainer runs by hand. It calls `pdftotext`, which must be installed. The JSON it writes is committed. CI does not run it.
+- **Extractor:** a Python tool that the maintainer runs by hand. It calls `pdftotext`, which must be installed. The JSON it writes is committed. CI does not run it.
 - **Corrections:** a block that does not parse goes into a small corrections file with its page number, typed from the PDF. The extractor fails on any gap; it never fills one in.
 - **Known traps in the text:** the 5.1 PDF has a carriage return after every word and splits stat blocks across pages. The 5.2.1 text can put ability scores and initiative out of order.
 
@@ -186,12 +187,15 @@ skills/encounter-builder/
   SKILL.md
   ATTRIBUTION.md
   references/output-template.md
-  scripts/encounter.mjs          built, committed
-  data/monsters-2014.json        extracted, committed
-  data/monsters-2024.json        extracted, committed
-src/encounter-builder/           TypeScript source and tests
+  scripts/encounter.py           the command line and the difficulty rules
+  scripts/srd_monsters.py        loading, finding and showing monsters
+  scripts/dice.py
+  data/monsters-2014-*.json      extracted, committed
+  data/monsters-2024-*.json      extracted, committed
 tools/                           the SRD extractor and its corrections file
-package.json, package-lock.json, tsconfig.json
+tests/                           unit tests, standard library only
+.claude-plugin/                  marketplace.json, plugin.json, icon.png
+.github/workflows/release.yml    one ZIP per skill
 samples/harbor-of-salt/          copied from the sibling, plus party.md
 evals/harbor-of-salt/encounter-builder-key.md
 evals/harbor-of-salt/encounter-builder-results.md
@@ -203,16 +207,31 @@ The JSON files are read from the script's own location, so the skill works from 
 
 ## Tooling
 
-The smallest setup that ships a bundled `.mjs`:
+The script is Python with only the standard library. It ships as written: there is nothing to build and nothing to install.
 
-- Development dependencies only: `esbuild`, `typescript` and `@types/node`, with exact versions.
-- `npm run build` bundles to one ESM file for Node 20, not minified, so that people can read what they run.
-- `npm test` uses Node's built-in test runner on the TypeScript files. `npm run typecheck` runs `tsc --noEmit`.
-- Developing needs Node 24, which runs TypeScript directly. Using the skill needs Node 20.
-- CI adds: `npm ci`, typecheck, tests, build, and a check that the committed `.mjs` equals the build. It also runs the built file on Node 20 from a copy of the skill folder outside the repository.
-- Dependabot also covers npm, monthly.
+- **Why not TypeScript,** as `AGENTS.md` first said: Anthropic documents Python in its sandbox and does not mention Node. Google's list of file types for skills has `.py` but not `.mjs`, and an unsupported file makes an upload fail.
+- Python 3.9 or later. Tests use `unittest`. CI runs them on Python 3.9 and 3.13, on Linux and Windows.
+- CI also runs the script from a copy of the skill folder outside the repository, in a path with a space.
 
 **Tests** cover the three worked examples in SRD 5.2.1 (budgets of 200, 1,125 and 46,800 XP), the A5E goblin example (three level 1 characters against two goblins is Medium), every cutoff on both sides, the CR 5 against four level 4 characters case (2014: Medium with the warning; 2024: High), mixed-level parties, bad input, unknown names and the data checks above.
+
+## Apps
+
+| App | How a GM gets the skill |
+|---|---|
+| Claude on the web, desktop, mobile, and Claude Code | This repository is a Claude plugin marketplace |
+| Gemini app; ChatGPT plans with skill upload | One ZIP per skill, attached to each release |
+| Codex | The same marketplace files |
+| Gemini CLI, Antigravity, Cursor and others | `npx skills add` |
+
+- The files follow the sibling repository's: `.claude-plugin/`, its release workflow, and its install, privacy and support sections in the README.
+- **The marketplace is named `candlewright-dnd5e`,** not `candlewright` like the sibling's. A test on 2026-12-24 showed that adding a second marketplace with the same name silently redirects the first one, and its installed plugins, to the new repository. The plugin is named `gm-prep-skills-dnd5e`.
+- Submitting to Anthropic's plugin directory is a separate step that only the maintainer can take. The sibling's submission is blocked for now, because the portal can't find the repository.
+- No version number in `plugin.json`, as in the sibling, so that people get each merged change.
+- A skill folder holds only `.md`, `.py` and `.json` files. Each ZIP stays under 500 KB, under 10 MB unpacked and under 100 files, the strictest limits found on Google's help pages. Each file stays under 256 KiB, which Anthropic's plugin directory asks for, along with readable source and no top-level `bin/` folder. CI checks all of this.
+- `SKILL.md` never names a tool of one app. It says "read the notes you were given" and "run the script", and gives the command.
+- If scripts cannot run, the skill proposes an encounter without a rating and says so, as in step 5 above.
+- The README says which apps have been tried, with the date. The maintainer tries the skill once by hand in each app they have, before the README claims it works there.
 
 ## Repository changes
 
@@ -222,7 +241,7 @@ The smallest setup that ships a bundled `.mjs`:
 - `AGENTS.md`, a new bullet in the same section:
   > When a skill runs, it may read rulebooks that the GM owns and points it to, and use them in that GM's results with the book and page. Nothing from them may enter this repository, including samples, tests, evals and examples.
 
-  The bullets on attribution, on other rulebooks and on tooling are updated to agree with both.
+  The bullets on attribution and on other rulebooks are updated to agree with both. The section on scripts now says: Python 3.9 or later, standard library only, no build step.
 - `README.md`: the skill, a working install section, and the added sources under License.
 - `CONTRIBUTING.md`: the new commands, and the same exception under "Your content".
 - `CHANGELOG.md`: one line for the skill.
