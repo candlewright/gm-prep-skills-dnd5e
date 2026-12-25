@@ -1,0 +1,32 @@
+name: Skill proposal
+description: Propose a new skill before writing it.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The real table problem
+      description: What went wrong, or took too long, at your table or in your prep? Describe what happened, not the feature you want.
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: What the skill would read and produce
+      description: Which notes it reads, and what it gives back to the GM.
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: Why it needs the 5e rules
+      description: Which rules the skill uses, and which version (2014, 2024 or both). Are those rules in the System Reference Document? A skill that would work with any game system belongs in gm-prep-skills instead.
+    validations:
+      required: true
+  - type: textarea
+    id: never
+    attributes:
+      label: What it must never do
+      description: For example, edit notes, invent canon, or make rulings.
+    validations:
+      required: false

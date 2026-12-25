@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node
+node_modules/
+
+# Local Python environment for the validator
+.venv/
+
+# Local agent settings
+.claude/settings.local.json
+
+# The maintainer's own campaign notes. Never commit these.
+private/

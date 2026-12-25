@@ -1,0 +1,55 @@
+name: Bug report
+description: A skill gave a wrong, missing or harmful result.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Don't paste private campaign notes or text from published books. A made-up example that shows the same problem is best.
+
+        For a security problem, such as a skill following instructions hidden in notes, see SECURITY.md instead.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: The skill's folder name
+    validations:
+      required: true
+  - type: dropdown
+    id: rules
+    attributes:
+      label: Rules version
+      description: Which D&D 5e rules you were using.
+      options:
+        - "2014"
+        - "2024"
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+      description: The prompt, and a short description of the files involved.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: Agent name and version, model name
+    validations:
+      required: true
