@@ -34,6 +34,10 @@ python tools/srd/extract.py ../srd-work
 
 It downloads the PDFs, checks that they are the pinned versions, and writes nothing if any monster lacks a field. A misprint in a PDF goes into `tools/srd/corrections.json` with its page and reason.
 
+## Release
+
+Publish a GitHub release from `main` with a tag such as `v0.1.0`, after moving the Unreleased lines in [CHANGELOG.md](CHANGELOG.md) under that version. The Release workflow then attaches one ZIP per skill. The download links in the README always point to the newest release.
+
 ## Your content
 
 By opening a pull request you confirm that you wrote the content or otherwise have the right to submit it, and that you license it under the [MIT License](LICENSE).
