@@ -4,13 +4,13 @@
 
 Open [Agent Skills](https://agentskills.io) for game masters. Every skill here needs the D&D 5e rules. Skills that work with any game system live in [gm-prep-skills](https://github.com/candlewright/gm-prep-skills).
 
-> **Status: early drafts.** Each skill has been run against one sample scenario on two models, and its wording was tuned on that same sample. Expect mistakes on your own notes.
+> **Status: early drafts.** Each skill has been run against one sample scenario on two models, and its wording was tuned on that same sample. The results contain spoilers for the sample. Expect mistakes on your own notes.
 
 ## Skills
 
 | Skill | What it does | Status |
 |---|---|---|
-| [encounter-builder](skills/encounter-builder/SKILL.md) | Builds one fight that fits your notes, for the 2014 or the 2024 rules: SRD monsters or one from a book you provide, a difficulty rating worked out by a script, terrain, tactics, an objective, a way out without a fight, and an easier and a harder version. | STATUS |
+| [encounter-builder](skills/encounter-builder/SKILL.md) | Builds one fight that fits your notes, for the 2014 or the 2024 rules: SRD monsters or one from a book you provide, a difficulty rating worked out by a script, terrain, tactics, an objective, a way out without a fight, and an easier and a harder version. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/encounter-builder-results.md) |
 
 ## Install
 
