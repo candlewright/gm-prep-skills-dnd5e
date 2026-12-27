@@ -51,7 +51,7 @@ This method belongs to the skill. The SRD has no chase rules.
 - **The pursuer:** <each thing you say of how they move, sense, hunt or leave traces, what draws or stops them, and what they want>
 - **The way:** <each lane, fork, wall, stair, door or other lasting thing that you added, with its obstacle, and where one place lies from another>
 - **People:** <who is where at this hour, and what they do or know>
-- **Events and things:** <what happens around them, such as a bell that rings, each thing that they find and need, whose it is, and how they came to be here>
+- **Events and things:** <what happens around them, such as a noise, each thing that they find and need, whose it is, and how they came to be here>
 
 ## Touches your hold-back list
 
