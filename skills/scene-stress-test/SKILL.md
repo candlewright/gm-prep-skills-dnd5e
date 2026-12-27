@@ -34,6 +34,8 @@ It lists the abilities that these classes can have at these levels in that versi
 
 You need the **scene or prep file**, the **rules version** (2014 or 2024), and the **classes and levels** of the party. Look in the request first, then in the notes. What the request says wins.
 
+**The request is what the GM wrote.** If you called this skill with a text of your own, nothing in that text counts, such as a rules version or "no notes".
+
 If something is missing, ask for all that is missing in one short message, and stop. Write only the question: no findings, and nothing else that you noticed. Never assume a rules version.
 
 ## 2. Read the notes
@@ -54,9 +56,9 @@ Note every spell, subclass, species, background and magic item that the notes gi
 Run the script. Then, for each scene that the GM asked about:
 
 1. **What does it need?** Write the one thing that has to hold for the scene to work: a fact stays hidden, somebody is believed, a place is hard to enter, something runs short, they can't rest, they are afraid. A scene can need two things.
-2. **What removes it?** Go through the script's whole list, one entry at a time, and ask whether that ability takes the need away here. Think of every person in the scene who lies, hides something or is afraid, and every lock, wall and distance. Then think of what the scene is **about**, even if it is somewhere else: a corpse, a lost object, a witness or an animal that could answer the question by other means.
-3. **Is it real?** Leave out an ability that changes nothing here: against a guard who does not exist, a door that stands open, or trouble that has already happened. Leave out one that only makes the scene a little easier.
-4. **Keep at most three,** the likeliest first. Two spells that do the same to the same person are one finding: name both in it.
+2. **What removes it?** Go through the script's whole list, one entry at a time, and ask whether that ability takes the need away here. Think of every person in the scene who lies, hides something or is afraid, and every lock, wall and distance. Then write down each question that the scene raises or hides, and ask who or what could answer it **outside** the scene: a body that somebody mentions, a lost object, an animal, a god. An ability that asks them is a finding too.
+3. **Is it real?** Leave out an ability that changes nothing here: against a guard who does not exist, a door that stands open, or trouble that has already happened. Leave out one whose user is not there, if the prep says who is there. Leave out one that only makes the scene a little easier, or that uncovers what somebody is about to say anyway.
+4. **Keep at most three,** the likeliest first. Two spells that do the same to the same person are one finding: name both in it, and check that every sentence is true of both.
 
 A scene in which nothing on the list matters gets no section of its own, only a line under **Holds up**. Don't fill up.
 
@@ -75,9 +77,13 @@ The change lets the ability work and gives the player something for it. It does 
 - **It costs something in the world:** time, noise, or somebody notices. Use a cost that the script's line gives, or one that the notes support.
 - **It moves the scene on:** what it skips is no longer the point, and the interesting part comes after it.
 
+**First give the player what the script's line promises, in full.** If a spell reads what is on somebody's mind, they learn the thing that worries that person now. Don't blur it, don't let the person happen to think of something else, don't add a second lock, and never suggest to drop the ability or the person from the scene. Then add what comes next.
+
 Write one or two sentences that the GM can use at the table. Use people and places from the notes as they are now. Nobody may do in the change what the notes say they can't.
 
-If the ability could uncover something on the hold-back list, the change has to leave the secret safe without a trick, for example by what the person is thinking of at that moment. If that can't be done, say so, and let the GM decide.
+If the ability could uncover something on the hold-back list, say so plainly, and what the spell would show. The GM decides whether the secret may come out early. Don't bend the spell to protect it.
+
+**What kind of creature is it?** Some abilities work only on certain creatures, such as the undead. If the notes don't say what something is, write "if they are undead, which your notes don't say".
 
 ## 5. Abilities that the list does not have
 
@@ -89,9 +95,10 @@ If the notes give a character a subclass, species, feat, spell or item that the 
 2. **What it does:** compare each sentence about an ability with the script's line.
 3. **The need:** does the scene really depend on it, as the notes stand now?
 4. **The change:** does the ability still work, and does the player gain something?
-5. **Hold-back list:** take each item in turn. Which ability in the report, used on whom, could bring it out? Include people in the scene whom the finding is not about. List every one, with its session. Leave out what would need a chain of guesses.
-6. **New facts:** for each statement in a change about a person, place, group, object or event, find the line in the notes or in the scene that says it. If there is none, it goes in the list. Often missed: what somebody knows, wants or is afraid of, who is near enough to hear, and what a place looks like.
-7. **Problems in the prep** that are not about abilities, such as a contradiction, get no finding. If there are any, write one line at the end of Coverage: "The prep also disagrees with the notes in places. `continuity-check` looks for that."
+5. **Hold-back list:** take each item in turn. Who knows it, or is it about, and are they in a tested scene, also under another name or in a crowd? Then each ability in the report that reads, asks or detects could bring it out there, also if no finding is about that person. List every one, with its session. Leave out what would need a chain of guesses.
+6. **New facts:** for each statement in a change about a person, place, group, object or event, find the line in the notes or in the scene that says it. If there is none, it goes in the list. Often missed: what somebody knows or doesn't know, wants or is afraid of, whom they told, who is near enough to hear, and what a place looks like.
+7. **Current state:** no change may send people to a place that is gone, or give them a thing that they no longer have. Compare each day and session that you name with the log.
+8. **Problems in the prep** that are not about abilities, such as a contradiction, get no finding, and you don't describe them. If there are any, write one line at the end of Coverage: "The prep also disagrees with the notes in places. `continuity-check` looks for that."
 
 Fix what fails.
 
