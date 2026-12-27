@@ -113,7 +113,7 @@ Go through the draft one sentence at a time.
    - how they arrive, behave and leave
    - a lasting feature of a place: stairs, a wall, a shed, a cellar
    - where one place lies from another, such as "the mill behind the church", and who is there at that hour. Unless the fight needs it, name only the place
-6. **Numbers:** find every game number in the draft in the script's output, the notes, the file or the list of difficulty classes. Remove any that you cannot find.
+6. **Numbers:** find every game number in the draft in the script's output, the notes, the file or the list of difficulty classes. Remove any that you cannot find. This includes numbers in an explanation, such as how many of another creature a fight would need: run `rate` for it, or leave it out.
 7. **Sources:** does each place you cite say what you use it for?
 8. **What you say about the notes:** compare each "as in Session 2", "since the flood" and "your notes don't mention" with the line itself: the session, the day, the order of events, how long it lasted. Check which day a span of time is counted from: time before an earlier event is not time before now.
 
