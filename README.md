@@ -14,6 +14,7 @@ Open [Agent Skills](https://agentskills.io) for game masters. Every skill here n
 | [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three existing stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/stat-block-picker-results.md) |
 | [trap-and-hazard-maker](skills/trap-and-hazard-maker/SKILL.md) | Makes one trap or natural hazard for a place in your notes: a sign before any roll, a way past it that needs no roll, who built it and why, and numbers from the SRD tables or example traps, with their page. | Draft. Tested on one sample, [no clear miss on Sonnet, not passed on Haiku](evals/harbor-of-salt/trap-and-hazard-maker-results.md) |
 | [escape-scene](skills/escape-scene/SKILL.md) | Writes one scene in which the party runs from something it can't beat: warning signs, a way out they know of, five different obstacles on two short tracks, what this party's spells and features can do, and what being caught means. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/escape-scene-results.md) |
+| [scene-stress-test](skills/scene-stress-test/SKILL.md) | Checks your prepared scenes against your party's own spells and class features. Names the few that would end or skip a scene, and gives one small change for each that keeps the scene alive and still rewards the ability. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/scene-stress-test-results.md) |
 
 ## Install
 
@@ -38,7 +39,7 @@ You need [Python](https://www.python.org/downloads/) 3.9 or later.
 
 These take one skill at a time, as a ZIP file. Download the ones you want:
 
-[encounter-builder](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/encounter-builder.zip) · [stat-block-picker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/stat-block-picker.zip) · [trap-and-hazard-maker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/trap-and-hazard-maker.zip) · [escape-scene](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/escape-scene.zip)
+[encounter-builder](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/encounter-builder.zip) · [stat-block-picker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/stat-block-picker.zip) · [trap-and-hazard-maker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/trap-and-hazard-maker.zip) · [escape-scene](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/escape-scene.zip) · [scene-stress-test](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/scene-stress-test.zip)
 
 - **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
 - **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
@@ -98,6 +99,10 @@ For a scene in which running is the right choice, ask:
 
 > Write an escape scene: the mill ghosts hunt the party down the lane. 2024 rules.
 
+To find out what your players' magic does to your plans, ask:
+
+> Stress-test prep-10.md against my party. 2024 rules.
+
 ### Using your own books
 
 The skills know only the free SRD monsters. To widen the choice, give your agent the bestiaries you own, as PDF or text files:
@@ -117,6 +122,7 @@ A book for other rules works too: the option is labelled, and you decide. The bo
 - `stat-block-picker` can overlook a need, such as swimming, or leave out a book that has a match, in about half of the answers on smaller models. Read the "What it needs" line first: if something is missing there, say so and ask again.
 - `trap-and-hazard-maker` can place a trap where your party has already walked, or miss a new fact in its list, in about half of the traps on smaller models. For the 2024 rules it builds on the few example traps of the SRD, so the effects repeat.
 - `escape-scene` uses a method of its own, because the SRD has no chase rules. It can miss a new fact in its list or get a detail of your notes wrong, in most scenes on smaller models. If it stops after saying that the scene is coming, tell it to go on.
+- `scene-stress-test` knows 60 spells and features of the SRD, and nothing from other books. On smaller models most reports have a slip, such as a spell cast by somebody who is not in the scene. Use the list of abilities, and check the suggested changes.
 - `encounter-builder` proposes new material. It can miss a new fact in its list or contradict a detail in your notes, more often on smaller models, so read the encounter before you use it.
 
 ## Privacy and support
