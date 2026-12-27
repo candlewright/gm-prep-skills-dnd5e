@@ -11,7 +11,7 @@ Open [Agent Skills](https://agentskills.io) for game masters. Every skill here n
 | Skill | What it does | Status |
 |---|---|---|
 | [encounter-builder](skills/encounter-builder/SKILL.md) | Builds one fight that fits your notes, for the 2014 or the 2024 rules: SRD monsters or one from a book you provide, a difficulty rating worked out by a script, terrain, tactics, an objective, a way out without a fight, and an easier and a harder version. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/encounter-builder-results.md) |
-| [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three existing stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/stat-block-picker-results.md) |
+| [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three existing stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/stat-block-picker-results.md) |
 
 ## Install
 
@@ -104,7 +104,7 @@ A book for other rules works too: the option is labelled, and you decide. The bo
 - **A rating is not a promise.** It counts levels and challenge ratings. It knows nothing about your players' tactics, magic items or how rested they are.
 - **SRD 5.1 has no rules for building encounters.** Ratings for 2014 use the method of the A5E System Reference Document, and will differ from the table in the 2014 Dungeon Master's Guide. Ratings for 2024 use the XP budgets of SRD 5.2.1.
 - A monster from a book for other rules is rated only by its challenge rating, with a warning.
-- `stat-block-picker` can overlook a need, such as swimming, or leave out a book that has a match, more often on smaller models. Read the "What it needs" line first: if something is missing there, say so and ask again.
+- `stat-block-picker` can overlook a need, such as swimming, or leave out a book that has a match, in about half of the answers on smaller models. Read the "What it needs" line first: if something is missing there, say so and ask again.
 - `encounter-builder` proposes new material. It can miss a new fact in its list or contradict a detail in your notes, more often on smaller models, so read the encounter before you use it.
 
 ## Privacy and support
