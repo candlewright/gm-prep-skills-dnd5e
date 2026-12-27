@@ -30,7 +30,7 @@
 ## New facts this adds to your canon
 
 - **The maker:** <who built it, for whom they worked, when, why, against whom, how they pass it, and how they know what they act on>
-- **The place:** <each stair, beam, drain, yard, wall or other lasting thing that you added, what it is made of, whether it is in use, and what survived a fire or a flood>
+- **The place:** <each room, wall, fitting or other lasting thing that you added, what it is made of, its condition, and whether it is in use>
 - **Others:** <who can hear it, who looks in, whom it does not affect, and anything else>
 
 ## Touches your hold-back list
@@ -71,7 +71,7 @@ Every number comes from the script, for the notes of an invented campaign.
 **Effect:** A weighted, 10-foot-square Net falls on the first creature that crosses. It must succeed on a DC 12 Dexterity saving throw or have the Restrained condition until it escapes. A creature that is Huge or larger succeeds automatically. Instantaneous.
 **Finding it:** As a Search action, a DC 11 Wisdom (Perception) check shows the trip wire and the Net above it.
 **Getting past it:**
-- **Without a roll:** Once the wire is found, cut it or step over it. Or set it off from the ladder by throwing something across the clean stripe.
+- **Without a roll:** Set it off from the ladder by throwing something across the clean stripe. Or feel along the stripe with a pole until it meets the wire, then step over it.
 - Caught already: a creature can take an action to make a DC 12 Strength (Athletics) check, freeing itself or another creature within its reach.
 
 **Afterwards:** It does not reset. Mirel looks in at noon each day, and will want to know who cut her fishing net.

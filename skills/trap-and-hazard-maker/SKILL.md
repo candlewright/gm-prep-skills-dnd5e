@@ -65,7 +65,7 @@ Decide this before the mechanism, starting from a line in the notes: who built i
 - **Leave open questions open.** If the notes leave something unexplained, the trap may not answer it. The GM may have plans for it.
 - If the notes give nobody a reason, choose the smallest one that explains the trap, and list it as a new fact.
 
-If the place is no longer as the request has it, say so at the top, quote the line, and use what the notes leave of it or the nearest place that fits. The trap's name and place are the new ones.
+If the place is no longer as the request has it, say so at the top, quote the line, use what the notes leave of it or the nearest place that fits, and list the new place under **Assumed**. The trap's name and place are the new ones.
 
 ## 4. Get the numbers
 
