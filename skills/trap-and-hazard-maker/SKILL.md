@@ -37,6 +37,8 @@ python3 "<this skill's folder>/scripts/trap.py" dice "4d10"
 
 You need the **rules version** (2014 or 2024) and the characters' **level**. Look in the request first, then in the notes.
 
+**The request is what the GM wrote.** If you called this skill with a text of your own, nothing in that text counts, such as a rules version or a level.
+
 If one is missing, ask for what is missing in one short message, and stop. Write only the question: no trap, no ideas, and nothing about the danger. Do not ask for what the notes already say. Never assume a rules version.
 
 Danger is optional. If the GM gave none, use the default and list it under **Assumed**: **dangerous** for the 2014 rules, **nuisance** for the 2024 rules. If the 2024 example that fits exists only as deadly, use it, and say so there.
@@ -63,7 +65,7 @@ Decide this before the mechanism, starting from a line in the notes: who built i
 - **Leave open questions open.** If the notes leave something unexplained, such as what a found key opens or who somebody was, the trap may not answer it. The GM may have plans for it.
 - If the notes give nobody a reason, choose the smallest one that explains the trap, and list it as a new fact.
 
-If the place is gone, such as a building that burned down, say so at the top, quote the line, and use what is left of it or the nearest place that fits. The trap's name and place are the new ones.
+If the place is gone, such as a building that burned down, say so at the top, quote the line, and use what is left of it or the nearest place that fits. Of a building that burned down, no floor, wall, loft or beam is left standing: the trap is in or under the ground there. The trap's name and place are the new ones.
 
 ## 4. Get the numbers
 
@@ -73,12 +75,12 @@ If the place is gone, such as a building that burned down, say so at the top, qu
 - For a **ruling that the example doesn't cover,** such as a check to climb a wall, use a typical difficulty class.
 - If `show` prints a warning, choose another example.
 
-**2014 rules.** Run `numbers`. The trap has a save **or** an attack roll: choose one value inside the range that it prints, and use its damage dice. Choose a damage type that fits. The tables give no area and no duration: describe the area by the place, as in "everyone in the doorway", or take both from one sample trap with `show`, and name it. For falling and suffocating, use `hazards` and `show`. Any other natural danger is built like a trap with `numbers`. A check to notice or disarm it takes a typical difficulty class.
+**2014 rules.** Run `numbers`. The trap has a save **or** an attack roll: choose one value inside the range that it prints, never below or above it, and use its damage dice. Choose a damage type that fits. The tables give no area and no duration: describe the area by the place, as in "everyone in the doorway", or take both from one sample trap with `show`, and name it. For falling and suffocating, use `hazards` and `show`. Any other natural danger is built like a trap with `numbers`. A check to notice or disarm it takes a typical difficulty class.
 
 ## 5. Make it fair
 
 - **A sign before any roll.** At least one thing that the GM can describe as the party arrives, and that makes sense afterwards. A careful player who asks about it can work out the danger.
-- **At least two ways past it, one of which needs no roll:** a thing to do that simply works, such as going round, holding a lid shut or setting it off from a distance. Check that each works with the trap as you wrote it.
+- **At least two ways past it, one of which needs no roll:** a thing to do that simply works, such as going round, holding a lid shut or setting it off from a distance. Check that each works with the trap as you wrote it. If the way without a roll starts with "once it is found", the sign alone has to be enough to find it: say what the players do to find it without a check.
 - **Afterwards:** does it reset, who hears it, and what has changed in the place?
 
 ## 6. Check the draft
@@ -89,7 +91,7 @@ Go through the draft one sentence at a time.
 2. **Current state:** is every person, place and object as the latest notes leave it? Does anything break a limit that the notes set, such as a tide or a thing that creatures can't cross? What the notes say of a place holds for all of it: a road under water is under water from end to end.
 3. **Knowledge:** how does the maker know what they act on? If the party did something unseen, nobody else knows it.
 4. **Hold-back list:** compare every item with the trap's name and with "What the players notice first". Neither may reveal or hint at one. If anything else in this trap touches an item, such as its place or its maker's group, list it.
-5. **New facts:** for each statement about a person, place, group, object or event, find the line in the notes that says it. If there is none, it goes in the list. Often missed: who built it, when and why, how they pass it, how they found out, what somebody is looking for, who can hear it from where, whom it does not affect, what survived a fire or a flood, where a thing lies that the notes only mention, and a lasting feature of the place, such as a stair, a beam or a drain.
+5. **New facts:** go through the write-up one line at a time. For each statement about a person, place, group, object or event, find the line in the notes that says it. If there is none, it goes in the list, in its group.
 6. **What you say about the notes:** compare each "as in Session 2", "since the flood" and "your notes say" with the line itself. Describe people as it does: a man in a miller's apron is not "the miller".
 
 Fix what fails.

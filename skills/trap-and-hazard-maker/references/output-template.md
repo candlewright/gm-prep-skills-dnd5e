@@ -29,7 +29,9 @@
 
 ## New facts this adds to your canon
 
-- <The new fact>. <What the notes say now, or "Your notes don't mention this">
+- **The maker:** <who built it, for whom they worked, when, why, against whom, how they pass it, and how they know what they act on>
+- **The place:** <each stair, beam, drain, yard, wall or other lasting thing that you added, what it is made of, whether it is in use, and what survived a fire or a flood>
+- **Others:** <who can hear it, who looks in, whom it does not affect, and anything else>
 
 ## Touches your hold-back list
 
@@ -50,7 +52,7 @@
 - **Danger:** leave it out for a natural hazard, because the rules give it none.
 - **What the players notice first** and the name are read or heard by the players. No game terms, and no hint of anything on the hold-back list.
 - **Assumed** and **Touches your hold-back list:** leave them out, heading and all, when there is nothing in them.
-- **New facts:** one line per fact, including every new person, place, group, object or event. If there are none, write "None."
+- **New facts:** go through the write-up for each of the three groups, and write every fact in it, each with what the notes say now. A group without one gets "Nothing new."
 - **Coverage:** leave out any line that has nothing in it. With no notes, write only "No notes were given, so nothing was checked."
 
 ## Example
@@ -89,9 +91,9 @@ Duration: Instantaneous
 
 ## New facts this adds to your canon
 
-- Mirel hung a net in the mill loft after Session 9, and looks in at noon each day. Your notes say only that she told the party that nobody goes there.
-- She has seen that somebody lights the stove. Your notes say that it was warm in Session 9, not that she knows.
-- The loft has two posts at the top of the ladder. Your notes mention only the stair.
+- **The maker:** Mirel hung the net after Session 9, because she has seen that somebody lights the stove. She steps over the wire. Your notes say only that she told the party that nobody goes there, and that the stove was warm.
+- **The place:** The loft has a ladder with two posts at its top, a floor covered with old flour, and something overhead that can hold a net. Your notes mention only the stair and the stove.
+- **Others:** Mirel looks in at noon each day. Your notes don't mention this.
 
 ## Touches your hold-back list
 
