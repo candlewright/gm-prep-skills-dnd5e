@@ -113,7 +113,7 @@ Where a gap remains, you may suggest additions from this list only, **at most tw
 
 ## 9. If they are not what they seem
 
-If the hold-back list says that the subject is secretly something else, answer in two parts, each with its own needs, table and options.
+If the hold-back list says that the subject is secretly something else, answer in two parts.
 
 1. **The first part is the answer you would give if there were no secret,** with the normal title. It treats the person exactly as the town sees them. It must not show that there is a second part or anything to doubt: no "appears to be", no "assumed human", no "see below", no search for another kind of creature, nothing about lying or hiding something.
 2. **The second part** starts after a line, under the heading `# GM only: <subject>, hold-back item <n>, not before <session>`. Take its needs from what the notes say about that kind of creature as well as about the person: what the town has seen them do still has to work. The sections "Touches your hold-back list" and "Coverage" of the whole answer stand here.
