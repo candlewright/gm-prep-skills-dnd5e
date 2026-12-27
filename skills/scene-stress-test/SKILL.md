@@ -83,7 +83,7 @@ Write one or two sentences that the GM can use at the table. Use people and plac
 
 If the ability could uncover something on the hold-back list, say so plainly, and what the spell would show. The GM decides whether the secret may come out early. Don't bend the spell to protect it.
 
-**What kind of creature is it?** If the script's line has an "if", write it into the finding: "if it is a beast, which your notes don't say".
+**What kind of creature is it?** If an ability works only on some kinds of creature, such as humanoids, beasts or undead, and the notes don't say which kind this one is, write that into the finding: "if it is a beast, which your notes don't say".
 
 ## 5. Abilities that the list does not have
 

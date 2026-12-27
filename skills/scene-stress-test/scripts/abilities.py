@@ -76,8 +76,8 @@ def list_command(args):
              '"known": every character of that class and level has it. "could have": the class can have it.', ""]
     lines += listed or ["Nothing on the list for these classes and levels."]
     if by_feat:
-        lines += ["", "Through a feat (Magic Initiate, which the Acolyte and Sage backgrounds give). Unlikely, "
-                      "unless the notes say so:", ""] + by_feat
+        lines += ["", "Through a feat (Magic Initiate, which the Acolyte and Sage backgrounds give). Only if the "
+                      "notes give a character that feat or background:", ""] + by_feat
     return "\n".join(lines + ["", MISSING])
 
 
