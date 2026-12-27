@@ -10,7 +10,7 @@
 **Assumed:** <each default used, such as the difficulty or the place>
 
 **Situation:** <what the creatures are doing when the party arrives, and why now>
-**They want:** <goal>
+**They want:** <goal, from the notes or listed below as a new fact>
 **Objective for the party:** <something other than killing everything>
 
 | Creature | Count | Stat block | CR | AC | HP |
@@ -19,8 +19,8 @@
 **Terrain:** <two or three things that someone can use>
 **Tactics:** <opening move, what they do together, when they flee or give up>
 **Ways to end it without a fight:** <at least one>
-**Easier:** <the change, with its rating and any warning>
-**Harder:** <the change, with its rating and any warning>
+**Easier:** <every creature with its count>. <Rating, and any warning>
+**Harder:** <every creature with its count>. <Rating, and any warning>
 **What the players notice first:** <safe to describe aloud>
 
 ## The math
@@ -58,7 +58,7 @@
 - **Stat block:** the SRD name with its page, or the GM's file.
 - **Assumed** and **Stat blocks from your files:** leave them out, heading and all, when there is nothing in them.
 - **What the players notice first** and the encounter's name are read or heard by the players. No game terms, and no hint of anything on the hold-back list.
-- **New facts:** one line per fact, including every new person, place, group, object or event. Where the furniture stands is not a new fact. If there are none, write "None."
+- **New facts:** one line per fact, including every new person, place, group, object or event. What the creatures want and the lasting features of a place count too. Where a barrel stands does not. If there are none, write "None."
 - **Touches your hold-back list:** only items that this fight touches. Leave the section out if there are none.
 - **Coverage:** leave out any line that has nothing in it. With no notes, write only "No notes were given, so nothing was checked."
 
@@ -85,8 +85,8 @@ The rating and every number come from the script, for the notes of an invented c
 **Terrain:** The gate bar, which one person can drop to split the road. The handcart, loose on a slope. A lamp on a post, the only light.
 **Tactics:** Two carters shoot from behind the cart while Hob goes for whoever carries the light. They leave the flour and run once Hob is down.
 **Ways to end it without a fight:** Offer them their wages, or prove that the league has already sold the flour.
-**Easier:** Leave Hob out: 4 Bandits. Easy, with an encounter CR of 1 instead of 2.
-**Harder:** Add one carter: 5 Bandits and 1 Thug. Medium.
+**Easier:** 4 Bandits, without Hob. Easy, with an encounter CR of 1 instead of 2.
+**Harder:** 5 Bandits and 1 Thug. Medium.
 **What the players notice first:** The gate is barred, though nobody bars it at night. A wheel creaks, and someone hisses at it to be quiet.
 
 ## The math
@@ -108,6 +108,8 @@ Total hit points: 76
 - The league has not paid its carters since the flood. Your notes say that the boats were lost, but nothing about wages.
 - Hob is the lead carter. Your notes don't mention him.
 - Someone told the carters that the gate would be empty. Your notes don't mention this.
+- The carters want to steal the mill's last flour. Your notes give them no plan.
+- The gate has a bar and a lamp on a post, and the road slopes there. Your notes only say where it stands.
 
 ## Drawn from your notes
 

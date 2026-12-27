@@ -71,7 +71,11 @@ A file titled "(proposal)" is not canon.
 
 Decide this before you look for monsters: who is there, what they want, and why now, starting from a line in the notes. A fight that could be dropped into any campaign is a failure.
 
-If the request conflicts with the notes, such as a fight in a building that burned down, say so at the top, quote the line, and write the nearest encounter that fits.
+**What do the creatures want?** Look for it in the notes. If the notes don't say, choose the smallest goal that explains the fight, and list it as a new fact. Report what the notes say exactly: if ghosts "walked the lane until dawn", then dawn ends their visit and does not start it.
+
+Never put a person from the hold-back list in the fight, and never say that one of the creatures is that person.
+
+If the request conflicts with the notes, such as a fight in a building that burned down, say so at the top, quote the line, and write the nearest encounter that fits. Its name and place are the new ones. Of a ruined place, use only what the notes leave standing.
 
 ## 4. Choose the creatures
 
@@ -90,7 +94,7 @@ If that book is for the other rules version or another system, use the creature 
 
 ## 5. Rate it
 
-Run `rate`. Change the creatures or their number until the rating is the one asked for, or the default. Then run `rate` again for the easier and for the harder version. Both need a rating that the script gave, and each changes the number or kind of creatures. Settle all three before you write, and write only the result, never how you got there.
+Run `rate`. Change the creatures or their number until the rating is the one asked for, or the default. Then run `rate` again for the easier and for the harder version. Both need a rating that the script gave, and each changes the number or kind of creatures. Give each as the full list of creatures that you rated, not as a change to the main fight. Settle all three before you write, and write only the result, never how you got there.
 
 For the 2014 rules, the script may print a warning that the fight might be deadly. **Show that warning wherever the script gave it:** beside the main rating, and beside "Easier" and "Harder". It does not change the rating.
 
@@ -104,7 +108,11 @@ Go through the draft one sentence at a time.
 2. **Setting rules:** does anything break a limit that the notes set, for the creatures as well as the party?
 3. **Knowledge:** how does each person or creature know what they act on?
 4. **Hold-back list:** compare every item with the encounter's name and with "What the players notice first". Neither may reveal or hint at one. If anything else in this fight touches an item, list it. An item that the fight does not touch is not listed.
-5. **New facts:** does a sentence say something about an existing person, place, group, object or event that the notes do not say? Does it introduce a new named one, or a new habit, motive or ability of a creature in the notes? List every yes.
+5. **New facts:** go through the name, the place, the situation, what they want, the terrain, the tactics and the ending. For each statement, find the line in the notes that says it. If there is none, it goes in the list. The ones that are easy to miss:
+   - what the creatures want, and whom they are after
+   - how they arrive, what they do when it ends, and whether they speak
+   - a lasting feature of a place: stairs, a wall, a shed, a cellar
+   - where one place lies from another, and who is there at that hour
 6. **Numbers:** find every game number in the draft in the script's output, the notes, the file or the list of difficulty classes. Remove any that you cannot find.
 7. **Sources:** does each place you cite say what you use it for?
 
