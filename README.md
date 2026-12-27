@@ -12,6 +12,7 @@ Open [Agent Skills](https://agentskills.io) for game masters. Every skill here n
 |---|---|---|
 | [encounter-builder](skills/encounter-builder/SKILL.md) | Builds one fight that fits your notes, for the 2014 or the 2024 rules: SRD monsters or one from a book you provide, a difficulty rating worked out by a script, terrain, tactics, an objective, a way out without a fight, and an easier and a harder version. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/encounter-builder-results.md) |
 | [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three existing stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet](evals/harbor-of-salt/stat-block-picker-results.md) |
+| [trap-and-hazard-maker](skills/trap-and-hazard-maker/SKILL.md) | Makes one trap or natural hazard for a place in your notes: a sign before any roll, a way past it that needs no roll, who built it and why, and numbers from the SRD tables or example traps, with their page. | Draft. Tested on one sample, [no clear miss on Sonnet, not passed on Haiku](evals/harbor-of-salt/trap-and-hazard-maker-results.md) |
 
 ## Install
 
@@ -36,7 +37,7 @@ You need [Python](https://www.python.org/downloads/) 3.9 or later.
 
 These take one skill at a time, as a ZIP file. Download the ones you want:
 
-[encounter-builder](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/encounter-builder.zip) · [stat-block-picker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/stat-block-picker.zip)
+[encounter-builder](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/encounter-builder.zip) · [stat-block-picker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/stat-block-picker.zip) · [trap-and-hazard-maker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/trap-and-hazard-maker.zip)
 
 - **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
 - **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
@@ -88,6 +89,10 @@ To find a stat block for something in your notes, ask:
 
 You get a table of up to three, each with its source and page, and what doesn't fit your notes.
 
+For a trap or a danger of the place, ask:
+
+> Put a trap in the loft of the flooded mill. 2024 rules, level 5.
+
 ### Using your own books
 
 The skills know only the free SRD monsters. To widen the choice, give your agent the bestiaries you own, as PDF or text files:
@@ -105,11 +110,12 @@ A book for other rules works too: the option is labelled, and you decide. The bo
 - **SRD 5.1 has no rules for building encounters.** Ratings for 2014 use the method of the A5E System Reference Document, and will differ from the table in the 2014 Dungeon Master's Guide. Ratings for 2024 use the XP budgets of SRD 5.2.1.
 - A monster from a book for other rules is rated only by its challenge rating, with a warning.
 - `stat-block-picker` can overlook a need, such as swimming, or leave out a book that has a match, in about half of the answers on smaller models. Read the "What it needs" line first: if something is missing there, say so and ask again.
+- `trap-and-hazard-maker` can place a trap where your party has already walked, or miss a new fact in its list, in about half of the traps on smaller models. For the 2024 rules it builds on the few example traps of the SRD, so the effects repeat.
 - `encounter-builder` proposes new material. It can miss a new fact in its list or contradict a detail in your notes, more often on smaller models, so read the encounter before you use it.
 
 ## Privacy and support
 
-- **What it is:** written instructions for your AI agent, Python scripts and monster data from the SRD. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
+- **What it is:** written instructions for your AI agent, Python scripts and data from the SRD. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
 - **Your notes:** your agent reads them, so they go to the AI service you use, under that service's terms.
 - **What it runs:** a word count of your notes, Python scripts and, to search a PDF, a tool that is already there, on your computer or in the app's sandbox. The scripts use no network and write no files.
 - **Help and bugs:** [open an issue](https://github.com/candlewright/gm-prep-skills-dnd5e/issues/new/choose). Leave out private notes and text from books. For a security problem, follow [SECURITY.md](SECURITY.md).

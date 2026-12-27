@@ -9,9 +9,13 @@ import sys
 from pathlib import Path
 
 SOURCE = "encounter-builder"
-MODULES = ["scripts/dice.py", "scripts/lookup.py", "scripts/srd_monsters.py"]
-# Skill: the files it takes, and the pattern of the data files that it may hold.
-COPIES = {"stat-block-picker": (MODULES, "data/monsters-*.json")}
+CLI = ["scripts/cli.py", "scripts/dice.py"]
+MONSTERS = CLI + ["scripts/lookup.py", "scripts/srd_monsters.py"]
+# Skill: the scripts it takes, and the pattern of the data files that it takes, if any.
+COPIES = {
+    "stat-block-picker": (MONSTERS, "data/monsters-*.json"),
+    "trap-and-hazard-maker": (CLI, None),
+}
 
 
 def main():
@@ -22,8 +26,9 @@ def main():
     skills, problems = args.root / "skills", []
     for skill, (modules, data) in COPIES.items():
         source, target = skills / SOURCE, skills / skill
-        wanted = modules + [f.relative_to(source).as_posix() for f in sorted(source.glob(data))]
-        extra = {f.relative_to(target).as_posix() for f in target.glob(data)} - set(wanted)
+        wanted = modules + (
+            [f.relative_to(source).as_posix() for f in sorted(source.glob(data))] if data else [])
+        extra = {f.relative_to(target).as_posix() for f in target.glob(data)} - set(wanted) if data else set()
         for name in wanted:
             if (target / name).is_file() and (target / name).read_bytes() == (source / name).read_bytes():
                 continue
