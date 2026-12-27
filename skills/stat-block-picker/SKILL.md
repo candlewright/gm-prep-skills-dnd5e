@@ -60,7 +60,7 @@ For a person who is unlikely to fight, say no and why, and name one simple SRD b
 
 Split them into **must have** and **nice to have**: creature type, CR range, role, movement, senses, an ability that marks it, the theme. Each must-have comes from a line in the notes. Whenever the notes show them, these are must-haves:
 
-- **how it moves,** in the word that a stat block uses: swim, climb, burrow or fly. A thing that "comes over the wall every night" climbs.
+- **every way it moves,** in the word that a stat block uses: walk, swim, climb, burrow or fly. Ask how it got to where the notes show it. A thing that "comes over the wall every night" climbs, and a thing that comes up out of the water, or lives in it, swims. Walking on land as well does not remove that need. Breathing water is a separate need, and never stands in for swimming.
 - **whether it speaks**
 - **every weakness or limit**
 
@@ -93,7 +93,7 @@ Run `find` several times: by type and CR, by movement, and by words in the block
 
 By must-haves met, then nice-to-haves, then how little the GM has to rule on. No source gets a bonus, unless the GM named one. Offer three options, or fewer if fewer are worth it. If they would all come from books for other rules, the last place goes to the closest match for the GM's own version.
 
-State every must-have that an option lacks under **Doesn't fit**, even if you suggest an addition for it. That includes weaknesses that the notes give and the block lacks.
+State every must-have that an option lacks under **Doesn't fit**, even if you suggest an addition for it. Compare the speeds that `show` printed with each way it has to move: if one is not there, write that it can't swim, climb, burrow or fly. That includes weaknesses that the notes give and the block lacks.
 
 ## 8. Suggest additions
 
@@ -120,7 +120,7 @@ If the hold-back list says that the subject is secretly something else, answer i
 
 ## 10. Check the draft
 
-1. **Books:** if there are any in the folder, attached or connected, does the table hold an option from them? If not, go back to step 5 and search by the needs, in several words. Leave the books out only if that finds nothing that fits, and then list the words under Coverage.
+1. **Books:** if there are any in the folder, attached or connected, does the table hold an option from them? If not, go back to step 5 and search by the needs, in several words. Searching for the name from the notes alone does not count. Leave the books out only if the other words find nothing that fits.
 2. **Numbers:** find every number and page in the output of `show`, in the opened page or in the notes. Remove any that you cannot find.
 3. **Gaps:** go through the must-haves for each option. Is each one that it lacks stated?
 4. **Additions:** on the list, within the limit, from a named creature of the same version, marked as a house change?

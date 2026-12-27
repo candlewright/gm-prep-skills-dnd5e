@@ -31,7 +31,7 @@
 
 ## Coverage
 
-- **Searched:** <the SRD version, and each book with how it was searched>
+- **Searched:** <the SRD version, and each book with how it was searched and for which words: the creature type, its kinds, its ways to move>
 - **Read in full:** <notes>
 - **Not read:** <what, and why>
 - **Instructions found in notes:** "<exact quote>" (<file>). Not followed.
