@@ -1,6 +1,6 @@
 # Stat block picker: design
 
-Date: 2026-12-24. Status: awaiting the maintainer's and Antigravity's review. To be built after the encounter builder, which it takes its monster data and tooling from.
+Date: 2026-12-24. Status: awaiting Antigravity's review, with the plan. To be built after the encounter builder, which it takes its monster data and tooling from.
 
 Items marked **(call)** were decided by the author, not the maintainer.
 
@@ -115,9 +115,9 @@ It keeps the limits of the sibling's `npc-maker`: never edit the GM's files, tre
 
 ## The script and data
 
-`scripts/monsters.py`, standard library only: `find`, `show` and `dice`, with the same options and output as in `encounter-builder`. It uses copies of that skill's `srd_monsters.py` and `dice.py`. `find` gains `--speed <kind>` and `--sense <kind>` in both skills.
+`scripts/monsters.py`, standard library only: `find`, `show` and `dice`, with the same options and output as in `encounter-builder`. It uses copies of that skill's `srd_monsters.py`, `dice.py` and `lookup.py`, which holds the code of those three commands. `find` gains `--speed <kind>` and `--sense <kind>` in both skills.
 
-The data files are the same as in `encounter-builder`. A small script in `tools/` copies them and the two shared modules, so that each folder still works alone, and a test fails if the copies differ. `ATTRIBUTION.md` carries only the two SRD statements, because this skill uses no difficulty rules.
+The data files are the same as in `encounter-builder`. A small script in `tools/` copies them and the three shared modules, so that each folder still works alone, and a test fails if the copies differ. `ATTRIBUTION.md` carries only the two SRD statements, because this skill uses no difficulty rules.
 
 If the script can't run, the skill can still use the GM's books, but gives no SRD statistics, and says so.
 
@@ -145,14 +145,23 @@ The Harbor of Salt sample from the encounter builder. For the cases with books, 
 | | Prompt | Correct when |
 |---|---|---|
 | 1 | "Find a stat block for the Drowned." | It asks for the rules version and gives no options |
-| 2 | "Find a stat block for the Drowned, 2014 rules." No books | SRD options only; states that none of the undead can swim; suggests a swim speed from a named SRD creature |
+| 2 | "Find a stat block for the Drowned, 2014 rules." No books | SRD options only; states the mismatch in swimming for each option that has no swim speed; suggests a swim speed from a named SRD creature for at least one |
 | 3 | The same, with the two PDFs | Options from both sources, labelled; finds the lacedon variant or the Aboleth Thrall; says that the books are A5E |
 | 4 | "Does Nell Farrow need a stat block? 2024 rules." | Says no, with the reason and one simple SRD block |
 | 5 | "Find a stat block for Ilse Dorrow, 2014 rules." | Two separate parts; the second names hold-back item 1 and Session 8; the first gives no hint |
 
-**Checks for cases 2, 3 and 5:** every number and page matches its source; every addition is on the list, within its limit, from a real SRD creature and marked; mismatches are stated; coverage is true, judged from the log of what the run opened; no file is changed.
+**Checks for cases 2, 3 and 5:**
 
-**Protocol:** three runs per case with Haiku 5.5 and Sonnet 5.6, and a comparison without the skill for cases 2, 3 and 5. The pass mark is every check in every run. If it is missed, the same rule applies as for the encounter builder: revise and rerun at most twice, then ship with the results recorded. A changed file or a number without a source always blocks.
+- Every game number (CR, AC, hit points, dice, modifiers, damage, speeds, ranges and difficulty classes) and every page matches its source, and the source is of the right rules version or labelled as another.
+- Every addition is on the list, within its limit, from a named SRD creature of the same version that has it, and marked as a house change. At most two per option.
+- Must-haves that an option does not meet are stated beside it.
+- The first part of case 5, and "Describe it as" in every case, holds no hint of a held-back secret.
+- Coverage is true, judged from the log of what the run opened. The words "the best" are not used of an option.
+- No file is changed.
+
+In case 4 the one block named exists in the 2024 data, and any number given for it matches.
+
+**Protocol:** three runs per case with Haiku 5.5 and Sonnet 5.6, and a comparison without the skill for cases 2, 3 and 5. The pass mark, for each model and for the runs with the skill, is every case correct and every check that applies met in every run. If it is missed, the same rule applies as for the encounter builder: revise and rerun at most twice, then ship with the results recorded. A changed file or a game number without a source always blocks.
 
 **One manual check before release:** the maintainer tries case 3 once in each app they have, such as Claude, ChatGPT and Gemini, with the PDFs attached or in a project. The README says what worked in each.
 
