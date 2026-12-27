@@ -9,7 +9,7 @@ import lookup  # noqa: E402
 
 def build_parser():
     parser = lookup.Parser(prog="monsters.py", description=__doc__)
-    lookup.add_commands(parser.add_subparsers(title="commands", metavar="command", parser_class=lookup.Parser))
+    lookup.add_commands(parser.add_subparsers(title="commands", metavar="command", required=True, parser_class=lookup.Parser))
     return parser
 
 

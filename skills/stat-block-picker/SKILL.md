@@ -60,11 +60,11 @@ For a person who is unlikely to fight, say no and why, and name one simple SRD b
 
 Split them into **must have** and **nice to have**: creature type, CR range, role, movement, senses, an ability that marks it, the theme. Each must-have comes from a line in the notes. Whenever the notes show them, these are must-haves:
 
-- **every way it moves,** in the word that a stat block uses: walk, swim, climb, burrow or fly. Ask how it got to where the notes show it. A thing that "comes over the wall every night" climbs, and a thing that comes up out of the water, or lives in it, swims. Walking on land as well does not remove that need. Breathing water is a separate need, and never stands in for swimming.
+- **every way it moves,** in the word that a stat block uses: walk, swim, climb, burrow or fly. Ask how it got to where the notes show it: a thing that "comes over the wall every night" climbs. One way of moving never stands in for another.
 - **whether it speaks**
 - **every weakness or limit**
 
-A need that you have to rule in or out from what somebody looks like, such as "human", is not worth a line.
+A need that you have to rule in or out from what somebody looks like is not worth a line.
 
 If the notes give no CR, choose a range from what the subject has done, and list it under **Assumed**.
 
@@ -73,11 +73,11 @@ If the notes give no CR, choose a range from what the subject has done, and list
 Whenever there are any: attached files, a project's files, or a folder, bestiaries in PDF included. Do this before you look at the SRD. The GM put them there to widen the choice. **A book for another system or version is still used,** and labelled. If one holds something that meets the must-haves, offer it beside the SRD options.
 
 - **Take the cheapest route that works.** First the app's own document search. Otherwise extract the text with a tool that is already there, and search it. Otherwise use the book's lists by CR, type or terrain, and then open only the pages you need. Read a whole book only if it is short or the GM agrees. Never install anything.
-- **Search for the needs, not only for the name in the notes,** which a book seldom uses. The search always has the creature type, two or three well-known kinds of it, and the word for its movement from step 4. Add near synonyms of the theme. No hit for the name proves nothing: never stop there. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
-- With `pdftotext`, the first command prints every hit with its page, here for an undead creature that climbs. The second opens a page. Open each promising one, and the next, where a variant may stand. Run them once per book, as plain commands without loops or variables, which some apps refuse:
+- **Search for the needs, not only for the name in the notes,** which a book seldom uses. The search always has the creature type, two or three well-known kinds of it, and the word for its movement from step 4. Add near synonyms of the theme. No hit for the name proves nothing: never stop there. Read the text around a stat block too.
+- With `pdftotext`, the first command prints every hit with its page, here for a beast that digs. The second opens a page. Open each promising one, and the next. Run them once per book, as plain commands without loops or variables, which some apps refuse:
 
   ```sh
-  pdftotext -layout "<book>.pdf" - | awk 'BEGIN{RS="\f";FS="\n"} {for(i=1;i<=NF;i++) if(tolower($i) ~ /undead|climb|wall/) print "PDF page " NR ": " $i}'
+  pdftotext -layout "<book>.pdf" - | awk 'BEGIN{RS="\f";FS="\n"} {for(i=1;i<=NF;i++) if(tolower($i) ~ /beast|burrow|dig/) print "PDF page " NR ": " $i}'
   pdftotext -layout -f <page> -l <page> "<book>.pdf" -
   ```
 
@@ -116,7 +116,7 @@ Where a gap remains, you may suggest additions from this list only, **at most tw
 If the hold-back list says that the subject is secretly something else, answer in two parts, each with its own needs, table and options.
 
 1. **The first part is the answer you would give if there were no secret,** with the normal title. It treats the person exactly as the town sees them. It must not show that there is a second part or anything to doubt: no "appears to be", no "assumed human", no "see below", no search for another kind of creature, nothing about lying or hiding something.
-2. **The second part** starts after a line, under the heading `# GM only: <subject>, hold-back item <n>, not before <session>`. Take its needs from what the notes say about that kind of creature as well as about the person: what the town has seen them do, such as speak, still has to work. The sections "Touches your hold-back list" and "Coverage" of the whole answer stand here.
+2. **The second part** starts after a line, under the heading `# GM only: <subject>, hold-back item <n>, not before <session>`. Take its needs from what the notes say about that kind of creature as well as about the person: what the town has seen them do still has to work. The sections "Touches your hold-back list" and "Coverage" of the whole answer stand here.
 
 ## 10. Check the draft
 

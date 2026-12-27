@@ -11,7 +11,7 @@ Open [Agent Skills](https://agentskills.io) for game masters. Every skill here n
 | Skill | What it does | Status |
 |---|---|---|
 | [encounter-builder](skills/encounter-builder/SKILL.md) | Builds one fight that fits your notes, for the 2014 or the 2024 rules: SRD monsters or one from a book you provide, a difficulty rating worked out by a script, terrain, tactics, an objective, a way out without a fight, and an easier and a harder version. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/encounter-builder-results.md) |
-| [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three official stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/stat-block-picker-results.md) |
+| [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three existing stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/stat-block-picker-results.md) |
 
 ## Install
 

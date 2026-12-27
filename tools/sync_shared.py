@@ -31,7 +31,10 @@ def main():
             if not args.check:
                 (target / name).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(str(source / name), str(target / name))
-        problems += ["{}/{} should not be there".format(skill, name) for name in sorted(extra)]
+        for name in sorted(extra):
+            problems.append("{}/{} should not be there".format(skill, name))
+            if not args.check:
+                (target / name).unlink()
     if args.check:
         print("\n".join(problems) or "All copies are identical.")
         sys.exit(1 if problems else 0)

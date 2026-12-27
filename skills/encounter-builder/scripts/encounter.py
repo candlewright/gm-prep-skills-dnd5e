@@ -121,7 +121,7 @@ def budget_command(args):
 
 def build_parser():
     parser = lookup.Parser(prog="encounter.py", description=__doc__)
-    commands = parser.add_subparsers(title="commands", metavar="command", parser_class=lookup.Parser)
+    commands = parser.add_subparsers(title="commands", metavar="command", required=True, parser_class=lookup.Parser)
     for name, function, text in (("budget", budget_command, "limits of each difficulty for a party"),
                                  ("rate", rate_command, "difficulty of a group of monsters")):
         command = commands.add_parser(name, help=text)

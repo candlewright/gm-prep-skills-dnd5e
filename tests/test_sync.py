@@ -11,9 +11,13 @@ import support
 TOOL = support.ROOT / "tools" / "sync_shared.py"
 
 
-def check(root):
-    return subprocess.run([sys.executable, str(TOOL), "--check", "--root", str(root)],
+def copy(root, *options):
+    return subprocess.run([sys.executable, str(TOOL), "--root", str(root)] + list(options),
                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+
+
+def check(root):
+    return copy(root, "--check")
 
 
 class SyncTest(unittest.TestCase):
@@ -35,6 +39,9 @@ class SyncTest(unittest.TestCase):
             self.assertEqual(done.returncode, 1)
             for name in (b"dice.py", b"lookup.py", b"monsters-2014-9.json"):
                 self.assertIn(name, done.stdout)
+            self.assertEqual(copy(temp).returncode, 0)
+            done = check(temp)
+            self.assertEqual(done.returncode, 0, done.stdout.decode("utf-8", "replace"))
 
 
 if __name__ == "__main__":
