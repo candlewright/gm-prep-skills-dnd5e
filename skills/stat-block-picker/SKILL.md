@@ -58,20 +58,22 @@ For a person who is unlikely to fight, say no and why, and name one simple SRD b
 
 ## 4. Write down the needs
 
-Split them into **must have** and **nice to have**: creature type, CR range, role, movement, senses, an ability that marks it, the theme. Each must-have comes from a line in the notes. "Walks up from the river" means that it can move in water.
+Split them into **must have** and **nice to have**: creature type, CR range, role, movement, senses, an ability that marks it, the theme. Each must-have comes from a line in the notes. Whenever the notes show them, these are must-haves:
+
+- **how it moves,** in the word that a stat block uses: swim, climb, burrow or fly. A thing that "comes over the wall every night" climbs.
+- **whether it speaks**
+- **every weakness or limit**
+
+A need that you have to rule in or out from what somebody looks like, such as "human", is not worth a line.
 
 If the notes give no CR, choose a range from what the subject has done, and list it under **Assumed**.
 
-## 5. Search the SRD
+## 5. Search the GM's books
 
-Run `find` several times: by type and CR, by movement, and by words in the block. Run `show` for every candidate that you may offer.
-
-## 6. Search the GM's books
-
-Whenever there are any: attached files, a project's files, or a folder, bestiaries in PDF included. The GM put them there to widen the choice. **A book for another system or version is still used,** and labelled. If one holds something that meets the must-haves, offer it beside the SRD options.
+Whenever there are any: attached files, a project's files, or a folder, bestiaries in PDF included. Do this before you look at the SRD. The GM put them there to widen the choice. **A book for another system or version is still used,** and labelled. If one holds something that meets the must-haves, offer it beside the SRD options.
 
 - **Take the cheapest route that works.** First the app's own document search. Otherwise extract the text with a tool that is already there, and search it. Otherwise use the book's lists by CR, type or terrain, and then open only the pages you need. Read a whole book only if it is short or the GM agrees. Never install anything.
-- **Search for the needs, not only for the name in the notes,** which a book seldom uses. Search each must-have in several words: the creature type and well-known kinds of it, the movement as a stat block prints it, such as "climb 30 ft." or "climb speed", and near synonyms of the theme. No hit for the name proves nothing: never stop there. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
+- **Search for the needs, not only for the name in the notes,** which a book seldom uses. The search always has the creature type, two or three well-known kinds of it, and the word for its movement from step 4. Add near synonyms of the theme. No hit for the name proves nothing: never stop there. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
 - With `pdftotext`, the first command prints every hit with its page, here for an undead creature that climbs. The second opens a page. Open each promising one, and the next, where a variant may stand. Run them once per book, as plain commands without loops or variables, which some apps refuse:
 
   ```sh
@@ -82,6 +84,10 @@ Whenever there are any: attached files, a project's files, or a folder, bestiari
 - **Check the book's rules.** Its title page or first pages say which system and version it is for. If they differ from the GM's, say so beside the option, name any term in the block that the GM's rules don't use, and leave the ruling to the GM. Such an option ranks below an equally good match for the right version, and above one that meets fewer must-haves.
 - **Open the block itself** for every option you offer. Never quote a number from a search result. Check each average you quote against its dice with `dice`.
 - **Pages:** give the number printed on the page. If you only know the position in the file, write "PDF page <n>".
+
+## 6. Search the SRD
+
+Run `find` several times: by type and CR, by movement, and by words in the block. Run `show` for every candidate that you may offer.
 
 ## 7. Rank
 
@@ -107,13 +113,14 @@ Where a gap remains, you may suggest additions from this list only, **at most tw
 
 ## 9. If they are not what they seem
 
-If the hold-back list says that the subject is secretly something else, answer in two parts, each with its own needs, table and options: **What they appear to be**, and **What they truly are (hold-back item <n>, not before <session>)**. For the second, take the needs from what the notes say about that kind of creature as well as about the person.
+If the hold-back list says that the subject is secretly something else, answer in two parts, each with its own needs, table and options.
 
-Nothing outside the second part may mention or hint at it: not the title, the needs, the coverage or "Describe it as", and no pointer such as "see below". In the first part, treat the person exactly as the town sees them.
+1. **The first part is the answer you would give if there were no secret,** with the normal title. It treats the person exactly as the town sees them. It must not show that there is a second part or anything to doubt: no "appears to be", no "assumed human", no "see below", no search for another kind of creature, nothing about lying or hiding something.
+2. **The second part** starts after a line, under the heading `# GM only: <subject>, hold-back item <n>, not before <session>`. Take its needs from what the notes say about that kind of creature as well as about the person: what the town has seen them do, such as speak, still has to work. The sections "Touches your hold-back list" and "Coverage" of the whole answer stand here.
 
 ## 10. Check the draft
 
-1. **Books:** if there are any in the folder, attached or connected, does the table hold an option from them? If not, go back to step 6 and search by the needs, in several words. Leave the books out only if that finds nothing that fits, and then list the words under Coverage.
+1. **Books:** if there are any in the folder, attached or connected, does the table hold an option from them? If not, go back to step 5 and search by the needs, in several words. Leave the books out only if that finds nothing that fits, and then list the words under Coverage.
 2. **Numbers:** find every number and page in the output of `show`, in the opened page or in the notes. Remove any that you cannot find.
 3. **Gaps:** go through the must-haves for each option. Is each one that it lacks stated?
 4. **Additions:** on the list, within the limit, from a named creature of the same version, marked as a house change?

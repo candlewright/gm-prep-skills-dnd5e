@@ -6,7 +6,7 @@
 # Stat block for <subject> (proposal)
 
 **Rules:** <2014 or 2024>
-**What it needs:** <must have> · Nice to have: <nice to have>
+**What it needs:** <must have, with its movement, speech and weaknesses if the notes show them> · Nice to have: <nice to have>
 **Assumed:** <a CR range, or anything else that was assumed>
 
 | | Stat block | Source | CR | Type | AC | HP | Speed |
@@ -40,7 +40,7 @@
 - Leave out any line or section that has nothing in it. "Doesn't fit" is never empty without having checked every must-have.
 - **HP** with its dice, as printed.
 - **Describe it as** can be read to the players, so it holds no rules and no hint of a secret.
-- **Two parts:** put everything from "What it needs" to the last option under "# What they appear to be". Then write "# What they truly are (hold-back item <n>, not before <session>)" with its own needs, table and options, and with the hold-back section, the notes about the secret and their coverage inside it. Notes and coverage that hold no secret stand in the first part. Then the GM can show or copy the first part alone.
+- **Two parts,** for a person who is secretly something else: the first part is everything from the title to "Drawn from your notes", with nothing that shows a secret. Then a line `---` and `# GM only: <subject>, hold-back item <n>, not before <session>`, with its own needs, table and options, then "Touches your hold-back list", "Drawn from your notes" and "Coverage". The GM can then show or copy the first part alone.
 
 If the answer is no:
 
