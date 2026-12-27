@@ -113,7 +113,7 @@ This method belongs to the skill. The SRD has no chase rules.
 | 1 | A hay cart blocks the lane from wall to wall | 10 | They crawl under it and leave a pack behind | Let the brake off: the lane slopes |
 | 2 | Two gates stand open in the fog, and one leads into a yard with no way out | 15 | They have to come back past the first ghost | Listen for the stream |
 | 3 | Old Tam stands at his door with a lamp, shouting to know who is there | 10 | The shouting draws the ghosts to the party | Tell him to put it out and lie down: they follow light |
-| 4 | Three of them stand across the lane and wait | 20 | The party is driven back between the houses | Throw the spoon over the wall |
+| 4 | Several of them stand across the lane and wait | 20 | The party is driven back between the houses | Throw the spoon over the wall |
 | 5 | The bridge stones are iced, and the rail went in the flood | 15 | Someone hangs over the water, and the rest must turn back | Go over on hands and knees, tied together with a belt |
 
 ## What your party can use
@@ -121,7 +121,7 @@ This method belongs to the skill. The SRD has no chase rules.
 | Who | Tool | Here it |
 |---|---|---|
 | Rook (rogue 3) | Cunning Action | Lets off the brake of the cart and is still past it (obstacle 1) |
-| Sefa (wizard 3) | Minor Illusion, if known | Puts the sound of running feet in the wrong yard, and the three leave the lane (obstacle 4) |
+| Sefa (wizard 3) | Minor Illusion, if known | Puts the sound of running feet in the wrong yard, and they leave the lane (obstacle 4) |
 | Sefa (wizard 3) | Misty Step, if prepared | Is over the bridge at once, and can hold a rope for the rest (obstacle 5) |
 
 ## How it ends
@@ -133,7 +133,7 @@ This method belongs to the skill. The SRD has no chase rules.
 ## New facts this adds to your canon
 
 - **The pursuer:** The ghosts want the spoon and will take whoever carries it. They follow light, are drawn by the sound of running feet, and leave footprints in frost. No weapon marks them. Your notes say only that they walk the lane and can't cross running water.
-- **The way:** Two yards with gates open on the lane, and one is a dead end (obstacle 2). The lane slopes to the stream, and has a wall on each side (obstacles 1 and 4). The new bridge has already lost its rail (obstacle 5). Your notes only say that the lane runs from the mill to the bridge, and that the bridge is stone.
+- **The way:** The stone bridge is the only dry crossing. Two yards with gates open on the lane, and one is a dead end (obstacle 2). The lane slopes to the stream, and has a wall on each side (obstacles 1 and 4). The new bridge has already lost its rail (obstacle 5). Your notes only say that the lane runs from the mill to the bridge, and that the bridge is stone.
 - **People:** Tam lives on the lane, and is awake (obstacle 3). Your notes don't say where he lives.
 - **Events and things:** A hay cart stands in the lane (obstacle 1). Your notes don't mention it.
 

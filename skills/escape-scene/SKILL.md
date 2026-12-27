@@ -57,7 +57,7 @@ The latest state in the log wins, then canon. **Prep is a plan: nothing in it ha
 
 **The five obstacles are five different problems.** Vary what they ask for: getting through, getting across, not being seen or heard, choosing or noticing something, dealing with a person. No two have the same main answer, also in the last column: use the pursuer's limit in one obstacle only. At least two need neither strength nor speed. Two come from the pursuer's limits or from what the notes say about these places. For each, write what failing costs: time, gear, or a worse place to be, never damage. And write one clever way that needs no spell.
 
-**Build with what the notes have.** Take the obstacles from places, people and things that they name, and from things that lie about for an hour, such as a cart, a rope or a crowd. Each lane, fork, wall, stair, yard or ring that the notes don't mention is a new fact, so use few.
+**Build with what the notes have.** Take the obstacles from places, people and things that they name, and from things that lie about for an hour, such as a cart, a rope or a crowd. Each lane, fork, wall, stair, yard or door that the notes don't mention is a new fact, so use few.
 
 **Caught is not death.** Say that those who are taken are alive, where they are, and what can be done about it.
 

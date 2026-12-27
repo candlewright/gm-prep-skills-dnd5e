@@ -34,4 +34,4 @@ Spells and class features of the SRD that matter in an escape. For each rules ve
 | Spider Climb | Sorcerer 3, Warlock 3, Wizard 3 (p. 182) | Sorcerer 3, Warlock 3, Wizard 3 (p. 164) | One creature walks up a wall, and can let a rope down for the rest |
 | Unarmored Movement | Monk 2 (p. 27) | Monk 2 (p. 51) | A faster runner, without armor or shield. Can scout ahead or draw the pursuer off |
 | Water Walk | Cleric 5, Druid 5, Ranger 9, Sorcerer 5 (p. 191) | Cleric 5, Druid 5, Ranger 9, Sorcerer 5 (p. 173) | Up to ten creatures run across water as if it were ground |
-| Web | Sorcerer 3, Wizard 3 (p. 192) | Sorcerer 3, Wizard 3 (p. 174) | Closes an alley or a stair behind the party. It needs walls or trees to hang on |
+| Web | Sorcerer 3, Wizard 3 (p. 192) | Sorcerer 3, Wizard 3 (p. 174) | Closes an alley or a stair behind the party. Without walls or trees to hang on, it can still cover the ground |
