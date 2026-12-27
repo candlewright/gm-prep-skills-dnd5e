@@ -58,7 +58,7 @@ The latest state in the log wins, then canon. **Prep is a plan: nothing in it ha
 
 Decide this before the mechanism, starting from a line in the notes: who built it, against whom, when, and how do they get past it themselves? They need the skill, the chance and a reason. For a natural hazard: what in the place makes it dangerous, and when?
 
-- **When** matters. If the party closed, burned or changed the place, was the trap there before that? Then why did they not set it off? If it came later, how does the maker know of the place?
+- **When** matters. If the party closed, burned or changed the place, was the trap there before that? Then why did they not set it off? If it came later, how does the maker know of the place and of what the party did there? Write the answer into "Made by" and list it as a new fact. If the notes say that nobody saw something, the simplest answer is a trap that is older.
 - Never use a person or a deed from the hold-back list as the maker or the reason.
 - **Leave open questions open.** If the notes leave something unexplained, such as what a found key opens or who somebody was, the trap may not answer it. The GM may have plans for it.
 - If the notes give nobody a reason, choose the smallest one that explains the trap, and list it as a new fact.
@@ -69,7 +69,7 @@ If the place is gone, such as a building that burned down, say so at the top, qu
 
 **2024 rules.** For a trap, run `examples`, choose the one whose trigger and effect are closest, and run `show` for it at the characters' level. For a natural danger, run `hazards` first, and `show` for each one you use. If no hazard fits, build on the closest example trap: a rockslide on Collapsing Roof.
 
-- **Name what you built on.** The trap may look different, and its trigger may be another of the same kind. Everything that the example gives as a rule stays: the save and its DC, the damage dice and type, the area, the checks with their ability and DC, the conditions and the duration. Never add a second effect or damage of your own.
+- **Name what you built on.** The trap may look different, and its trigger may be another of the same kind. Everything that the example or hazard gives as a rule stays, with its exceptions: the save and its DC, the damage dice and type, the area, the checks with their ability and DC, the conditions and the duration. Never add a second effect or damage of your own.
 - For a **ruling that the example doesn't cover,** such as a check to climb a wall, use a typical difficulty class.
 - If `show` prints a warning, choose another example.
 
@@ -86,11 +86,11 @@ If the place is gone, such as a building that burned down, say so at the top, qu
 Go through the draft one sentence at a time.
 
 1. **Numbers:** find every game number in the script's output, the notes or the list of typical difficulty classes. Remove any that you cannot find. For 2024, compare the save, damage, area, checks and duration with `show` once more.
-2. **Current state:** is every person, place and object as the latest notes leave it? Does anything break a limit that the notes set, such as a tide or a thing that creatures can't cross?
+2. **Current state:** is every person, place and object as the latest notes leave it? Does anything break a limit that the notes set, such as a tide or a thing that creatures can't cross? What the notes say of a place holds for all of it: a road under water is under water from end to end.
 3. **Knowledge:** how does the maker know what they act on? If the party did something unseen, nobody else knows it.
 4. **Hold-back list:** compare every item with the trap's name and with "What the players notice first". Neither may reveal or hint at one. If anything else in this trap touches an item, such as its place or its maker's group, list it.
-5. **New facts:** for each statement about a person, place, group, object or event, find the line in the notes that says it. If there is none, it goes in the list. Often missed: who built it, when and why, how they pass it, and a lasting feature of the place, such as a stair, a beam or a drain.
-6. **What you say about the notes:** compare each "as in Session 2" and "since the flood" with the line itself.
+5. **New facts:** for each statement about a person, place, group, object or event, find the line in the notes that says it. If there is none, it goes in the list. Often missed: who built it, when and why, how they pass it, how they found out, what somebody is looking for, who can hear it from where, whom it does not affect, what survived a fire or a flood, where a thing lies that the notes only mention, and a lasting feature of the place, such as a stair, a beam or a drain.
+6. **What you say about the notes:** compare each "as in Session 2", "since the flood" and "your notes say" with the line itself. Describe people as it does: a man in a miller's apron is not "the miller".
 
 Fix what fails.
 
