@@ -122,7 +122,7 @@ A book for other rules works too: the option is labelled, and you decide. The bo
 - `stat-block-picker` can overlook a need, such as swimming, or leave out a book that has a match, in about half of the answers on smaller models. Read the "What it needs" line first: if something is missing there, say so and ask again.
 - `trap-and-hazard-maker` can place a trap where your party has already walked, or miss a new fact in its list, in about half of the traps on smaller models. For the 2024 rules it builds on the few example traps of the SRD, so the effects repeat.
 - `escape-scene` uses a method of its own, because the SRD has no chase rules. It can miss a new fact in its list or get a detail of your notes wrong, in most scenes on smaller models. If it stops after saying that the scene is coming, tell it to go on.
-- `scene-stress-test` knows 60 spells and features of the SRD, and nothing from other books. On smaller models most reports have a slip, such as a spell cast by somebody who is not in the scene. Use the list of abilities, and check the suggested changes.
+- `scene-stress-test` knows 60 spells and features of the SRD, and nothing from other books. On smaller models most reports have a slip, or overlook an ability that matters. Use the list of abilities, and check the suggested changes.
 - `encounter-builder` proposes new material. It can miss a new fact in its list or contradict a detail in your notes, more often on smaller models, so read the encounter before you use it.
 
 ## Privacy and support
