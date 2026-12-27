@@ -20,7 +20,7 @@ A GM needs a trap or a natural danger that fits a place in the campaign, with nu
 | | SRD 5.1 (2014) | SRD 5.2.1 (2024) |
 |---|---|---|
 | Any trap | Tables "Trap Save DCs and Attack Bonuses" and "Damage Severity by Level" (p. 196): setback, dangerous or deadly | None. Severity is nuisance or deadly for a range of levels (p. 199) |
-| Examples | Seven sample traps, one of them with four kinds of pit (pp. 196–198) | Eight example traps, seven of them with numbers for higher levels (pp. 199–201) |
+| Examples | Eight sample traps, one of them with four kinds of pit (pp. 196–198) | Eight example traps, seven of them with numbers for higher levels (pp. 199–201) |
 | Hazards | Falling and suffocating | Environmental effects (p. 195) and the hazards in the rules glossary: burning, dehydration, falling, malnutrition, suffocation |
 
 For hazards, only what the SRD of that version has. A 2014 hazard that is not in SRD 5.1, such as a rockslide, is built as a trap with the 2014 tables, because those rate harm and not machinery **(call)**. In 2024 it is built on the closest example, such as Collapsing Roof for a rockslide.

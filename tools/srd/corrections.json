@@ -14,5 +14,13 @@
     "find": "Con22",
     "replace": "Con 22",
     "reason": "The PDF text has no space here."
+  },
+  {
+    "rules": "2024",
+    "name": "Spiked Pit",
+    "page": 201,
+    "find": "57 (13d8)",
+    "replace": "58 (13d8)",
+    "reason": "The PDF prints 57, but the average of 13d8 is 58.5, which the SRD rounds down."
   }
 ]

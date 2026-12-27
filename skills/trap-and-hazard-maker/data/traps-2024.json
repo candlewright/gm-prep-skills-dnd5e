@@ -1,0 +1,286 @@
+{
+ "traps": [
+  {
+   "name": "Collapsing Roof",
+   "page": 199,
+   "severity": [
+    [
+     "deadly",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature crosses a trip wire",
+   "duration": "Instantaneous",
+   "text": "This trap uses a trip wire to collapse an unstable section of ceiling. The trip wire is 3 inches off the ground and stretches between two weak supports that topple when the trip wire is pulled.\nThe first creature that crosses the trip wire causes the supports to topple and the unstable section of ceiling to collapse. Each creature beneath the unstable section of ceiling must succeed on a DC 13 Dexterity saving throw, taking 11 (2d10) Bludgeoning damage on a failed save or half as much damage on a successful one. Rubble from the collapse turns the trapped area into Difficult Terrain.\nDetect and Disarm. As a Search action, a creature can examine the trapped area and make a DC 11 Wisdom (Perception) check, detecting the trip wire and the unstable section of ceiling on a successful check. Once detected, the trip wire can be easily cut or avoided (no ability check required).",
+   "scales": [
+    [
+     "DC 13",
+     "DC 15",
+     "DC 17",
+     "DC 19"
+    ],
+    [
+     "11 (2d10)",
+     "22 (4d10)",
+     "55 (10d10)",
+     "99 (18d10)"
+    ]
+   ]
+  },
+  {
+   "name": "Falling Net",
+   "page": 199,
+   "severity": [
+    [
+     "nuisance",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature crosses a trip wire",
+   "duration": "Instantaneous",
+   "text": "A falling net trap uses a trip wire to release a weighted, 10-foot-square Net suspended from the ceiling. The trip wire is 3 inches off the ground and stretches between two columns or trees.\nThe first creature that crosses the trip wire causes the Net to fall on it. The target must succeed on a DC 10 Dexterity saving throw or have the Restrained condition until it escapes. The target succeeds automatically if it’s Huge or larger. A creature can take an action to make a DC 10 Strength (Athletics) check, freeing itself or another creature within its reach from the Net on a successful check.\nDetect and Disarm. As a Search action, a creature can examine the trapped area and make a DC 11 Wisdom (Perception) check, detecting the trip wire and the suspended Net on a successful check. Once detected, the trip wire can be easily cut or avoided (no ability check required).\nDestroy the Net. Reducing the Net to 0 Hit Points frees any creature trapped in it (see “Adventuring Gear” for the Net’s statistics).\nSet the Trap. A creature that has Thieves’ Tools and all the trap’s components (including a Net) can try to set a falling net trap, doing so with a successful DC 13 Dexterity (Sleight of Hand) check. Each attempt to set this trap takes 10 minutes.",
+   "scales": [
+    [
+     "DC 10",
+     "DC 12",
+     "DC 14",
+     "DC 16"
+    ]
+   ]
+  },
+  {
+   "name": "Fire-Casting Statue",
+   "page": 199,
+   "severity": [
+    [
+     "deadly",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature moves onto a pressure plate",
+   "duration": "Instantaneous, and the trap resets at the start of the next turn",
+   "text": "When a creature moves onto this trap’s pressure plate for the first time on a turn or starts its turn there, a nearby statue exhales a 15-foot Cone of magical flame. The statue can look like anything, such as a dragon or a wizard. Each creature in the Cone must succeed on a DC 15 Dexterity saving throw, taking 11 (2d10) Fire damage on a failed save or half as much damage on a successful one.\nDetect and Disarm. A Detect Magic spell reveals an aura of Evocation magic around the statue. As a Search action, a creature within 5 feet of the statue can examine it and make a DC 10 Wisdom (Perception) check, detecting a tiny glyph on the statue on a successful check. Once the glyph is found, a character can take a Study action to examine it and make a DC 15 Intelligence (Arcana) check, ascertaining that the glyph means “fire” on a successful check. As an action, a character can use a sharp tool to deface the glyph, which disarms the trap.\nAs a Search action, a creature can examine the section of floor that forms the pressure plate and make a DC 15 Wisdom (Perception) check, detecting the pressure plate on a successful check. Wedging an Iron Spike or similar object under the pressure plate prevents the trap from triggering.",
+   "scales": [
+    [
+     "15-foot Cone",
+     "30-foot Cone",
+     "60-foot Cone",
+     "120-foot Cone"
+    ],
+    [
+     "11 (2d10)",
+     "22 (4d10)",
+     "55 (10d10)",
+     "99 (18d10)"
+    ]
+   ]
+  },
+  {
+   "name": "Hidden Pit",
+   "page": 200,
+   "severity": [
+    [
+     "nuisance",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature moves onto the pit’s lid",
+   "duration": "Instantaneous",
+   "text": "This 10-foot-deep pit has a hinged lid constructed from material identical to the surrounding floor. When a creature moves onto the lid, it swings open like a trapdoor, causing the creature to fall into the pit. The lid remains open thereafter.\nA creature that falls into the pit takes 3 (1d6) Bludgeoning damage from the fall.\nDetect and Disarm. As a Study action, a creature can examine the section of floor that forms the pit’s lid and make a DC 15 Intelligence (Investigation) check, detecting the pit on a successful check. Once the pit is detected, an Iron Spike or a similar object can be wedged between the pit’s lid and the surrounding floor to prevent the lid from opening, thereby making it safe to cross. The cover can also be held shut using Arcane Lock or similar magic.\nEscape. A creature needs a Climb Speed, climbing gear, or magic such as Spider Climb to scale the pit’s smooth walls. You can make the pit easier to escape by adding cracks in the walls big enough to serve as handholds and footholds.",
+   "scales": [
+    [
+     "10-foot-deep",
+     "30-foot-deep",
+     "60-foot-deep",
+     "120-foot-deep"
+    ],
+    [
+     "3 (1d6)",
+     "10 (3d6)",
+     "21 (6d6)",
+     "42 (12d6)"
+    ]
+   ]
+  },
+  {
+   "name": "Poisoned Darts",
+   "page": 200,
+   "severity": [
+    [
+     "deadly",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature moves onto a pressure plate",
+   "duration": "Instantaneous, and the trap resets at the start of the next turn if it has activated fewer than three times",
+   "text": "When a creature moves onto this trap’s pressure plate for the first time on a turn, poisoned darts shoot from tubes embedded in the surrounding walls. The holes that house these tubes are obscured by dust and cobwebs or skillfully hidden amid bas-reliefs, murals, or frescoes.\nEach creature in the darts’ path must succeed on a DC 13 Dexterity saving throw or be struck by 1d3 darts, taking 3 (1d6) Poison damage per dart.\nDetect and Disarm. As a Search action, a creature can examine the walls and make a DC 15 Wisdom (Perception) check, detecting the holes on a successful check. Plugging all the holes with wax, cloth, or detritus prevents the darts from firing.\nAs a Search action, a creature can examine the section of floor that forms the pressure plate and make a DC 15 Wisdom (Perception) check, detecting the pressure plate on a successful check. Wedging an Iron Spike or a similar object under the pressure plate prevents the trap from triggering.",
+   "scales": [
+    [
+     "3 (1d6)",
+     "7 (2d6)",
+     "14 (4d6)",
+     "24 (7d6)"
+    ]
+   ]
+  },
+  {
+   "name": "Poisoned Needle",
+   "page": 200,
+   "severity": [
+    [
+     "nuisance",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature opens the trap’s lock improperly or fails to disarm the trap",
+   "duration": "Instantaneous",
+   "text": "A poisoned needle is hidden in a lock. When a creature opens the lock with any object other than the proper key, the needle springs out and stabs the creature. The creature makes a DC 11 Constitution saving throw. On a failed save, the creature takes 5 (1d10) Poison damage and has the Poisoned condition for 1 hour. On a successful save, the creature takes half as much damage only.\nAvoid. The trap doesn’t trigger if the lock is opened using a Knock spell or similar magic.\nDetect and Disarm. As a Search action, a creature can examine the trapped lock and make a DC 15 Wisdom (Perception) check, detecting the needle on a successful check. Once the trap is detected, a character can take an action to try to disarm the trap, doing so with a successful DC 15 Dexterity (Sleight of Hand) check. On a failed check, the creature triggers the trap.",
+   "scales": [
+    [
+     "DC 11",
+     "DC 13",
+     "DC 15",
+     "DC 17"
+    ],
+    [
+     "5 (1d10)",
+     "11 (2d10)",
+     "22 (4d10)",
+     "55 (10d10)"
+    ]
+   ]
+  },
+  {
+   "name": "Rolling Stone",
+   "page": 201,
+   "severity": [
+    [
+     "deadly",
+     11,
+     16
+    ],
+    [
+     "nuisance",
+     17,
+     20
+    ]
+   ],
+   "trigger": "A creature moves onto a pressure plate",
+   "duration": "Until the stone stops rolling",
+   "text": "When a creature moves onto a hidden pressure plate, a 5-foot-radius orb of solid stone is released from a secret compartment and begins to roll. The stone and all creatures nearby roll Initiative; the stone gets a +8 bonus on its Initiative roll.\nOn its turn, the stone moves 60 feet in one direction, changing course if redirected by an obstacle. The stone can move through creatures’ spaces, and creatures can move through the stone’s space, treating it as Difficult Terrain. Whenever the stone enters a creature’s space for the first time on a turn or a creature enters the stone’s space while the stone is rolling, that creature must succeed on a DC 15 Dexterity saving throw or take 55 (10d10) Bludgeoning damage and have the Prone condition.\nThe stone stops when it hits a wall or similar barrier. It can’t go around corners, but creative dungeon builders incorporate curving turns into nearby passages that allow the stone to keep moving.\nDetect and Disarm. As a Study action, a creature can examine the section of floor that forms the pressure plate and make a DC 15 Intelligence (Investigation) check, deducing the pressure plate’s function on a successful check. Wedging an Iron Spike or a similar object under the pressure plate prevents the trap from triggering.\nDestroy the Stone. The stone is a Large object that has AC 17, HP 100, a Damage Threshold of 10, and Immunity to Poison and Psychic damage.\nSlow the Stone. As an action, a creature can try to slow down the stone with a DC 20 Strength (Athletics) check. If the check is successful, the distance the stone moves on its turn is reduced by 15 feet. If that distance drops to 0, it stops moving and is no longer a threat.",
+   "scales": []
+  },
+  {
+   "name": "Spiked Pit",
+   "page": 201,
+   "severity": [
+    [
+     "deadly",
+     1,
+     4
+    ]
+   ],
+   "trigger": "A creature moves onto the pit’s lid",
+   "duration": "Instantaneous",
+   "text": "A 10-foot-deep pit has a hinged lid constructed from material identical to the surrounding floor. When a creature moves onto the lid, it swings open like a trapdoor, causing the creature to fall into the pit, which has sharpened wooden or metal spikes at the bottom. The lid remains open thereafter.\nA creature that falls into the pit lands at the bottom and takes 3 (1d6) Bludgeoning damage from the fall plus 9 (2d8) Piercing damage from the spikes.\nDetect and Disarm. As a Study action, a creature can examine the section of floor that forms the pit’s lid and make a DC 15 Intelligence (Investigation) check, detecting the pit on a successful check. Once the hidden pit is detected, an Iron Spike or a similar object can be wedged between the pit’s lid and the surrounding floor to prevent the lid from opening, thereby making it safe to cross. The cover can also be held shut using an Arcane Lock spell or similar magic.\nEscape. A creature needs a Climb Speed, climbing gear, or magic such as a Spider Climb spell to scale the pit’s smooth walls. You can make the pit easier to escape by adding cracks in the walls big enough to serve as handholds and footholds.",
+   "scales": [
+    [
+     "10-foot-deep",
+     "30-foot-deep",
+     "60-foot-deep",
+     "120-foot-deep"
+    ],
+    [
+     "3 (1d6)",
+     "10 (3d6)",
+     "21 (6d6)",
+     "42 (12d6)"
+    ],
+    [
+     "9 (2d8)",
+     "13 (3d8)",
+     "36 (8d8)",
+     "58 (13d8)"
+    ]
+   ]
+  }
+ ],
+ "hazards": [
+  {
+   "name": "Burning",
+   "page": 178,
+   "text": "A burning creature or object takes 1d4 Fire damage at the start of each of its turns. As an action, you can extinguish fire on yourself by giving yourself the Prone condition and rolling on the ground. The fire also goes out if it is doused, submerged, or suffocated."
+  },
+  {
+   "name": "Dehydration",
+   "page": 181,
+   "text": "A creature requires an amount of water per day based on its size, as shown in the Water Needs per Day table. A creature that drinks less than half the required water for a day gains 1 Exhaustion level at the day’s end. Exhaustion caused by dehydration can’t be removed until the creature drinks the full amount of water required for a day. See also “Exhaustion.”\nWater Needs per Day\nTiny: 1/4 gallon\nSmall: 1 gallon\nMedium: 1 gallon\nLarge: 4 gallons\nHuge: 16 gallons\nGargantuan: 64 gallons"
+  },
+  {
+   "name": "Falling",
+   "page": 182,
+   "text": "A creature that falls takes 1d6 Bludgeoning damage at the end of the fall for every 10 feet it fell, to a maximum of 20d6. When the creature lands, it has the Prone condition unless it avoids taking any damage from the fall.\nA creature that falls into water or another liquid can use its Reaction to make a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check to hit the surface head or feet first. On a successful check, any damage resulting from the fall is halved."
+  },
+  {
+   "name": "Malnutrition",
+   "page": 185,
+   "text": "A creature needs an amount of food per day based on its size, as shown in the Food Needs per Day table. A creature that eats but consumes less than half the required food for a day must succeed on a DC 10 Constitution saving throw or gain 1 Exhaustion level at the day’s end. A creature that eats nothing for 5 days automatically gains 1 Exhaustion level at the end of the fifth day as well as an additional level at the end of each subsequent day without food.\nExhaustion caused by malnutrition can’t be removed until the creature eats the full amount of food required for a day. See also “Exhaustion.”\nFood Needs per Day\nTiny: 1/4 pound\nSmall: 1 pound\nMedium: 1 pound\nLarge: 4 pounds\nHuge: 16 pounds\nGargantuan: 64 pounds"
+  },
+  {
+   "name": "Suffocation",
+   "page": 189,
+   "text": "A creature can hold its breath for a number of minutes equal to 1 plus its Constitution modifier (minimum of 30 seconds) before suffocation begins. When a creature runs out of breath or is choking, it gains 1 Exhaustion level at the end of each of its turns. When a creature can breathe again, it removes all levels of Exhaustion it gained from suffocating."
+  },
+  {
+   "name": "Deep Water",
+   "page": 195,
+   "text": "Swimming through deep water (more than 100 feet deep) presents additional challenges because of the water’s pressure and cold temperature. After each hour of swimming in deep water, a creature that lacks a Swim Speed must succeed on a DC 10 Constitution saving throw or gain 1 Exhaustion level."
+  },
+  {
+   "name": "Extreme Cold",
+   "page": 195,
+   "text": "When the temperature is 0 degrees Fahrenheit or lower, a creature exposed to the extreme cold must succeed on a DC 10 Constitution saving throw at the end of each hour or gain 1 Exhaustion level. Creatures that have Resistance or Immunity to Cold damage automatically succeed on the save."
+  },
+  {
+   "name": "Extreme Heat",
+   "page": 195,
+   "text": "When the temperature is 100 degrees Fahrenheit or higher, a creature exposed to the extreme heat and without access to drinkable water must succeed on a Constitution saving throw at the end of each hour or gain 1 Exhaustion level. The DC is 5 for the first hour and increases by 1 for each additional hour. Creatures wearing Medium or Heavy armor have Disadvantage on the save. Creatures that have Resistance or Immunity to Fire damage automatically succeed on the save."
+  },
+  {
+   "name": "Frigid Water",
+   "page": 195,
+   "text": "A creature can be immersed in frigid water for a number of minutes equal to its Constitution score before suffering any ill effects. Each additional minute spent in frigid water requires the creature to succeed on a DC 10 Constitution saving throw or gain 1 Exhaustion level. Creatures with Resistance or Immunity to Cold damage automatically succeed on the save, as do creatures that are naturally adapted to living in ice-cold water."
+  },
+  {
+   "name": "Heavy Precipitation",
+   "page": 195,
+   "text": "Everything within an area of heavy rain or heavy snowfall is Lightly Obscured, and creatures in the area have Disadvantage on all Wisdom (Perception) checks. Heavy rain also extinguishes open flames."
+  },
+  {
+   "name": "High Altitude",
+   "page": 195,
+   "text": "Traveling at altitudes of 10,000 feet or higher above sea level is taxing for most creatures because of the reduced amount of oxygen in the air. Each hour such a creature spends traveling at high altitude counts as 2 hours for the purpose of determining how long that creature can travel (see “Travel Pace”).\nCreatures can become acclimated to a high altitude by spending 30 days or more at this elevation. Creatures can’t become acclimated to elevations above 20,000 feet unless they are native to such environments."
+  },
+  {
+   "name": "Slippery Ice",
+   "page": 195,
+   "text": "Slippery ice is Difficult Terrain. A creature that moves onto slippery ice for the first time on a turn or starts its turn there must succeed on a DC 10 Dexterity saving throw or have the Prone condition."
+  },
+  {
+   "name": "Strong Wind",
+   "page": 195,
+   "text": "Strong wind imposes Disadvantage on ranged attack rolls with weapons. It also extinguishes open flames and disperses fog. A flying creature in a strong wind must land at the end of its turn or fall.\nA strong wind in a desert can create a sandstorm that imposes Disadvantage on Wisdom (Perception) checks."
+  },
+  {
+   "name": "Thin Ice",
+   "page": 195,
+   "text": "Thin ice has a weight tolerance of 3d10 × 10 pounds per 10-foot-square area. Whenever the total weight on an area of thin ice exceeds its tolerance, the ice in that area breaks. All creatures on broken ice fall through. Below the ice is frigid water (see “Frigid Water” above)."
+  }
+ ]
+}
