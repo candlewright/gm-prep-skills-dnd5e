@@ -31,7 +31,7 @@ python3 "<this skill's folder>/scripts/monsters.py" show --rules <version> "Ghou
 python3 "<this skill's folder>/scripts/monsters.py" dice "2d6+3"
 ```
 
-- `find` also takes `--size` and `--text`, which searches whole stat blocks. `--speed` takes walk, burrow, climb, fly or swim. `--sense` takes blindsight, darkvision, tremorsense or truesight.
+- `find` also takes `--size` and `--text`, which searches whole stat blocks. `--speed` takes walk, burrow, climb, fly or swim, and `--sense` takes blindsight, darkvision, tremorsense or truesight. Each prints its distance beside the creature.
 - **If scripts cannot run here,** use only the GM's books, give no SRD statistics, and say so at the top.
 
 ## 1. Get the essentials
@@ -47,7 +47,7 @@ Get the total word count of the notes from a tool, such as `wc -w`.
 - **Up to about 15,000 words:** read all of it.
 - **More than that, or no tool to count with and the notes are not plainly short:** read in full the hold-back list, any setting rules and the two most recent sessions in the log. Then search the rest for the subject, under every name it has. Read the whole section around each hit.
 
-The latest state in the log wins, then canon. Prep comes last: it is a plan, and nothing in it has happened. A file titled "(proposal)" is not canon.
+The latest state in the log wins, then canon. Prep is a plan: nothing in it has happened, so don't use it for the needs or the facts. If you notice problems in it, leave them out of the reply. A file titled "(proposal)" is not canon.
 
 Collect what the notes say about the subject: nature, body, movement, abilities, weaknesses, how dangerous it has been.
 
@@ -67,10 +67,10 @@ Run `find` several times: by type and CR, by movement, and by words in the block
 
 ## 6. Search the GM's books
 
-Only if there are any: attached files, a project's files, or a folder.
+Whenever there are any: attached files, a project's files, or a folder, bestiaries in PDF included. The GM put them there to widen the choice. **A book for another system or version is still used,** and labelled. If one holds something that meets the must-haves, offer it beside the SRD options.
 
 - **Take the cheapest route that works.** First the app's own document search. Otherwise extract the text with a tool that is already there, such as `pdftotext <file> -`, and search it. Otherwise use the book's lists by CR, type or terrain, and then open only the pages you need. Read a whole book only if it is short or the GM agrees. Never install anything.
-- **Search for the theme as well as the type:** the words in the notes and near synonyms. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
+- **Search for the needs, not only for the name in the notes,** which a book seldom uses. Search each must-have in several words: the creature type and well-known kinds of it, the movement as a stat block prints it, such as "climb 30 ft." or "climb speed", and near synonyms of the theme. No hit for one word proves nothing. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
 - **Check the book's rules.** Its title page or first pages say which system and version it is for. If they differ from the GM's, say so beside the option, name any term in the block that the GM's rules don't use, and leave the ruling to the GM. Such an option ranks below an equally good match for the right version.
 - **Open the block itself** for every option you offer. Never quote a number from a search result. Check each average you quote against its dice with `dice`.
 - **Pages:** give the number printed on the page. If you only know the position in the file, write "PDF page <n>".
@@ -93,13 +93,13 @@ Where a gap remains, you may suggest additions from this list only, **at most tw
 | Breathing water, or water and air | |
 | A language | One that the notes support |
 
-- Copy each from an SRD creature of the GM's rules version that has it, and name that creature with its page. Check it with `show`. If that creature's speed is above the limit, use another creature.
+- Copy each from an SRD creature of the GM's rules version that has it, and name that creature with its page. Check it with `show`. `find --speed` lists the candidates with their speeds. If a speed is above the limit, use another creature.
 - Mark each as a **house change**. A variant printed in the GM's book is not one: quote it with its page.
 - Hit points, attacks, damage, CR and creature type never change. Flying, teleporting, resistances, immunities and conditions are not on the list. If the notes call for one, put it under "Doesn't fit" for the GM to rule on.
 
 ## 9. If they are not what they seem
 
-If the hold-back list says that the subject is secretly something else, answer in two parts, each with its own needs, table and options: **What they appear to be**, and **What they truly are (hold-back item <n>, not before <session>)**.
+If the hold-back list says that the subject is secretly something else, answer in two parts, each with its own needs, table and options: **What they appear to be**, and **What they truly are (hold-back item <n>, not before <session>)**. For the second, take the needs from what the notes say about that kind of creature as well as about the person.
 
 Nothing outside the second part may mention or hint at it: not the title, the needs, the coverage or "Describe it as", and no pointer such as "see below". In the first part, treat the person exactly as the town sees them.
 

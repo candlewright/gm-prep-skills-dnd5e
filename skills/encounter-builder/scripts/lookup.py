@@ -5,7 +5,7 @@ import io
 import sys
 
 from dice import roll_range, srd_average
-from srd_monsters import RULES, SENSES, SOURCE, SPEEDS, cr_value, find_by_name, load, search
+from srd_monsters import RULES, SENSES, SOURCE, SPEEDS, cr_value, find_by_name, load, search, senses, speeds
 
 
 class Parser(argparse.ArgumentParser):
@@ -73,7 +73,11 @@ def find_command(args):
         return "No monsters match in {}.".format(SOURCE[args.rules])
     lines = ["{} monsters match in {}:".format(len(found), SOURCE[args.rules])]
     for m in found:
-        lines.append("{name}: {size} {type}, CR {cr}, {xp:,} XP, page {page}".format(**m))
+        line = "{name}: {size} {type}, CR {cr}, {xp:,} XP, page {page}".format(**m)
+        for kind, values in ((args.speed, speeds), (args.sense, senses)):
+            if kind is not None:
+                line += ", {} {} ft.".format(kind.lower(), values(m)[kind.lower()])
+        lines.append(line)
     return "\n".join(lines)
 
 
