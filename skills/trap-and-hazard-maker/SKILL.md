@@ -60,6 +60,7 @@ Decide this before the mechanism, starting from a line in the notes: who built i
 
 - **When** matters. If the party closed, burned or changed the place, was the trap there before that? Then why did they not set it off? If it came later, how does the maker know of the place?
 - Never use a person or a deed from the hold-back list as the maker or the reason.
+- **Leave open questions open.** If the notes leave something unexplained, such as what a found key opens or who somebody was, the trap may not answer it. The GM may have plans for it.
 - If the notes give nobody a reason, choose the smallest one that explains the trap, and list it as a new fact.
 
 If the place is gone, such as a building that burned down, say so at the top, quote the line, and use what is left of it or the nearest place that fits. The trap's name and place are the new ones.
