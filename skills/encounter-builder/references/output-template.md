@@ -54,11 +54,12 @@
 ````
 
 - **Difficulty:** the script's rating first. Then the "might be deadly" warning of the 2014 rules, or the warning about a book for other rules, if there is one.
+- **Creature:** a creature from the notes that borrows a block is written "The mill ghosts, using Specter".
 - **Stat block:** the SRD name with its page, or the GM's file.
-- **Assumed** and **Stat blocks from your files:** leave them out when there is nothing in them.
+- **Assumed** and **Stat blocks from your files:** leave them out, heading and all, when there is nothing in them.
 - **What the players notice first** and the encounter's name are read or heard by the players. No game terms, and no hint of anything on the hold-back list.
 - **New facts:** one line per fact, including every new person, place, group, object or event. Where the furniture stands is not a new fact. If there are none, write "None."
-- **Touches your hold-back list:** leave the section out if nothing touches it.
+- **Touches your hold-back list:** only items that this fight touches. Leave the section out if there are none.
 - **Coverage:** leave out any line that has nothing in it. With no notes, write only "No notes were given, so nothing was checked."
 
 ## Example
