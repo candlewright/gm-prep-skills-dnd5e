@@ -48,10 +48,10 @@ This method belongs to the skill. The SRD has no chase rules.
 
 ## New facts this adds to your canon
 
-- **The pursuer:** <each thing you say of how they move, sense, hunt or leave traces, what draws or stops them, what they want, and how many they are>
+- **The pursuer:** <each thing you say of how they move, sense, hunt or leave traces, what draws or stops them, and what they want>
 - **The way:** <each lane, fork, wall, stair, door or other lasting thing that you added, with its obstacle, and where one place lies from another>
 - **People:** <who is where at this hour, and what they do or know>
-- **Before the scene:** <how the party and the pursuer came to be here>
+- **Events and things:** <what happens around them, such as a bell that rings, each thing that they find and need, whose it is, and how they came to be here>
 
 ## Touches your hold-back list
 
@@ -114,7 +114,7 @@ This method belongs to the skill. The SRD has no chase rules.
 | 2 | Two gates stand open in the fog, and one leads into a yard with no way out | 15 | They have to come back past the first ghost | Listen for the stream |
 | 3 | Old Tam stands at his door with a lamp, shouting to know who is there | 10 | The shouting draws the ghosts to the party | Tell him to put it out and lie down: they follow light |
 | 4 | Three of them stand across the lane and wait | 20 | The party is driven back between the houses | Throw the spoon over the wall |
-| 5 | The bridge stones are iced, and the rail went in the flood | 15 | Someone hangs over the water, and the rest must turn back | Spread the hay from the cart |
+| 5 | The bridge stones are iced, and the rail went in the flood | 15 | Someone hangs over the water, and the rest must turn back | Go over on hands and knees, tied together with a belt |
 
 ## What your party can use
 
@@ -135,7 +135,7 @@ This method belongs to the skill. The SRD has no chase rules.
 - **The pursuer:** The ghosts want the spoon and will take whoever carries it. They follow light, are drawn by the sound of running feet, and leave footprints in frost. No weapon marks them. Your notes say only that they walk the lane and can't cross running water.
 - **The way:** Two yards with gates open on the lane, and one is a dead end (obstacle 2). The lane slopes to the stream, and has a wall on each side (obstacles 1 and 4). The new bridge has already lost its rail (obstacle 5). Your notes only say that the lane runs from the mill to the bridge, and that the bridge is stone.
 - **People:** Tam lives on the lane, and is awake (obstacle 3). Your notes don't say where he lives.
-- **Before the scene:** Nothing new. The party spent the night at the mill in Session 9.
+- **Events and things:** A hay cart stands in the lane (obstacle 1). Your notes don't mention it.
 
 ## Touches your hold-back list
 
