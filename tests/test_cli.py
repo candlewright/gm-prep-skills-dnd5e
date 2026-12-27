@@ -75,6 +75,16 @@ class CommandLineTest(unittest.TestCase):
             with self.subTest(bad):
                 self.assertIn("range", self.fails("find", *R14, "--cr=" + bad))
 
+    def test_find_by_speed_and_sense(self):
+        out = self.ok("find", *R14, "--speed", "swim", "--type", "beast")
+        self.assertIn("Crocodile", out)
+        self.assertNotRegex(out, "Aboleth|Ape")
+        self.assertRegex(out, r"(?m)^Crocodile: Large beast, CR 1/2, 100 XP, page \d+, swim 30 ft\.$")
+        both = self.ok("find", *R14, "--speed", "Fly", "--sense", "darkvision", "--type", "undead", "--cr", "1")
+        self.assertRegex(both, r"(?m)^Specter: .*, fly 50 ft\., darkvision 60 ft\.$")
+        self.assertIn("Specter", self.ok("find", *R24, "--speed", "fly", "--sense", "darkvision", "--cr", "1"))
+        self.assertIn("swim", self.fails("find", *R14, "--speed", "teleport"))
+
     def test_eighths_are_not_cut(self):
         self.assertIn("Encounter CR: 0.125", self.ok("rate", *R14, "--party", "5,5,5,5", "--monsters", "1 Bandit"))
         self.assertIn("add up to 3.125,", self.ok("rate", *R14, *P3, "--monsters", "1 Bandit, 3 Ghoul"))

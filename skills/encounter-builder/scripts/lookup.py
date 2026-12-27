@@ -1,8 +1,11 @@
 """The commands that look up monsters and dice: find, show and dice."""
 import argparse
+import contextlib
+import io
+import sys
 
 from dice import roll_range, srd_average
-from srd_monsters import RULES, SOURCE, cr_value, find_by_name, load, search
+from srd_monsters import RULES, SENSES, SOURCE, SPEEDS, cr_value, find_by_name, load, search, senses, speeds
 
 
 class Parser(argparse.ArgumentParser):
@@ -10,6 +13,28 @@ class Parser(argparse.ArgumentParser):
 
     def error(self, message):
         raise ValueError("{}. Use --help to see how.".format(" ".join(message.split())))
+
+
+def run(parser, args):
+    """Return (exit code, output, error)."""
+    printed = io.StringIO()
+    try:
+        with contextlib.redirect_stdout(printed):
+            parsed = parser.parse_args(args or ["--help"])
+        return 0, parsed.command(parsed) + "\n", ""
+    except SystemExit:
+        return 0, printed.getvalue(), ""
+    except ValueError as error:
+        return 1, "", "Error: {}\n".format(error)
+
+
+def main(parser):
+    code, out, err = run(parser, sys.argv[1:])
+    for stream, text in ((sys.stdout, out), (sys.stderr, err)):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+        stream.write(text)
+    sys.exit(code)
 
 
 def add_rules(parser):
@@ -23,6 +48,8 @@ def add_commands(commands):
     find.add_argument("--type", help="creature type, such as undead")
     find.add_argument("--size", help="size, such as medium")
     find.add_argument("--text", help="words anywhere in the stat block, such as swim")
+    find.add_argument("--speed", help="a way to move: " + ", ".join(SPEEDS))
+    find.add_argument("--sense", help="a sense: " + ", ".join(SENSES))
     find.set_defaults(command=find_command)
     show = commands.add_parser("show", help="print one complete stat block")
     add_rules(show)
@@ -40,12 +67,17 @@ def find_command(args):
         high = high if dash else low
         if dash and (not low or not high or cr_value(low) > cr_value(high)):
             raise ValueError('"{}" is not a range of CRs. Write it like 1/4-3.'.format(args.cr))
-    found = search(load(args.rules), low, high, args.type, args.size, args.text)
+    found = search(load(args.rules), low, high, args.type, args.size, args.text,
+                   args.speed, args.sense)
     if not found:
         return "No monsters match in {}.".format(SOURCE[args.rules])
     lines = ["{} monsters match in {}:".format(len(found), SOURCE[args.rules])]
     for m in found:
-        lines.append("{name}: {size} {type}, CR {cr}, {xp:,} XP, page {page}".format(**m))
+        line = "{name}: {size} {type}, CR {cr}, {xp:,} XP, page {page}".format(**m)
+        for kind, values in ((args.speed, speeds), (args.sense, senses)):
+            if kind is not None:
+                line += ", {} {} ft.".format(kind.lower(), values(m)[kind.lower()])
+        lines.append(line)
     return "\n".join(lines)
 
 
