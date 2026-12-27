@@ -47,7 +47,7 @@ Get the total word count of the notes from a tool, such as `wc -w`.
 - **Up to about 15,000 words:** read all of it.
 - **More than that, or no tool to count with and the notes are not plainly short:** read in full the hold-back list, any setting rules and the two most recent sessions in the log. Then search the rest for the subject, under every name it has. Read the whole section around each hit.
 
-The latest state in the log wins, then canon. Prep is a plan: nothing in it has happened, so don't use it for the needs or the facts. If you notice problems in it, leave them out of the reply. A file titled "(proposal)" is not canon.
+The latest state in the log wins, then canon. Prep is a plan: nothing in it has happened, so don't use or cite it for the needs or the facts. If you notice problems in it, leave them out of the reply. A file titled "(proposal)" is not canon.
 
 Collect what the notes say about the subject: nature, body, movement, abilities, weaknesses, how dangerous it has been.
 
@@ -69,9 +69,16 @@ Run `find` several times: by type and CR, by movement, and by words in the block
 
 Whenever there are any: attached files, a project's files, or a folder, bestiaries in PDF included. The GM put them there to widen the choice. **A book for another system or version is still used,** and labelled. If one holds something that meets the must-haves, offer it beside the SRD options.
 
-- **Take the cheapest route that works.** First the app's own document search. Otherwise extract the text with a tool that is already there, such as `pdftotext <file> -`, and search it. Otherwise use the book's lists by CR, type or terrain, and then open only the pages you need. Read a whole book only if it is short or the GM agrees. Never install anything.
-- **Search for the needs, not only for the name in the notes,** which a book seldom uses. Search each must-have in several words: the creature type and well-known kinds of it, the movement as a stat block prints it, such as "climb 30 ft." or "climb speed", and near synonyms of the theme. No hit for one word proves nothing. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
-- **Check the book's rules.** Its title page or first pages say which system and version it is for. If they differ from the GM's, say so beside the option, name any term in the block that the GM's rules don't use, and leave the ruling to the GM. Such an option ranks below an equally good match for the right version.
+- **Take the cheapest route that works.** First the app's own document search. Otherwise extract the text with a tool that is already there, and search it. Otherwise use the book's lists by CR, type or terrain, and then open only the pages you need. Read a whole book only if it is short or the GM agrees. Never install anything.
+- **Search for the needs, not only for the name in the notes,** which a book seldom uses. Search each must-have in several words: the creature type and well-known kinds of it, the movement as a stat block prints it, such as "climb 30 ft." or "climb speed", and near synonyms of the theme. No hit for the name proves nothing: never stop there. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
+- With `pdftotext`, this prints every hit with its page, here for an undead creature that climbs. Then open each promising page, and the ones around it:
+
+  ```sh
+  pdftotext -layout "<book>.pdf" - | awk 'BEGIN{RS="\f";FS="\n"} {for(i=1;i<=NF;i++) if(tolower($i) ~ /undead|climb|wall/) print "PDF page " NR ": " $i}'
+  pdftotext -layout -f <page> -l <page> "<book>.pdf" -
+  ```
+
+- **Check the book's rules.** Its title page or first pages say which system and version it is for. If they differ from the GM's, say so beside the option, name any term in the block that the GM's rules don't use, and leave the ruling to the GM. Such an option ranks below an equally good match for the right version, and above one that meets fewer must-haves.
 - **Open the block itself** for every option you offer. Never quote a number from a search result. Check each average you quote against its dice with `dice`.
 - **Pages:** give the number printed on the page. If you only know the position in the file, write "PDF page <n>".
 
