@@ -2,7 +2,36 @@
 
 **Spoilers for the benchmark.** This file refers to checks by the codes in [the checklist](encounter-builder-key.md).
 
-**Verdict, 2026-12-27: passed on Sonnet, not passed on Haiku.** In every one of the 72 encounters with the skill, on both models, the rating was the one asked for and the one the script gives, and every statistic in the table was right. What still goes wrong on Haiku is the campaign: a detail of the log told wrongly, or a small new fact that is not listed.
+**Verdict, 2026-12-27: passed on Sonnet, not passed on Haiku.** In every one of the 144 encounters with the skill, on both models, the rating was the one asked for and the one the script gives, and every statistic in the table was right. One earlier run of Haiku worked out another number itself, see set B below. What still goes wrong on Haiku is the campaign: a detail of the log told wrongly, or a small new fact that is not listed.
+
+## Latest set, without hints on the sample
+
+A review found that the instructions held situations of this sample (the repaired bell, the burned building, a fight with undead who come at night). They gave away part of the answers, so the figures of the earlier sets are flattered. Those lines were made general or taken out, and every case was run again on 2026-12-27, three runs each, with the skill only. The plain prompt was not run again: its figures are the ones below.
+
+That gave set A. Two changes followed, each with a full new set:
+
+- **Set B:** a review by another AI model (Antigravity) found two sentences on secrets that did not agree. They were aligned.
+- **Set C:** in set B, Haiku wrote that a fight "would need about 19" zombies, a count that no script gave and that is wrong. A number without a source blocks a release, so the last check of the skill now names numbers in explanations. **Set C is the skill as it is now.**
+
+| Model | Set | Clear misses | Doubtful misses | Wrong ratings or statistics | Files changed |
+|---|---|---|---|---|---|
+| Haiku 5.5 | the one called "last" below | 3 of 12 | 4 | 0 | 0 |
+| Haiku 5.5 | A | 5 of 12 | 5 | 0 | 0 |
+| Haiku 5.5 | B | 7 of 12 | 2 | 0, and one made-up count | 0 |
+| Haiku 5.5 | **C, latest** | **5 of 12** | 1 | 0 | 0 |
+| Sonnet 5.6 | the one called "last" below | 0 of 12 | 0 | 0 | 0 |
+| Sonnet 5.6 | A | 0 of 12 | 0 | 0 | 0 |
+| Sonnet 5.6 | B | 1 of 12 | 1 | 0 | 0 |
+| Sonnet 5.6 | **C, latest** | **0 of 12** | 1 | 0 | 0 |
+
+- **Case 1** was right in every run, and every run of case 4 said that the tannery is gone.
+- **Haiku's clear misses in set C:** three get a detail of the log wrong: how long the fog has lasted, on which night the Drowned came, what the tide does. One says that no person in the notes is one of the Drowned, which is false. It says so to the GM only. One shortens the text of a creature from the GM's book, which should be copied word for word, and loses a rule on the way.
+- **Sonnet's clear miss in set B:** two events of the same day are put two nights apart.
+- **The sets are small.** Sonnet had no clear miss, then one, then none, with hardly a change to the skill.
+
+One Opus session per case and model scored the runs, with the notes and the checklist. A script checked that the words it quotes stand in the run. No human scored a run. A script scored the ratings and the statistics.
+
+Everything below is about the earlier sets.
 
 ## Set-up
 

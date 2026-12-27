@@ -1,6 +1,6 @@
 ---
 name: encounter-builder
-description: Builds one combat encounter for D&D 5e that fits the game master's campaign notes, for the 2014 or the 2024 rules. Chooses monsters from the System Reference Document or from a book the GM provides, rates the difficulty with a script, and gives terrain, tactics, an objective, ways to end it without a fight, and an easier and a harder version. Use when a GM asks to build, make or plan a fight, ambush or combat encounter, or asks what the party should face, such as "build a fight with the ghouls" or "I need an encounter for four level 3 characters". Not for running a fight, creating or changing monsters, treasure, or random encounter tables.
+description: Builds one combat encounter for D&D 5e that fits the game master's campaign notes, for the 2014 or the 2024 rules. Chooses monsters from the System Reference Document or from a book the GM provides, rates the difficulty with a script, and gives terrain, tactics, an objective, ways to end it without a fight, and an easier and a harder version. Use when a GM asks to build, make or plan a fight, ambush or combat encounter, or asks what the party should face, such as "build a fight with the wolves" or "I need an encounter for four level 3 characters". Not for running a fight, creating or changing monsters, treasure, or random encounter tables.
 license: MIT AND CC-BY-4.0
 metadata:
   version: "0.1.0"
@@ -26,15 +26,15 @@ Propose one fight that belongs in this campaign as it stands now. A script does 
 
 ```sh
 python3 "<this skill's folder>/scripts/encounter.py" budget --rules <2014 or 2024> --party <levels>
-python3 "<this skill's folder>/scripts/encounter.py" find --rules <version> --cr 1/4-3 --type undead
-python3 "<this skill's folder>/scripts/encounter.py" show --rules <version> "Ghoul"
-python3 "<this skill's folder>/scripts/encounter.py" rate --rules <version> --party <levels> --monsters "2 Ghoul, 1 Wight"
+python3 "<this skill's folder>/scripts/encounter.py" find --rules <version> --cr 1/4-3 --type beast
+python3 "<this skill's folder>/scripts/encounter.py" show --rules <version> "Wolf"
+python3 "<this skill's folder>/scripts/encounter.py" rate --rules <version> --party <levels> --monsters "2 Wolf, 1 Dire Wolf"
 python3 "<this skill's folder>/scripts/encounter.py" dice "2d6+3"
 ```
 
 - `<levels>` is one number per character, with commas and no spaces: a level 1, a level 1 and a level 2 character are `1,1,2`. Take them from the GM's request or notes, and compare the "Party" line of the output with them.
-- `find` also takes `--size` and `--text`, which searches whole stat blocks, such as `--text swim`.
-- In `rate`, give the names as `find` prints them, in the singular. Write `[CR 1/2]` after a creature that is not in the SRD: `"3 Harbor Thug [CR 1/2]"`. Write `[lair]` after a 2024 creature that is fought in its own lair.
+- `find` also takes `--size` and `--text`, which searches whole stat blocks, such as `--text climb`.
+- In `rate`, give the names as `find` prints them, in the singular. Write `[CR 1/2]` after a creature that is not in the SRD: `"3 Toll Guard [CR 1/2]"`. Write `[lair]` after a 2024 creature that is fought in its own lair.
 - **If scripts cannot run here,** give the encounter without a rating, statistics or "Easier / harder" ratings, and say so at the top. Never estimate a rating.
 
 ## 1. Get the essentials
@@ -61,9 +61,9 @@ If there are no notes, carry on, and say under Coverage that nothing was checked
 
 Which source to believe:
 
-1. The latest state in the session log wins. A bell that canon calls broken and the log calls repaired rings.
+1. The latest state in the session log wins, even where canon still describes an earlier one.
 2. Canon comes next.
-3. **Prep comes last.** It is a plan. Nothing in it has happened yet, and it may be wrong. Do not use a detail that only prep gives, such as a person, a visit or a letter, not even with a warning or as "after that scene". If you notice problems in the prep, leave them out of the reply.
+3. **Prep comes last.** It is a plan. Nothing in it has happened yet, and it may be wrong. Do not use a detail that only prep gives, not even with a warning. If you notice problems in the prep, leave them out of the reply.
 
 A file titled "(proposal)" is not canon.
 
@@ -71,11 +71,11 @@ A file titled "(proposal)" is not canon.
 
 Decide this before you look for monsters: who is there, what they want, and why now, starting from a line in the notes. A fight that could be dropped into any campaign is a failure.
 
-**What do the creatures want?** Look for it in the notes. If the notes don't say, choose the smallest goal that explains the fight, and list it as a new fact. Report what the notes say exactly: if ghosts "walked the lane until dawn", then dawn ends their visit and does not start it.
+**What do the creatures want?** Look for it in the notes. If the notes don't say, choose the smallest goal that explains the fight, and list it as a new fact. Report what the notes say exactly, including when something starts and when it ends.
 
-Never put a person from the hold-back list in the fight, and never say that one of the creatures is that person.
+The encounter's name, "What the players notice first", and anything the creatures show or say to the players must not reveal or hint at an item on the hold-back list.
 
-If the request conflicts with the notes, such as a fight in a building that burned down, say so at the top, quote the line, and write the nearest encounter that fits. Its name and place are the new ones. Of a ruined place, use only what the notes leave standing.
+If the request conflicts with the notes, say so at the top, quote the line, and write the nearest encounter that fits. Its name and place are the new ones. Use a place only as the latest notes describe it.
 
 ## 4. Choose the creatures
 
@@ -98,7 +98,7 @@ Run `rate`. Change the creatures or their number until the rating is the one ask
 
 For the 2014 rules, the script may print a warning that the fight might be deadly. **Show that warning wherever the script gave it:** beside the main rating, and beside "Easier" and "Harder". It does not change the rating.
 
-Difficulty classes for anything else, such as climbing a crate, are one of the SRD's typical ones: 5, 10, 15, 20, 25 or 30. Terrain does no damage of its own. For damage from it, use an SRD stat block or leave the ruling to the GM.
+Difficulty classes for anything else, such as climbing a wall, are one of the SRD's typical ones: 5, 10, 15, 20, 25 or 30. Terrain does no damage of its own. For damage from it, use an SRD stat block or leave the ruling to the GM.
 
 ## 6. Check the draft
 
@@ -107,15 +107,15 @@ Go through the draft one sentence at a time.
 1. **Current state:** is every existing person, place and object as the latest notes leave it?
 2. **Setting rules:** does anything break a limit that the notes set, for the creatures as well as the party?
 3. **Knowledge:** how does each person or creature know what they act on?
-4. **Hold-back list:** compare every item with the encounter's name and with "What the players notice first". Neither may reveal or hint at one. If anything else in this fight touches an item, list it. An item that the fight does not touch is not listed.
+4. **Hold-back list:** compare every item with the encounter's name, with "What the players notice first", and with what the creatures show or say. None of them may reveal or hint at one. If anything else in this fight touches an item, list it. An item that the fight does not touch is not listed.
 5. **New facts:** go through the name, the place, the situation, what they want, the terrain, the tactics and the ending. For each statement, find the line in the notes that says it. If there is none, it goes in the list. The ones that are easy to miss:
    - what the creatures want, and whom they are after
-   - how they arrive, what they do when it ends, and whether they speak
+   - how they arrive, behave and leave
    - a lasting feature of a place: stairs, a wall, a shed, a cellar
    - where one place lies from another, such as "the mill behind the church", and who is there at that hour. Unless the fight needs it, name only the place
-6. **Numbers:** find every game number in the draft in the script's output, the notes, the file or the list of difficulty classes. Remove any that you cannot find.
+6. **Numbers:** find every game number in the draft in the script's output, the notes, the file or the list of difficulty classes. Remove any that you cannot find. This includes numbers in an explanation, such as how many of another creature a fight would need: run `rate` for it, or leave it out.
 7. **Sources:** does each place you cite say what you use it for?
-8. **What you say about the notes:** compare each "as in Session 2", "since the flood" and "your notes don't mention" with the line itself: the session, the day, the order of events, how long it lasted. "The bridge fell a week before the fair" does not say how long it has been down now.
+8. **What you say about the notes:** compare each "as in Session 2", "since the flood" and "your notes don't mention" with the line itself: the session, the day, the order of events, how long it lasted. Check which day a span of time is counted from: time before an earlier event is not time before now.
 
 Fix what fails.
 
