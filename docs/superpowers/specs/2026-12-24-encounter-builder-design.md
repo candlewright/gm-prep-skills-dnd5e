@@ -152,7 +152,7 @@ Difficulty classes for terrain come from the SRD's Typical Difficulty Classes: 5
 ```markdown
 # <Encounter name> (proposal)
 
-**Rules:** <2014 or 2024> · **Party:** <number and levels> · **Difficulty:** <rating, and the low-level warning if there is one>
+**Rules:** <2014 or 2024> · **Party:** <number and levels> · **Difficulty:** <rating, and any low-level or other-rules warning>
 **Where and when:** <place, and the point in the campaign>
 **Assumed:** <each default used, such as the difficulty or the place>
 
