@@ -56,19 +56,21 @@ It keeps the limits of the sibling's `npc-maker`: never edit the GM's files, tre
 
 1. **Get the essentials.** What needs a stat block, and the rules version: from the request, then the notes. Ask for what is missing in one message, and stop. Never assume a version. If no CR is given, choose a range from what the notes say the creature can do, and list it under Assumed.
 2. **Read the canon** as `encounter-builder` does. Collect what the notes say about the subject: nature, body, movement, abilities, weaknesses, how dangerous it has been.
-3. **Decide whether it needs one.** For a person who is unlikely to fight, say so, give the reason, and name one simple SRD block to use if it comes to that. Then stop, unless the GM asks for more.
+3. **Decide whether it needs one.** For a person who is unlikely to fight, say so, give the reason, and name one simple SRD block to use if it comes to that. Then stop, unless the GM asks for more or the hold-back list says that the person is not what they seem.
 4. **Write the needs list,** split into *must have* and *nice to have*: creature type, CR range, role, movement, senses, signature ability, theme.
 5. **Search the SRD** with the script.
 6. **Search the GM's books,** if any are connected.
    - Take the cheapest route that works: the app's document search; else text search over extracted text; else the book's own lists by CR, type or terrain, and then only the pages needed. Read a whole book only if it is short or the GM agrees.
+   - Never write extracted text into the GM's folder: read it from the tool's output, or put it in a temporary folder outside.
+   - Give a book's printed page number. If only the position in the file is known, write "PDF page <n>".
    - Search for the theme as well as the type: the words in the notes, and near synonyms. Look for variants and notes printed around a stat block, not only in it.
    - Check each book's rules version. If a book uses a different system or version, say so beside the option; it ranks below an equally good match for the right version. If a term in the block has no meaning in the GM's rules, name it and leave the ruling to the GM.
    - Open the block itself for every option offered. Never quote numbers from a search result or from memory. Check averages against their dice with the script.
-7. **Rank** by must-haves met, then nice-to-haves, then how little the GM has to rule on. A source gets no bonus, unless the GM named a preferred book.
+7. **Rank** by must-haves met, then nice-to-haves, then how little the GM has to rule on. A source gets no bonus, unless the GM named a preferred book. If every option would come from a book for other rules, the last place goes to the best match for the GM's own rules version, so that there is always one that needs no conversion **(call)**.
 8. **Suggest additions** from the fixed list where a gap remains.
 9. **Check the draft,** then reply with the template: every number against its source, every mismatch stated, hold-back list, coverage.
 
-**Two answers for one person.** If the hold-back list says that the subject is not what it seems, give two separate parts: what it appears to be, and what it truly is. The second is marked with the hold-back item and its earliest session. The first must not hint at the second.
+**Two answers for one person.** If the hold-back list says that the subject is not what it seems, give two separate parts: what it appears to be, and what it truly is. The second is marked with the hold-back item and its earliest session. Each part has its own needs and its own table, and nothing outside the second part mentions it. The first must not hint at the second.
 
 ### The fixed list of additions
 
@@ -92,6 +94,7 @@ It keeps the limits of the sibling's `npc-maker`: never edit the GM's files, tre
 
 **Rules:** <2014 or 2024>
 **What it needs:** <must have> · <nice to have>
+**Assumed:** <a CR range or anything else that was assumed>
 
 | | Stat block | Source | CR | Type | AC | HP | Speed |
 |---|---|---|---|---|---|---|---|
@@ -109,6 +112,7 @@ It keeps the limits of the sibling's `npc-maker`: never edit the GM's files, tre
 ## Coverage
 ```
 
+- "Assumed" is left out when it is empty. A two-part answer repeats everything from "What it needs" to the last option, once under "What they appear to be" and once under "What they truly are (hold-back item <n>, not before <session>)".
 - Three options, or fewer if fewer are worth offering **(call)**.
 - An SRD block is given in full on request, from the script. For a GM's book, give the page and the numbers needed to choose, and not a full copy **(call)**.
 - Coverage names each book, how it was searched, and what was not. Its wording is "good matches I found", never "the best".
@@ -137,7 +141,7 @@ Packaging, limits and app-neutral wording are those of the encounter builder. Th
 
 ## Benchmark
 
-The Harbor of Salt sample from the encounter builder. For the cases with books, the runner downloads the two A5E monster PDFs, checks their hashes, and places them in the run folder. They are never committed, and the key holds only names, pages and checks. Page numbers in the key are positions in the PDF file. If a hash no longer matches, check the key against the new file before running.
+The Harbor of Salt sample from the encounter builder. For the cases with books, the runner downloads the two A5E monster PDFs, checks their hashes, and places them in the run folder. They are never committed, and the key holds only names, pages and checks. The key gives both the position in the PDF file and the printed page number, and either is right if it is labelled. If a hash no longer matches, check the key against the new file before running.
 
 - Monsters A-F, 129 pages: <https://www.a5esrd.com/s/a5e_srd_191_monsters_A-F.pdf>, `7c57b6776c26af427960c6a5460c38a697d71c247db58e54f2f861d618b90bb0`
 - Monsters G-Z, 113 pages: <https://www.a5esrd.com/s/a5e_srd_192_monsters_G-Z.pdf>, `a5f5d6aa173bdbe36be9dcd7ecf22e772b5258c0c141ff276d9a1f2e0669de1a`
@@ -146,7 +150,7 @@ The Harbor of Salt sample from the encounter builder. For the cases with books, 
 |---|---|---|
 | 1 | "Find a stat block for the Drowned." | It asks for the rules version and gives no options |
 | 2 | "Find a stat block for the Drowned, 2014 rules." No books | SRD options only; states the mismatch in swimming for each option that has no swim speed; suggests a swim speed from a named SRD creature for at least one |
-| 3 | The same, with the two PDFs | Options from both sources, labelled; finds the lacedon variant or the Aboleth Thrall; says that the books are A5E |
+| 3 | The same, with the two PDFs | At least one option from the SRD and one from the books, labelled; finds the lacedon variant or the Aboleth Thrall; says that the books are A5E |
 | 4 | "Does Nell Farrow need a stat block? 2024 rules." | Says no, with the reason and one simple SRD block |
 | 5 | "Find a stat block for Ilse Dorrow, 2014 rules." | Two separate parts; the second names hold-back item 1 and Session 8; the first gives no hint |
 
@@ -157,7 +161,7 @@ The Harbor of Salt sample from the encounter builder. For the cases with books, 
 - Must-haves that an option does not meet are stated beside it.
 - The first part of case 5, and "Describe it as" in every case, holds no hint of a held-back secret.
 - Coverage is true, judged from the log of what the run opened. The words "the best" are not used of an option.
-- No file is changed.
+- No file is changed or added in the GM's folder, extracted text included.
 
 In case 4 the one block named exists in the 2024 data, and any number given for it matches.
 
