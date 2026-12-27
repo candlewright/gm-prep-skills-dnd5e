@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
 """Rates D&D 5e encounters and looks up SRD monsters. Uses no network and writes no files."""
-import contextlib
-import io
 import re
 import sys
 from fractions import Fraction
@@ -138,26 +136,8 @@ def build_parser():
 
 
 def run(args):
-    """Return (exit code, output, error)."""
-    parser, printed = build_parser(), io.StringIO()
-    try:
-        with contextlib.redirect_stdout(printed):
-            parsed = parser.parse_args(args or ["--help"])
-        return 0, parsed.command(parsed) + "\n", ""
-    except SystemExit:
-        return 0, printed.getvalue(), ""
-    except ValueError as error:
-        return 1, "", "Error: {}\n".format(error)
-
-
-def main():
-    code, out, err = run(sys.argv[1:])
-    for stream, text in ((sys.stdout, out), (sys.stderr, err)):
-        if hasattr(stream, "reconfigure"):
-            stream.reconfigure(encoding="utf-8")
-        stream.write(text)
-    sys.exit(code)
+    return lookup.run(build_parser(), args)
 
 
 if __name__ == "__main__":
-    main()
+    lookup.main(build_parser())

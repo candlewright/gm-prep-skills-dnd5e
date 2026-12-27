@@ -1,12 +1,15 @@
 """Loads and searches the SRD monsters. The two rules versions are never mixed."""
 import difflib
 import json
+import re
 from fractions import Fraction
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 RULES = ("2014", "2024")
 SOURCE = {"2014": "SRD 5.1", "2024": "SRD 5.2.1"}
+SPEEDS = ("walk", "burrow", "climb", "fly", "swim")
+SENSES = ("blindsight", "darkvision", "tremorsense", "truesight")
 
 XP_BY_CR = {
     "0": 10, "1/8": 25, "1/4": 50, "1/2": 100, "1": 200, "2": 450, "3": 700, "4": 1100,
@@ -46,7 +49,30 @@ def find_by_name(monsters, name):
     raise ValueError('No monster named "{}" in this SRD.{}'.format(name.strip(), hint))
 
 
-def search(monsters, cr_min=None, cr_max=None, type=None, size=None, text=None):
+def _line(monster, start):
+    return next((line for line in monster["text"].split("\n") if line.startswith(start + " ")), "").lower()
+
+
+def speeds(monster):
+    """Read {"walk": 30, "climb": 20} from the Speed line. A walking speed in another form is left out."""
+    line = _line(monster, "Speed")
+    found = {"walk": int(value) for value in re.findall(r"^speed (\d+) ft\.", line)}
+    for first, second, value in re.findall(r"(burrow|climb|fly|swim)(?: or (burrow|climb|fly|swim))? (\d+) ft\.", line):
+        for kind in filter(None, (first, second)):
+            found[kind] = int(value)
+    return found
+
+
+def senses(monster):
+    """Read {"darkvision": 60} from the Senses line."""
+    pattern = "({}) (\\d+) ft".format("|".join(SENSES))
+    return {kind: int(value) for kind, value in re.findall(pattern, _line(monster, "Senses"))}
+
+
+def search(monsters, cr_min=None, cr_max=None, type=None, size=None, text=None, speed=None, sense=None):
+    for wanted, known in ((speed, SPEEDS), (sense, SENSES)):
+        if wanted is not None and wanted.lower() not in known:
+            raise ValueError('"{}" is not one of: {}.'.format(wanted, ", ".join(known)))
     low = cr_value(cr_min) if cr_min is not None else None
     high = cr_value(cr_max) if cr_max is not None else None
 
@@ -58,5 +84,7 @@ def search(monsters, cr_min=None, cr_max=None, type=None, size=None, text=None):
         if (low is None or cr_value(m["cr"]) >= low)
         and (high is None or cr_value(m["cr"]) <= high)
         and has(m["type"], type) and has(m["size"], size) and has(m["text"], text)
+        and (speed is None or speeds(m).get(speed.lower(), 0) > 0)
+        and (sense is None or senses(m).get(sense.lower(), 0) > 0)
     ]
     return sorted(found, key=lambda m: (cr_value(m["cr"]), m["name"].lower()))
