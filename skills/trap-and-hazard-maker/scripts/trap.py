@@ -109,7 +109,7 @@ def show_command(args):
 
 def build_parser():
     parser = cli.Parser(prog="trap.py", description=__doc__)
-    commands = parser.add_subparsers(title="commands", metavar="command", parser_class=cli.Parser)
+    commands = parser.add_subparsers(title="commands", metavar="command", required=True, parser_class=cli.Parser)
     for name, function, text in (
             ("numbers", numbers_command, "2014: save DC, attack bonus and damage for a level and danger"),
             ("examples", examples_command, "the traps in the SRD, for 2024 with their severity at a level"),
