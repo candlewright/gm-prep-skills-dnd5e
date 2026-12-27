@@ -7,6 +7,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 ### Added
 
 - `encounter-builder` skill: builds one fight that fits the GM's notes, for the 2014 or the 2024 rules, with a script that rates the difficulty and SRD monster data for both versions.
+- `stat-block-picker` skill: finds up to three official stat blocks for something in the GM's notes, from the SRD and the GM's own books, and says what doesn't fit.
 - Python tests for the scripts, the monster data and the packaging, on Linux and Windows.
 - Packaging as a Claude and Codex plugin, and a workflow that attaches a ZIP of each skill to a release.
 - Repository docs, issue forms, and CI that validates skills and checks Markdown links.

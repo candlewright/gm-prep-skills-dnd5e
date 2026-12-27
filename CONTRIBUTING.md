@@ -20,9 +20,10 @@ for dir in skills/*/; do [ -d "$dir" ] || continue; agentskills validate "${dir%
 node scripts/check-links.mjs
 python -m unittest discover -s tests
 python -m unittest discover -s tools/srd
+python tools/sync_shared.py --check
 ```
 
-The first check is the [Agent Skills](https://agentskills.io/specification) reference validator. The second checks that relative links in Markdown files point to files that exist. The other two test the scripts, the monster data and the packaging. CI runs them on Python 3.9 as well.
+The first check is the [Agent Skills](https://agentskills.io/specification) reference validator. The second checks that relative links in Markdown files point to files that exist. The next two test the scripts, the monster data and the packaging. The last one checks that the files which skills share are identical. CI runs them on Python 3.9 as well.
 
 ## Monster data
 
@@ -33,6 +34,10 @@ python tools/srd/extract.py ../srd-work
 ```
 
 It downloads the PDFs, checks that they are the pinned versions, and writes nothing if any monster lacks a field. A misprint in a PDF goes into `tools/srd/corrections.json` with its page and reason.
+
+## Shared files
+
+Every skill has to work on its own, so skills that need the same script or data each have a copy. The original is in `skills/encounter-builder/`. Change it there, and run `python tools/sync_shared.py`, which updates the copies.
 
 ## Release
 

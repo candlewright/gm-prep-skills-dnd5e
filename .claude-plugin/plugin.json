@@ -1,6 +1,6 @@
 {
   "name": "gm-prep-skills-dnd5e",
-  "description": "Prep tools for human game masters who run D&D 5e, 2014 or 2024 rules. Builds a combat encounter that fits your campaign notes, with SRD monsters and a difficulty rating worked out by a script.",
+  "description": "Prep tools for human game masters who run D&D 5e, 2014 or 2024 rules. Builds a combat encounter that fits your campaign notes, with a difficulty rating worked out by a script, and finds official stat blocks for the creatures in them.",
   "author": {
     "name": "Candlewright",
     "url": "https://github.com/candlewright"
@@ -13,6 +13,7 @@
     "dnd5e",
     "game-master",
     "encounter-builder",
+    "stat-block",
     "session-prep"
   ]
 }

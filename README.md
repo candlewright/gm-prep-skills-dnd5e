@@ -11,6 +11,7 @@ Open [Agent Skills](https://agentskills.io) for game masters. Every skill here n
 | Skill | What it does | Status |
 |---|---|---|
 | [encounter-builder](skills/encounter-builder/SKILL.md) | Builds one fight that fits your notes, for the 2014 or the 2024 rules: SRD monsters or one from a book you provide, a difficulty rating worked out by a script, terrain, tactics, an objective, a way out without a fight, and an easier and a harder version. | Draft. Tested on one sample, [passed on Sonnet, not on Haiku](evals/harbor-of-salt/encounter-builder-results.md) |
+| [stat-block-picker](skills/stat-block-picker/SKILL.md) | Finds up to three official stat blocks for a creature or person in your notes, from the SRD and from bestiaries that you provide. Says what fits and what doesn't, and which small house changes would close a gap. Says so if nobody needs a stat block. | Draft. Tested on one sample, [not passed yet, close on Sonnet](evals/harbor-of-salt/stat-block-picker-results.md) |
 
 ## Install
 
@@ -35,12 +36,12 @@ You need [Python](https://www.python.org/downloads/) 3.9 or later.
 
 These take one skill at a time, as a ZIP file. Download the ones you want:
 
-[encounter-builder](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/encounter-builder.zip)
+[encounter-builder](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/encounter-builder.zip) · [stat-block-picker](https://github.com/candlewright/gm-prep-skills-dnd5e/releases/latest/download/stat-block-picker.zip)
 
 - **Gemini on the web:** on the Skills page, choose **Create > Upload** and pick the ZIP.
 - **ChatGPT Business, Enterprise, Healthcare or Edu:** choose **Skills > Add > Upload from your computer**. Your workspace may have uploads turned off.
 
-An uploaded skill does not update itself: download the new ZIP and upload it again. If the app cannot run the script, the skill gives you no rating and says so.
+An uploaded skill does not update itself: download the new ZIP and upload it again. If the app cannot run the scripts, the skills leave out the numbers that need them and say so.
 
 ### Codex
 
@@ -81,7 +82,21 @@ Say which rules you use, 2014 or 2024. If your notes don't give the party's leve
 | Hob, the lead carter | 1 | Thug (SRD 5.1, p. 402) | 1/2 | 11 | 32 |
 ```
 
-To use a monster from a book you own, put the file in the folder and name it: "with the bone knight from my-bestiary.pdf".
+To find a stat block for something in your notes, ask:
+
+> Find a stat block for the thing that digs under the mill. 2014 rules.
+
+You get a table of up to three, each with its source and page, and what doesn't fit your notes.
+
+### Using your own books
+
+The skills know only the free SRD monsters. To widen the choice, give your agent the bestiaries you own, as PDF or text files:
+
+- **In a folder:** put them next to your notes. `stat-block-picker` searches them by itself. For a fight, name the file: "with the bone knight from my-bestiary.pdf".
+- **In a chat:** attach them. In Claude or ChatGPT, a project keeps them for all your chats, and the app can search them there.
+- **Scans** need a text layer. A PDF in which you can't select words can't be searched.
+
+A book for other rules works too: the option is labelled, and you decide. The books go to the AI service that you use, so check that your license and its terms allow it. Don't add them to this repository.
 
 ## Limits
 
@@ -89,13 +104,14 @@ To use a monster from a book you own, put the file in the folder and name it: "w
 - **A rating is not a promise.** It counts levels and challenge ratings. It knows nothing about your players' tactics, magic items or how rested they are.
 - **SRD 5.1 has no rules for building encounters.** Ratings for 2014 use the method of the A5E System Reference Document, and will differ from the table in the 2014 Dungeon Master's Guide. Ratings for 2024 use the XP budgets of SRD 5.2.1.
 - A monster from a book for other rules is rated only by its challenge rating, with a warning.
+- `stat-block-picker` can overlook a need, such as swimming, or leave out a book that has a match, more often on smaller models. Read the "What it needs" line first: if something is missing there, say so and ask again.
 - `encounter-builder` proposes new material. It can miss a new fact in its list or contradict a detail in your notes, more often on smaller models, so read the encounter before you use it.
 
 ## Privacy and support
 
-- **What it is:** written instructions for your AI agent, a Python script and monster data from the SRD. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
+- **What it is:** written instructions for your AI agent, Python scripts and monster data from the SRD. The plugin has no server, no account and no tracking, and it sends nothing to the authors.
 - **Your notes:** your agent reads them, so they go to the AI service you use, under that service's terms.
-- **What it runs:** a word count of your notes, and a Python script, on your computer or in the app's sandbox. The script uses no network and writes no files.
+- **What it runs:** a word count of your notes, Python scripts and, to search a PDF, a tool that is already there, on your computer or in the app's sandbox. The scripts use no network and write no files.
 - **Help and bugs:** [open an issue](https://github.com/candlewright/gm-prep-skills-dnd5e/issues/new/choose). Leave out private notes and text from books. For a security problem, follow [SECURITY.md](SECURITY.md).
 
 ## Contributing
