@@ -84,7 +84,7 @@ Run `budget`, then `find`, then `show` for every creature you use. Tactics may u
 | The creature | What to do |
 |---|---|
 | Has statistics in the notes | Use them exactly as written |
-| Is in the notes without statistics | Use the closest SRD stat block, and name both in the table: "The Drowned, using Ghoul". Only the description changes, never a number or an ability. If the notes give it a trait that the block lacks, say that the GM has to rule on it |
+| Is in the notes without statistics | Use the closest SRD stat block, and name both in the table: "The mill ghosts, using Specter". Only the description changes, never a number or an ability. If the notes give it a trait that the block lacks, say that the GM has to rule on it |
 | Is in a file the GM pointed to, such as a bestiary | See below |
 | Is known only from a book the GM has not given | Say that it is not in the SRD, and offer the closest one that is |
 
@@ -112,7 +112,7 @@ Go through the draft one sentence at a time.
    - what the creatures want, and whom they are after
    - how they arrive, what they do when it ends, and whether they speak
    - a lasting feature of a place: stairs, a wall, a shed, a cellar
-   - where one place lies from another, such as "the quay below the inn", and who is there at that hour. Unless the fight needs it, name only the place
+   - where one place lies from another, such as "the mill behind the church", and who is there at that hour. Unless the fight needs it, name only the place
 6. **Numbers:** find every game number in the draft in the script's output, the notes, the file or the list of difficulty classes. Remove any that you cannot find.
 7. **Sources:** does each place you cite say what you use it for?
 8. **What you say about the notes:** compare each "as in Session 2", "since the flood" and "your notes don't mention" with the line itself: the session, the day, the order of events, how long it lasted. "The bridge fell a week before the fair" does not say how long it has been down now.
