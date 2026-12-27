@@ -51,7 +51,7 @@ If it comes to a fight, use <SRD block> (SRD <version>, p. <n>).
 
 ## Example
 
-For the notes of an invented campaign. Every number comes from the script.
+For the notes of an invented campaign. The SRD numbers come from the script. The book is invented too.
 
 ```markdown
 # Stat block for the mill hound (proposal)
@@ -62,17 +62,24 @@ For the notes of an invented campaign. Every number comes from the script.
 
 | | Stat block | Source | CR | Type | AC | HP | Speed |
 |---|---|---|---|---|---|---|---|
-| 1 | Dire Wolf | SRD 5.1, p. 371 | 1 | Large beast | 14 | 37 (5d10 + 10) | 50 ft. |
-| 2 | Worg | SRD 5.1, p. 393 | 1/2 | Large monstrosity | 13 | 26 (4d10 + 4) | 50 ft. |
+| 1 | Peat Hound | Beasts of the High Moor, PDF page 41 (2024 rules) | 1 | Medium Beast | 13 | 27 (5d8 + 5) | 40 ft., Burrow 10 ft. |
+| 2 | Dire Wolf | SRD 5.1, p. 371 | 1 | Large beast | 14 | 37 (5d10 + 10) | 50 ft. |
+| 3 | Worg | SRD 5.1, p. 393 | 1/2 | Large monstrosity | 13 | 26 (4d10 + 4) | 50 ft. |
 
-## 1. Dire Wolf
+## 1. Peat Hound
+
+**Fits:** Every must-have: a canine beast that tracks by smell and digs.
+**Doesn't fit:** The book is for the 2024 rules. Its bite knocks a creature prone without a saving throw, as the 2024 rules do, so rule on whether your table allows a save.
+**Describe it as:** Low and black, with ears full of mud. The turf moves before it does.
+
+## 2. Dire Wolf
 
 **Fits:** A canine beast. Keen Hearing and Smell for the tracking, and its bite can knock a creature prone.
 **Doesn't fit:** It can't dig. It is Large, and your notes call the hound "no bigger than a calf", so rule on whether it fits through the gap in the fence.
 **Suggested additions (house changes):** Burrowing speed of 10 feet, from Giant Badger, p. 373.
 **Describe it as:** A gray dog with clay on its muzzle to the eyes. It doesn't bark. You hear it breathing on the other side of the boards.
 
-## 2. Worg
+## 3. Worg
 
 **Fits:** Keen Hearing and Smell, and the same kind of bite at a lower CR.
 **Doesn't fit:** It can't dig. It is a monstrosity and not a beast, and it speaks Goblin and Worg. Your notes give the hound no speech.
@@ -86,6 +93,6 @@ For the notes of an invented campaign. Every number comes from the script.
 
 ## Coverage
 
-- **Searched:** SRD 5.1, by type, CR, burrowing speed and the word "smell". No books were given.
+- **Searched:** SRD 5.1, by type, CR, burrowing speed and the word "smell". Beasts of the High Moor (PDF), as text, for "beast", "hound", "dog", "burrow", "dig" and "smell". Opened PDF pages 40 and 41.
 - **Read in full:** canon.md, session-log.md, hold-back.md
 ```
