@@ -78,6 +78,7 @@ Say which rules you use, 2014 or 2024. If your notes don't give the party's leve
 | Creature | Count | Stat block | CR | AC | HP |
 |---|---|---|---|---|---|
 | Unpaid carter | 4 | Bandit (SRD 5.1, p. 396) | 1/8 | 12 | 11 |
+| Hob, the lead carter | 1 | Thug (SRD 5.1, p. 402) | 1/2 | 11 | 32 |
 ```
 
 To use a monster from a book you own, put the file in the folder and name it: "with the bone knight from my-bestiary.pdf".

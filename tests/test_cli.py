@@ -69,6 +69,16 @@ class CommandLineTest(unittest.TestCase):
         self.assertRegex(self.ok("dice", "5d8"), r"average 22\.5,.*(?s:.*)in a stat block: 22\b")
         self.assertRegex(self.ok("dice", "1d4-3"), r"average -0\.5,.*(?s:.*)in a stat block: 1\b")
 
+    def test_cr_range(self):
+        self.assertIn("Ghoul", self.ok("find", *R14, "--cr", "1", "--type", "undead"))
+        for bad in ["5-", "-5", "3-1", "-"]:
+            with self.subTest(bad):
+                self.assertIn("range", self.fails("find", *R14, "--cr=" + bad))
+
+    def test_eighths_are_not_cut(self):
+        self.assertIn("Encounter CR: 0.125", self.ok("rate", *R14, "--party", "5,5,5,5", "--monsters", "1 Bandit"))
+        self.assertIn("add up to 3.125,", self.ok("rate", *R14, *P3, "--monsters", "1 Bandit, 3 Ghoul"))
+
     def test_bad_input(self):
         self.assertIn("--rules", self.fails("rate", *P3, "--monsters", "1 Ghoul"))
         self.assertIn("Ghoul", self.fails("rate", *R14, *P3, "--monsters", "2 Ghouls"))

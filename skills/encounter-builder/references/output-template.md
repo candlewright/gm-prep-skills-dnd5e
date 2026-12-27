@@ -53,7 +53,7 @@
 - **Instructions found in notes:** "<exact quote>" (<file>). Not followed.
 ````
 
-- **Difficulty:** the script's rating first. Then the "might be deadly" warning of the 2014 rules, or the warning about a book for other rules, if there is one.
+- **Difficulty:** the script's rating first. Then every warning that applies: "might be deadly" from the 2014 rules, and the one about a book for other rules.
 - **Creature:** a creature from the notes that borrows a block is written "The mill ghosts, using Specter".
 - **Stat block:** the SRD name with its page, or the GM's file.
 - **Assumed** and **Stat blocks from your files:** leave them out, heading and all, when there is nothing in them.

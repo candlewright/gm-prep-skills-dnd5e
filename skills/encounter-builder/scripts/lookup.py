@@ -2,7 +2,7 @@
 import argparse
 
 from dice import roll_range, srd_average
-from srd_monsters import RULES, SOURCE, find_by_name, load, search
+from srd_monsters import RULES, SOURCE, cr_value, find_by_name, load, search
 
 
 class Parser(argparse.ArgumentParser):
@@ -36,8 +36,10 @@ def add_commands(commands):
 def find_command(args):
     low = high = None
     if args.cr is not None:
-        low, _, high = args.cr.partition("-")
-        low, high = low.strip(), high.strip() or low.strip()
+        low, dash, high = (part.strip() for part in args.cr.partition("-"))
+        high = high if dash else low
+        if dash and (not low or not high or cr_value(low) > cr_value(high)):
+            raise ValueError('"{}" is not a range of CRs. Write it like 1/4-3.'.format(args.cr))
     found = search(load(args.rules), low, high, args.type, args.size, args.text)
     if not found:
         return "No monsters match in {}.".format(SOURCE[args.rules])

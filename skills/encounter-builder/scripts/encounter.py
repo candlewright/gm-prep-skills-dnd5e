@@ -83,7 +83,7 @@ def rate_command(args):
     else:
         result = rate_2014(party, entries)
         lines += ["Total XP: {:,}".format(sum(e.count * e.xp for e in entries)),
-                  "Encounter CR: {}".format(as_number(result["encounter_cr"])),
+                  "Encounter CR: {}".format(as_number(result["encounter_cr"], 3)),
                   "Rating: " + result["rating"]]
         if result["warning"]:
             lines.append("Warning: " + result["warning"])

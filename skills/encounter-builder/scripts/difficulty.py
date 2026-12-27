@@ -88,16 +88,16 @@ def rate_2014(party, entries):
         reasons = []
         if actual_cr > budget["warning_total"]:
             reasons.append("the CRs add up to {}, more than {}".format(
-                as_number(actual_cr), as_number(budget["warning_total"])))
+                as_number(actual_cr, 3), as_number(budget["warning_total"])))
         if highest > budget["warning_single"]:
             reasons.append("one creature has CR {}, more than {}".format(
-                as_number(highest), as_number(budget["warning_single"])))
+                as_number(highest, 3), as_number(budget["warning_single"])))
         if reasons:
             warning = "This fight might be deadly for a party below level 5: {}.".format(" and ".join(reasons))
     return {"rating": rating, "encounter_cr": encounter_cr, "total_level": sum(party), "warning": warning}
 
 
-def as_number(value):
-    """A fraction as a plain number with at most two decimals, rounded down so a limit is never overstated."""
-    hundredths = int(value * 100)
-    return "{:.2f}".format(hundredths / 100).rstrip("0").rstrip(".")
+def as_number(value, places=2):
+    """A fraction as a plain number, rounded down so a limit is never overstated. CRs need 3 places."""
+    scale = 10 ** places
+    return "{:.{}f}".format(int(value * scale) / scale, places).rstrip("0").rstrip(".")
