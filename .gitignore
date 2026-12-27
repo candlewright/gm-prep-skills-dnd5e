@@ -20,3 +20,6 @@ node_modules/
 
 # The maintainer's own campaign notes. Never commit these.
 private/
+
+# Python
+__pycache__/
