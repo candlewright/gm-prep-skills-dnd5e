@@ -24,7 +24,7 @@
 
 ## Touches your hold-back list
 
-- **Item <number>, not before <session>:** <which ability could uncover it, in which scene>
+- **Item <number>, not before <session>:** <every ability in this report that could uncover it, on whom, in which scene, or "Nothing here reaches it">
 
 ## Check yourself
 
@@ -40,7 +40,8 @@
 ````
 
 - At most three numbered findings for each scene. Most scenes have one or none. A scene without a finding has no heading, only its line under **Holds up**.
-- **Holds up**, **Touches your hold-back list** and **Check yourself:** leave them out, heading and all, when there is nothing in them.
+- **Holds up** and **Check yourself:** leave them out, heading and all, when there is nothing in them.
+- **Touches your hold-back list:** one line for every item on the list. Leave the section out only if the notes have no such list.
 - **New facts:** one line per fact. If there are none, write "None."
 - **Coverage:** leave out any line that has nothing in it, except "Not tested".
 
@@ -77,6 +78,7 @@ For the notes of an invented campaign, whose party is Jonas, a druid, and Rook, 
 
 ## Touches your hold-back list
 
+- **Item 3, not before Session 11:** Who took the league's money. Nothing here reaches it.
 - **Item 4, not before Session 12:** Tam's son is hiding at the mill. Wild Shape in Scene 2 could find him asleep in the loft. Decide whether he is out that evening.
 
 ## Coverage
