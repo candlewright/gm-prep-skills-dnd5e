@@ -33,7 +33,7 @@ The files in `skills/encounter-builder/data/` are extracted from the official SR
 python tools/srd/extract.py ../srd-work
 ```
 
-It downloads the PDFs, checks that they are the pinned versions, and writes nothing if any monster lacks a field. After that, `python tools/srd/extract_traps.py ../srd-work` makes the data for `trap-and-hazard-maker` from the same folder. A misprint in a PDF goes into `tools/srd/corrections.json` with its page and reason.
+It downloads the PDFs, checks that they are the pinned versions, and writes nothing if any monster lacks a field. After that, `python tools/srd/extract_traps.py ../srd-work` makes the data for `trap-and-hazard-maker` from the same folder, and `python tools/srd/extract_tools.py ../srd-work` the lists of spells and class features that the tests compare with. A misprint in a PDF goes into `tools/srd/corrections.json` with its page and reason.
 
 ## Shared files
 

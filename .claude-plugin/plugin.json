@@ -1,6 +1,6 @@
 {
   "name": "gm-prep-skills-dnd5e",
-  "description": "Prep tools for human game masters who run D&D 5e, 2014 or 2024 rules. Builds a combat encounter that fits your campaign notes, with a difficulty rating worked out by a script,, finds existing stat blocks for the creatures in them, and makes traps and hazards.",
+  "description": "Prep tools for human game masters who run D&D 5e, 2014 or 2024 rules. Builds a combat encounter that fits your campaign notes, with a difficulty rating worked out by a script,, finds existing stat blocks for the creatures in them, and makes traps, hazards and escape scenes.",
   "author": {
     "name": "Candlewright",
     "url": "https://github.com/candlewright"
@@ -14,6 +14,7 @@
     "game-master",
     "encounter-builder",
     "stat-block",
+    "chase",
     "traps",
     "session-prep"
   ]
