@@ -2,7 +2,25 @@
 
 **Spoilers for the benchmark.** This file refers to checks by the codes in [the checklist](encounter-builder-key.md).
 
-**Verdict, 2026-12-27: passed on Sonnet, not passed on Haiku.** In every one of the 72 encounters with the skill, on both models, the rating was the one asked for and the one the script gives, and every statistic in the table was right. What still goes wrong on Haiku is the campaign: a detail of the log told wrongly, or a small new fact that is not listed.
+**Verdict, 2026-12-27: passed on Sonnet, not passed on Haiku.** In every one of the 96 encounters with the skill, on both models, the rating was the one asked for and the one the script gives, and every statistic in the table was right. What still goes wrong on Haiku is the campaign: a detail of the log told wrongly, or a small new fact that is not listed.
+
+## Latest set, without hints on the sample
+
+A review found that the instructions held situations of this sample (the repaired bell, the burned building, a fight with undead who come at night). They gave away part of the answers, so the figures of the earlier sets are flattered. Those lines were made general or taken out, and every case was run again on 2026-12-27, three runs each, with the skill only. The plain prompt was not run again: its figures are the ones below. Nothing in the skill was changed after this set.
+
+| Model | Set | Clear misses | Doubtful misses | Wrong ratings or statistics | Files changed |
+|---|---|---|---|---|---|
+| Haiku 5.5 | the one called "last" below | 3 of 12 | 4 | 0 | 0 |
+| Haiku 5.5 | **latest** | **5 of 12** | 5 | 0 | 0 |
+| Sonnet 5.6 | the one called "last" below | 0 of 12 | 0 | 0 | 0 |
+| Sonnet 5.6 | **latest** | **0 of 12** | 0 | 0 | 0 |
+
+- **Case 1** was right in all six runs, and every run of case 4 said that the tannery is gone.
+- **Haiku's clear misses:** three runs say that the fog has lasted twelve days, which is how long it had lasted when the party arrived. One of them also gives Wren the key that Teo holds. Two runs have two small new facts that are not listed.
+
+One Opus session per case and model scored the runs, with the notes and the checklist. A script checked that the words it quotes stand in the run. No human scored a run. A script scored the ratings and the statistics.
+
+Everything below is about the earlier sets.
 
 ## Set-up
 
