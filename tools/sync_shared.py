@@ -15,6 +15,7 @@ MONSTERS = CLI + ["scripts/lookup.py", "scripts/srd_monsters.py"]
 COPIES = {
     "stat-block-picker": (MONSTERS, "data/monsters-*.json"),
     "trap-and-hazard-maker": (CLI, None),
+    "scene-stress-test": (CLI, None),
 }
 
 
