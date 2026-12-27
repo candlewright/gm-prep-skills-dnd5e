@@ -37,7 +37,7 @@ python3 "<this skill's folder>/scripts/monsters.py" dice "2d6+3"
 
 ## 1. Get the essentials
 
-You need **what the stat block is for** and the **rules version** (2014 or 2024). Look in the request first, then in the notes. If one is missing, ask for it in one short message, and stop. Write only the question: no options and no ideas. Never assume a rules version, even if a file or a book in the folder is written for one.
+You need the **subject** (a creature, group or person) and the **rules version** (2014 or 2024). Look in the request first, then in the notes. If one is missing, ask for it in one short message, and stop. Ask for nothing else, such as the scene or the purpose. Write only the question: no options and no ideas. Never assume a rules version, even if a file or a book in the folder is written for one.
 
 ## 2. Read the canon
 
@@ -72,7 +72,7 @@ Whenever there are any: attached files, a project's files, or a folder, bestiari
 
 - **Take the cheapest route that works.** First the app's own document search. Otherwise extract the text with a tool that is already there, and search it. Otherwise use the book's lists by CR, type or terrain, and then open only the pages you need. Read a whole book only if it is short or the GM agrees. Never install anything.
 - **Search for the needs, not only for the name in the notes,** which a book seldom uses. Search each must-have in several words: the creature type and well-known kinds of it, the movement as a stat block prints it, such as "climb 30 ft." or "climb speed", and near synonyms of the theme. No hit for the name proves nothing: never stop there. Look for variants, notes and side boxes around a stat block. A single line there can add what the block lacks.
-- With `pdftotext`, this prints every hit with its page, here for an undead creature that climbs. Then open each promising page, and the ones around it:
+- With `pdftotext`, the first command prints every hit with its page, here for an undead creature that climbs. The second opens a page. Open each promising one, and the next, where a variant may stand. Run them once per book, as plain commands without loops or variables, which some apps refuse:
 
   ```sh
   pdftotext -layout "<book>.pdf" - | awk 'BEGIN{RS="\f";FS="\n"} {for(i=1;i<=NF;i++) if(tolower($i) ~ /undead|climb|wall/) print "PDF page " NR ": " $i}'
