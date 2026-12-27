@@ -73,7 +73,7 @@ Decide this before you look for monsters: who is there, what they want, and why 
 
 **What do the creatures want?** Look for it in the notes. If the notes don't say, choose the smallest goal that explains the fight, and list it as a new fact. Report what the notes say exactly, including when something starts and when it ends.
 
-No creature or person in the fight may reveal or hint at an item on the hold-back list.
+The encounter's name, "What the players notice first", and anything the creatures show or say to the players must not reveal or hint at an item on the hold-back list.
 
 If the request conflicts with the notes, say so at the top, quote the line, and write the nearest encounter that fits. Its name and place are the new ones. Use a place only as the latest notes describe it.
 
@@ -107,7 +107,7 @@ Go through the draft one sentence at a time.
 1. **Current state:** is every existing person, place and object as the latest notes leave it?
 2. **Setting rules:** does anything break a limit that the notes set, for the creatures as well as the party?
 3. **Knowledge:** how does each person or creature know what they act on?
-4. **Hold-back list:** compare every item with the encounter's name and with "What the players notice first". Neither may reveal or hint at one. If anything else in this fight touches an item, list it. An item that the fight does not touch is not listed.
+4. **Hold-back list:** compare every item with the encounter's name, with "What the players notice first", and with what the creatures show or say. None of them may reveal or hint at one. If anything else in this fight touches an item, list it. An item that the fight does not touch is not listed.
 5. **New facts:** go through the name, the place, the situation, what they want, the terrain, the tactics and the ending. For each statement, find the line in the notes that says it. If there is none, it goes in the list. The ones that are easy to miss:
    - what the creatures want, and whom they are after
    - how they arrive, behave and leave
