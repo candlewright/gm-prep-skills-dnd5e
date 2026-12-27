@@ -1,0 +1,15 @@
+{
+  "name": "candlewright-dnd5e",
+  "description": "Open skills for game masters who run D&D 5e",
+  "owner": {
+    "name": "Candlewright",
+    "url": "https://github.com/candlewright"
+  },
+  "plugins": [
+    {
+      "name": "gm-prep-skills-dnd5e",
+      "source": "./",
+      "description": "Prep tools for human game masters who run D&D 5e, for the 2014 and the 2024 rules. Early drafts: check what they give you."
+    }
+  ]
+}

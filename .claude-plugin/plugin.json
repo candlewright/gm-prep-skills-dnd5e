@@ -1,0 +1,18 @@
+{
+  "name": "gm-prep-skills-dnd5e",
+  "description": "Prep tools for human game masters who run D&D 5e, 2014 or 2024 rules. Builds a combat encounter that fits your campaign notes, with SRD monsters and a difficulty rating worked out by a script.",
+  "author": {
+    "name": "Candlewright",
+    "url": "https://github.com/candlewright"
+  },
+  "homepage": "https://github.com/candlewright/gm-prep-skills-dnd5e",
+  "repository": "https://github.com/candlewright/gm-prep-skills-dnd5e",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": [
+    "ttrpg",
+    "dnd5e",
+    "game-master",
+    "encounter-builder",
+    "session-prep"
+  ]
+}

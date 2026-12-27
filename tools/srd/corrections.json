@@ -1,0 +1,18 @@
+[
+  {
+    "rules": "2024",
+    "name": "Young White Dragon",
+    "page": 340,
+    "find": "Int 6 \u22122 2",
+    "replace": "Int 6 \u22122 \u22122",
+    "reason": "The PDF prints the save without its minus sign."
+  },
+  {
+    "rules": "2024",
+    "name": "Adult White Dragon",
+    "page": 340,
+    "find": "Con22",
+    "replace": "Con 22",
+    "reason": "The PDF text has no space here."
+  }
+]
