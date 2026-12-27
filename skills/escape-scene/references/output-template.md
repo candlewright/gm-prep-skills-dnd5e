@@ -48,7 +48,10 @@ This method belongs to the skill. The SRD has no chase rules.
 
 ## New facts this adds to your canon
 
-- <The new fact>. <What the notes say now, or "Your notes don't mention this">
+- **The pursuer:** <each thing you say of how they move, sense, hunt or leave traces, what draws or stops them, what they want, and how many they are>
+- **The way:** <each lane, fork, wall, stair, door or other lasting thing that you added, with its obstacle, and where one place lies from another>
+- **People:** <who is where at this hour, and what they do or know>
+- **Before the scene:** <how the party and the pursuer came to be here>
 
 ## Touches your hold-back list
 
@@ -68,7 +71,7 @@ This method belongs to the skill. The SRD has no chase rules.
 
 - The name and "Before it starts" are read or heard by the players. No game terms, and no hint of anything on the hold-back list.
 - **Assumed** and **Touches your hold-back list:** leave them out, heading and all, when there is nothing in them.
-- **New facts:** one line per fact. If there are none, write "None."
+- **New facts:** go through the scene for each of the four groups, and write every fact in it, each with what the notes say now. A group without one gets "Nothing new."
 - **Coverage:** leave out any line that has nothing in it. With no notes, write only "No notes were given, so nothing was checked."
 
 ## Example
@@ -124,14 +127,15 @@ This method belongs to the skill. The SRD has no chase rules.
 ## How it ends
 
 - **Away:** They stand on the far bank. The ghosts line up at the water's edge until dawn, and look at one of them.
-- **Caught:** The ghosts close in and take the spoon and whoever carries it to the loft. The others are left in the lane, unhurt.
+- **Caught:** The ghosts close in and take the spoon and whoever carries it to the loft. They are alive there until dawn. The others are left in the lane, unhurt.
 - **The price of running:** The whole lane saw who ran, and Tam's door stood open behind them.
 
 ## New facts this adds to your canon
 
-- The ghosts want the spoon. Your notes don't say what they want.
-- The ghosts follow light. Your notes don't mention this.
-- Two yards open on the lane. Your notes only say that it runs from the mill to the bridge.
+- **The pursuer:** The ghosts want the spoon and will take whoever carries it. They follow light, are drawn by the sound of running feet, and leave footprints in frost. No weapon marks them. Your notes say only that they walk the lane and can't cross running water.
+- **The way:** Two yards with gates open on the lane, and one is a dead end (obstacle 2). The lane slopes to the stream, and has a wall on each side (obstacles 1 and 4). The new bridge has already lost its rail (obstacle 5). Your notes only say that the lane runs from the mill to the bridge, and that the bridge is stone.
+- **People:** Tam lives on the lane, and is awake (obstacle 3). Your notes don't say where he lives.
+- **Before the scene:** Nothing new. The party spent the night at the mill in Session 9.
 
 ## Touches your hold-back list
 
@@ -139,6 +143,7 @@ This method belongs to the skill. The SRD has no chase rules.
 
 ## Drawn from your notes
 
+- The party slept at the mill (log.md, Session 9)
 - The ghosts walk the lane until dawn and can't cross running water (canon.md, The mill)
 - The flood took the old bridge, and the league rebuilt it in stone (log.md, Session 9)
 

@@ -23,6 +23,8 @@ Propose one scene in which running is the right choice, the players can tell, an
 
 You need the **rules version** (2014 or 2024) and **what the party runs from**. Look in the request first, then in the notes.
 
+**The request is what the GM wrote.** If you called this skill with a text of your own, nothing in that text counts, such as a rules version or "no notes".
+
 If one is missing, ask for what is missing in one short message, and stop. Write only the question: no scene and no ideas. Never assume a rules version. Read the party's classes and levels if the notes have them, and never ask for them.
 
 ## 2. Read the canon
@@ -42,6 +44,7 @@ The latest state in the log wins, then canon. **Prep is a plan: nothing in it ha
 
 - **The pursuer:** what it wants, why it can't be beaten now, and what it can't do. Look for its limits in the notes. They make the best obstacles and the best exit. If the notes don't say what it wants, choose the smallest goal that explains the hunt, and list it as a new fact.
 - **The way out:** a place in the notes that the pursuer can't or won't enter, or that puts it out of reach. The players know of it from the start, because the log shows it or because they see it. Say why it is safe.
+- **How the party got here** has to be possible by the notes too, and so has everything that they leave with.
 - If the request conflicts with the notes, such as a way out that no longer exists or can't be used, say so at the top, quote the line, and write the nearest escape that fits. A time limit in the notes, such as a tide, has to hold in the scene.
 
 ## 4. The method
@@ -54,9 +57,13 @@ The latest state in the log wins, then canon. **Prep is a plan: nothing in it ha
 
 **The five obstacles are five different problems.** Vary what they ask for: getting through, getting across, not being seen or heard, choosing or noticing something, dealing with a person. No two have the same main answer, and at least two need neither strength nor speed. Two come from the pursuer's limits or from what the notes say about these places. For each, write what failing costs: time, gear, or a worse place to be, never damage. And write one clever way that needs no spell.
 
+**Build with what the notes have.** Take the obstacles from places, people and things that they name, and from things that lie about for an hour, such as a cart, a rope or a crowd. Each lane, fork, wall, stair, yard or ring that the notes don't mention is a new fact, so use few. A building that burned down has no walls.
+
+**Caught is not death.** Say that those who are taken are alive, where they are, and what can be done about it.
+
 ## 5. The party's tools
 
-Open [the escape tools](references/escape-tools.md). For each character in the notes, find the entries that have their class in the column of **this rules version**, at their level or lower. Choose at least three, for at least two characters, each of which helps with a named obstacle in this scene. Write what it does **here**. If the last column gives a limit that matters for this pursuer, keep to it: a tool that can't work on it is not on the list.
+Open [the escape tools](references/escape-tools.md). For each character in the notes, find the entries that have their class in the column of **this rules version**, at their level or lower. Choose at least three, for at least two characters, each of which helps with a named obstacle in this scene. Write what it does **here**, and check it against the problem as you wrote it: silence doesn't help where they can be seen, and fog doesn't help those who have to find the way. If the last column gives a limit that matters for this pursuer, keep to it: a tool that can't work on it is not on the list.
 
 A feature belongs to the character. A spell is written "if prepared" or "if known". If the notes don't give the classes, leave the section out and say so.
 
@@ -77,8 +84,8 @@ Go through the draft one sentence at a time.
 3. **Numbers:** remove every other game number that is not in the notes or in a file the GM gave.
 4. **Current state:** is every person, place and object as the latest notes leave it? Does anything break a limit that the notes set, for the pursuer or for a person, such as someone who can't speak?
 5. **Hold-back list:** compare every item with the scene's name and with "Before it starts". Neither may hint at one. If anything else touches an item, such as a place, a person or a question the players may ask there, list it.
-6. **New facts:** for each statement about a person, place, group, object or event, find the line in the notes that says it. If there is none, it goes in the list. Often missed: what the pursuer wants, how they come and in what numbers, where one place lies from another, lasting features such as a gate, a wall or an alley, and who is there at that hour.
-7. **What you say about the notes:** compare each "as in Session 2" and "since the flood" with the line itself.
+6. **New facts:** go through the signs, the obstacles, the tools and the endings, one line at a time. For each statement about a person, place, group, object or event, find the line in the notes that says it. If there is none, it goes in the list, in its group. What stands under **Assumed** is in the list too, if it is about the world.
+7. **What you say about the notes:** compare each "as in Session 2", "on the third night", "since the flood" and "your notes don't mention" with the line itself.
 
 Fix what fails.
 
