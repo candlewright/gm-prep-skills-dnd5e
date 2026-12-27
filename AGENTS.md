@@ -11,10 +11,12 @@ Open AI skills for game masters who run D&D 5e, following the [Agent Skills spec
 ## Rules content
 
 - Rules text and game statistics come only from the System Reference Document, which Wizards of the Coast publishes under CC-BY-4.0: SRD 5.1 for the 2014 rules, and the current SRD 5.2 revision for the 2024 rules.
+- One exception: encounter difficulty for the 2014 rules, which SRD 5.1 does not cover, may use the A5E System Reference Document and The Lazy GM's Resource Document. Both are under CC-BY-4.0. Each needs its own attribution statement. Monsters, spells and all other rules still come only from the SRD.
+- When a skill runs, it may read rulebooks that the GM owns and points it to, and use them in that GM's results with the book and page. Nothing from them may enter this repository, including samples, tests, evals and examples.
 - Copy from the SRD itself, never from memory. If a monster, spell or rule is not in the SRD, leave it out.
-- A skill that includes SRD material carries the attribution statement in its own folder, copied from the SRD it used. The statement for one SRD version does not cover the other.
-- SRD material stays under CC-BY-4.0. The MIT license covers only this project's own work.
-- Never commit text or statistics from any other rulebook, adventure or setting.
+- A skill that includes such material carries the attribution statement of each source in its own folder, copied from that source. The statement for one SRD version does not cover the other.
+- That material stays under CC-BY-4.0. The MIT license covers only this project's own work.
+- Never commit text or statistics from any rulebook, adventure or setting other than these.
 - Each `SKILL.md` says which rules version it supports: 2014, 2024 or both.
 
 ## Skill folders
@@ -27,8 +29,9 @@ Open AI skills for game masters who run D&D 5e, following the [Agent Skills spec
 ## Scripts
 
 - Never let the model do math that a script can do. Dice averages, totals and similar numbers come from a script.
-- Scripts are written in TypeScript and shipped as bundled `.mjs` files with no runtime dependencies.
-- Don't add TypeScript tooling until a skill needs it. There is none yet.
+- Scripts are Python 3.9 or later, with only the standard library and no build step. Each has tests in `tests/`.
+- A skill folder holds only `.md`, `.py` and `.json` files, each under 256 KiB. Some apps refuse anything else.
+- `SKILL.md` never names a tool that belongs to one app.
 
 ## Content
 
@@ -41,5 +44,5 @@ Open AI skills for game masters who run D&D 5e, following the [Agent Skills spec
 
 ## Before you commit
 
-- Run the two checks in [CONTRIBUTING.md](CONTRIBUTING.md#validate). CI runs the same ones.
+- Run the checks in [CONTRIBUTING.md](CONTRIBUTING.md#validate). CI runs the same ones.
 - Add a line to [CHANGELOG.md](CHANGELOG.md) under Unreleased.

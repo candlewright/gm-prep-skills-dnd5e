@@ -18,14 +18,26 @@ You need Python 3.11 or later and Node.js 20 or later. On Windows, run the loop 
 pip install skills-ref==0.1.1
 for dir in skills/*/; do [ -d "$dir" ] || continue; agentskills validate "${dir%/}"; done
 node scripts/check-links.mjs
+python -m unittest discover -s tests
+python -m unittest discover -s tools/srd
 ```
 
-The first check is the [Agent Skills](https://agentskills.io/specification) reference validator. It has nothing to validate until the first skill exists. The second checks that relative links in Markdown files point to files that exist.
+The first check is the [Agent Skills](https://agentskills.io/specification) reference validator. The second checks that relative links in Markdown files point to files that exist. The other two test the scripts, the monster data and the packaging. CI runs them on Python 3.9 as well.
+
+## Monster data
+
+The files in `skills/encounter-builder/data/` are extracted from the official SRD PDFs. Don't edit them by hand. To make them again you need `pdftotext`, and a work folder outside this repository:
+
+```sh
+python tools/srd/extract.py ../srd-work
+```
+
+It downloads the PDFs, checks that they are the pinned versions, and writes nothing if any monster lacks a field. A misprint in a PDF goes into `tools/srd/corrections.json` with its page and reason.
 
 ## Your content
 
 By opening a pull request you confirm that you wrote the content or otherwise have the right to submit it, and that you license it under the [MIT License](LICENSE).
 
-The one exception is material from the System Reference Document (SRD). It stays under CC-BY-4.0, and the skill that uses it must carry the attribution statement copied from that SRD. See [AGENTS.md](AGENTS.md#rules-content).
+The one exception is material from the System Reference Document (SRD). It stays under CC-BY-4.0, and the skill that uses it must carry the attribution statement copied from that SRD. For the difficulty of 2014 encounters, the same holds for the A5E System Reference Document and The Lazy GM's Resource Document. See [AGENTS.md](AGENTS.md#rules-content).
 
 Don't include text or statistics from any other rulebook, adventure or setting, or anyone's private campaign notes.
