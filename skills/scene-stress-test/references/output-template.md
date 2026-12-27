@@ -39,7 +39,7 @@
 - **Not tested:** spells from a subclass, a species or a magic item that your notes don't mention.
 ````
 
-- At most three numbered findings for each scene. Most scenes have one or none.
+- At most three numbered findings for each scene. Most scenes have one or none. A scene without a finding has no heading, only its line under **Holds up**.
 - **Holds up**, **Touches your hold-back list** and **Check yourself:** leave them out, heading and all, when there is nothing in them.
 - **New facts:** one line per fact. If there are none, write "None."
 - **Coverage:** leave out any line that has nothing in it, except "Not tested".

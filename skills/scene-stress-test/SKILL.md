@@ -54,11 +54,11 @@ Note every spell, subclass, species, background and magic item that the notes gi
 Run the script. Then, for each scene that the GM asked about:
 
 1. **What does it need?** Write the one thing that has to hold for the scene to work: a fact stays hidden, somebody is believed, a place is hard to enter, something runs short, they can't rest, they are afraid. A scene can need two things.
-2. **What removes it?** Go through the script's whole list, one entry at a time, and ask whether that ability takes the need away here. Think of every person in the scene who lies, hides something or is afraid, and every lock, wall, distance and corpse.
+2. **What removes it?** Go through the script's whole list, one entry at a time, and ask whether that ability takes the need away here. Think of every person in the scene who lies, hides something or is afraid, and every lock, wall and distance. Then think of what the scene is **about**, even if it is somewhere else: a corpse, a lost object, a witness or an animal that could answer the question by other means.
 3. **Is it real?** Leave out an ability that changes nothing here: against a guard who does not exist, a door that stands open, or trouble that has already happened. Leave out one that only makes the scene a little easier.
 4. **Keep at most three,** the likeliest first. Two spells that do the same to the same person are one finding: name both in it.
 
-A scene in which nothing on the list matters goes under **Holds up**. Don't fill up.
+A scene in which nothing on the list matters gets no section of its own, only a line under **Holds up**. Don't fill up.
 
 **Known or could have:**
 
@@ -89,7 +89,7 @@ If the notes give a character a subclass, species, feat, spell or item that the 
 2. **What it does:** compare each sentence about an ability with the script's line.
 3. **The need:** does the scene really depend on it, as the notes stand now?
 4. **The change:** does the ability still work, and does the player gain something?
-5. **Hold-back list:** take each item in turn. Which ability in the report, used on whom, could bring it out? Include people in the scene whom the finding is not about. List every one, with its session.
+5. **Hold-back list:** take each item in turn. Which ability in the report, used on whom, could bring it out? Include people in the scene whom the finding is not about. List every one, with its session. Leave out what would need a chain of guesses.
 6. **New facts:** for each statement in a change about a person, place, group, object or event, find the line in the notes or in the scene that says it. If there is none, it goes in the list. Often missed: what somebody knows, wants or is afraid of, who is near enough to hear, and what a place looks like.
 7. **Problems in the prep** that are not about abilities, such as a contradiction, get no finding. If there are any, write one line at the end of Coverage: "The prep also disagrees with the notes in places. `continuity-check` looks for that."
 
