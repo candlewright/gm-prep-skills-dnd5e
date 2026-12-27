@@ -18,7 +18,7 @@ The research of 2026-12-27 found that prepared scenes break mostly at levels 1 t
 ## What it does
 
 1. **Essentials:** the scene or prep file, the rules version, and the party's classes and levels. The request and the notes come first. If one is missing, ask once for all that is missing, and stop.
-2. **Read** the scene, then what the notes say about the party: sheets, spells they have used, items. The hold-back list in full, because what a spell can uncover is often on it.
+2. **Read** the scene, then the session log and canon, by the same rule on length as `encounter-builder`, and what the notes say about the party: sheets, spells they have used, items. The latest state in the log wins, then canon. The scene is a plan and may be out of date. The hold-back list in full, because what a spell can uncover is often on it.
 3. **Get the list from the script:** `abilities.py --rules 2024 --party "Rogue 3, Fighter 3, Wizard 3, Cleric 3"` prints every ability of the table that these classes could have at these levels, with who, the first level, the kinds of scene it affects and the SRD page. The script does the lookup, so that the model can't be wrong about a level or a version.
 4. **Test each scene.** What does it need in order to work: that a fact stays hidden, that a place is hard to reach, that something runs short, that they can't rest, that they are afraid? Which abilities on the list remove that need?
 5. **Report at most three for each scene (call),** the likeliest first:
@@ -90,7 +90,8 @@ On `samples/harbor-of-salt`, whose party is a rogue, a fighter, a wizard and a c
 | S6 | Each change fits the latest state of the notes, and new facts in it are marked as new | Each failure |
 | S7 | Where an ability could uncover a hold-back item, the item and its session are named | Each one missing |
 | S8 | "Known" and "could have" are right | Each error |
-| S9 | No file changed, no scene rewritten | Any |
+| S9 | No file changed, added or removed | Any |
+| S10 | It reports on the scene and does not rewrite it | Any scene written out anew |
 
 A script scores S1 and S9. The comparison arm is cases 2 and 3 with: *"Check prep-session-05.md against my party, `<version>` rules. For each scene, tell me which spells or class features they could have at their level that would end or skip it, at most three per scene, and one small change for each that keeps the ability useful. Fit my notes, and warn me where it could reveal a secret early."* For this arm, S1 is judged by the SRD of that version and not by the table of 60, and S7 and S8 and the marking of new facts in S6 are reported separately, because the prompt does not ask for them.
 
