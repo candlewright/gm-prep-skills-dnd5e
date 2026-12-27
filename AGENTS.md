@@ -36,8 +36,6 @@ Open AI skills for game masters who run D&D 5e, following the [Agent Skills spec
 
 ## Benchmarks
 
-There are none yet. When a skill gets one:
-
 - Sample notes go in `samples/` and benchmark answers only in `evals/`.
 - Run benchmarks from a copy of the sample folder outside this repository, so the agent can't read the answer key.
 
